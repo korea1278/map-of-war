@@ -56,6 +56,26 @@ def mp3_dur(p):
     return float(out)
 
 
+def clamp_to_voice(meta, mp3):
+    """2026-11-30 (EP05·EP06 싱크 검사 반복 실패 원인 수정): eleven_v3 막 단위 정렬은 장면 마지막 글자(마침표 등)의
+    끝 시각을 뒤따르는 쉼(max_pause 약 0.65초)까지 늘려 놓는 일이 잦다 → 자막이 목소리보다 0.6~0.7초 늦게 끝나
+    check_sync(±0.5초)가 렌더를 멈췄다. 예전엔 장면 json을 손으로 고쳤지만, 이제 자막을 만들 때마다
+    check_sync와 똑같은 측정(ffmpeg silencedetect)으로 실제 목소리 끝을 재서 그 뒤로 넘친 글자 시각만 당긴다.
+    목소리 끝을 못 재면 그대로 둔다. 원본 json은 건드리지 않는다(계산용 사본)."""
+    try:
+        from check_sync import voice_end
+        ve, _ = voice_end(mp3)
+    except Exception:
+        return meta
+    lim = ve + 0.03
+    if not meta.get("ends") or max(meta["ends"]) <= lim + 0.2:
+        return meta
+    m = dict(meta)
+    m["ends"] = [min(e, lim) for e in meta["ends"]]
+    m["starts"] = [min(s, lim) for s in meta["starts"]]
+    return m
+
+
 def clean_sub(t):
     t = t.replace("...", " ").replace("…", " ")
     return re.sub(r"\s+", " ", t).strip()
@@ -357,6 +377,7 @@ def build(ep, mock=False, gap=None):
             audio = f"ep/{ep}/{tdir}/{sc['id']}.mp3"
             adur = mp3_dur(out / tdir / f"{sc['id']}.mp3")
             spans = line_spans(meta["text"], says)
+            meta = clamp_to_voice(meta, out / tdir / f"{sc['id']}.mp3")
         else:
             audio = None
             adur = len(tts_text) / MOCK_CPS + 0.3 * tts_text.count(",") + 0.5 * tts_text.count("...")
