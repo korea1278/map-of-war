@@ -1591,6 +1591,25 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep06-carrhae/ai/thumb_bg3.jpg", tag: "기원전 53 | 메소포타미아", tagStyle: "yellow", line1: "[로마 최고 부자]의 군단", line2: "기병 1만에 {무너지다}", label: undefined }, // 숫자 대비형 · 위에서 본 포위 고리
     ],
   }, // ALTS:ep06-carrhae n=3
+  // EP07 적벽 (208): 재연 그림(thumb_bg) 컬러 — 밝은 낮 장강 위에서 서로 묶인 조조의 함대에 돛을 단 불배 열 척이 바람을 타고 달려드는 장면
+  // v5 'TV 우선' — 글자는 위쪽 46% 안, 주인공(묶인 함대 + 불배)은 가운데~아래. 숫자는 research.md (조조 주장 80만 [1] · 연합 약 5만 [1] · 화공선 10척 [2])
+  "ep07-redcliffs": {
+    bg: "ep/ep07-redcliffs/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "적벽 | 208",
+    tagStyle: "red",
+    line1: "[80만] 대군이 [배 10척]에",
+    line2: "하룻밤에 {무너진} 이유",
+    label: { text: "묶여 있던 조조의 함대", x: 960, y: 690, style: "yellow" },
+    why: { q: "열여섯 배 대군이 왜 배 열 척에 무너졌나?", e: "의아함 · 통쾌함" },
+    alts: [
+      { tag: "바람이 바뀌었다", tagStyle: "black", line1: "항복하러 온 배가", line2: "{불배였다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep07-redcliffs/ai/thumb_bg2.jpg", tag: "묶인 함대", tagStyle: "cream", line1: "조조가 [배를 묶은]", line2: "진짜 이유", label: undefined }, // 미스터리형 · 불배 정면
+      { bg: "ep/ep07-redcliffs/ai/thumb_bg3.jpg", tag: "208 | 장강", tagStyle: "yellow", line1: "[5만]이 [80만]을", line2: "{불태운} 하룻밤", label: undefined }, // 숫자 대비형 · 위에서 본 장강
+    ],
+  }, // ALTS:ep07-redcliffs n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
