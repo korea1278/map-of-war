@@ -1587,8 +1587,8 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     why: { q: "네 배나 많은 군대가 왜 싸워 보지도 못했나?", e: "의아함 · 답답함" },
     alts: [
       { tag: "끝나지 않은 화살", tagStyle: "black", line1: "화살이 안 끝났다", line2: "{군단이 녹았다}", box2: true }, // 단정 반전형
-      { bg: "ep/ep06-carrhae/ai/thumb_bg2.jpg", tag: "화살을 실은 낙타", tagStyle: "cream", line1: "로마군이 [몰랐던]", line2: "낙타의 비밀" }, // 미스터리형 · 뒤로 쏘는 기마 궁수와 낙타
-      { bg: "ep/ep06-carrhae/ai/thumb_bg3.jpg", tag: "기원전 53 | 메소포타미아", tagStyle: "yellow", line1: "[로마 최고 부자]의 군단", line2: "기병 1만에 {무너지다}" }, // 숫자 대비형 · 위에서 본 포위 고리
+      { bg: "ep/ep06-carrhae/ai/thumb_bg2.jpg", tag: "화살을 실은 낙타", tagStyle: "cream", line1: "로마군이 [몰랐던]", line2: "낙타의 비밀", label: undefined }, // 미스터리형 · 뒤로 쏘는 기마 궁수와 낙타
+      { bg: "ep/ep06-carrhae/ai/thumb_bg3.jpg", tag: "기원전 53 | 메소포타미아", tagStyle: "yellow", line1: "[로마 최고 부자]의 군단", line2: "기병 1만에 {무너지다}", label: undefined }, // 숫자 대비형 · 위에서 본 포위 고리
     ],
   }, // ALTS:ep06-carrhae n=3
 };
