@@ -1572,6 +1572,25 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep05-alesia/ai/thumb_bg2.jpg", tag: "기원전 52 | 갈리아", tagStyle: "yellow", line1: "[5배]의 적에게", line2: "둘러싸인 카이사르" }, // 숫자 대비형 · 몰려오는 대군 시점
     ],
   }, // ALTS:ep05-alesia n=3
+  // EP06 카레 (기원전 53): 재연 그림(thumb_bg) 컬러 — 사막 한가운데 붉은 방패의 로마군 네모 대형을 둘러싸고 도는 파르티아 기마 궁수, 화살 비, 화살을 실은 낙타
+  // v5 'TV 우선' — 글자는 위쪽 46% 안, 주인공(네모 대형 + 둘레의 기병)은 가운데~아래. 숫자는 research.md (로마군 약 4만 [1][2] · 파르티아 기병 1만 [1][4])
+  "ep06-carrhae": {
+    bg: "ep/ep06-carrhae/ai/thumb_bg.jpg",
+    bgPos: "50% 60%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "카레 | 기원전 53",
+    tagStyle: "red",
+    line1: "[4만] 대군이 [1만]에게",
+    line2: "칼 한 번 {못 휘두른} 이유",
+    label: { text: "로마군 네모 대형", x: 960, y: 650, style: "yellow" },
+    why: { q: "네 배나 많은 군대가 왜 싸워 보지도 못했나?", e: "의아함 · 답답함" },
+    alts: [
+      { tag: "끝나지 않은 화살", tagStyle: "black", line1: "화살이 안 끝났다", line2: "{군단이 녹았다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep06-carrhae/ai/thumb_bg2.jpg", tag: "화살을 실은 낙타", tagStyle: "cream", line1: "로마군이 [몰랐던]", line2: "낙타의 비밀" }, // 미스터리형 · 뒤로 쏘는 기마 궁수와 낙타
+      { bg: "ep/ep06-carrhae/ai/thumb_bg3.jpg", tag: "기원전 53 | 메소포타미아", tagStyle: "yellow", line1: "[로마 최고 부자]의 군단", line2: "기병 1만에 {무너지다}" }, // 숫자 대비형 · 위에서 본 포위 고리
+    ],
+  }, // ALTS:ep06-carrhae n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
