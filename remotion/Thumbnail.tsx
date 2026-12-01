@@ -1600,14 +1600,14 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     tv: true,
     tag: "적벽 | 208",
     tagStyle: "red",
-    line1: "[80만] 대군이 [배 10척]에",
-    line2: "하룻밤에 {무너진} 이유",
+    line1: "[80만] 대군이 {배 10척}에",
+    line2: "하룻밤에 무너진 이유", // 2026-12-01 사용자: 맞서는 두 숫자가 같은 색이면 안 좋아 보임 → 조조 쪽 빨강 · 연합 쪽 노랑, 2줄째는 흰색
     label: { text: "묶여 있던 조조의 함대", x: 960, y: 690, style: "yellow" },
     why: { q: "열여섯 배 대군이 왜 배 열 척에 무너졌나?", e: "의아함 · 통쾌함" },
     alts: [
       { tag: "바람이 바뀌었다", tagStyle: "black", line1: "항복하러 온 배가", line2: "{불배였다}", box2: true }, // 단정 반전형
       { bg: "ep/ep07-redcliffs/ai/thumb_bg2.jpg", tag: "묶인 함대", tagStyle: "cream", line1: "조조가 [배를 묶은]", line2: "진짜 이유", label: undefined }, // 미스터리형 · 불배 정면
-      { bg: "ep/ep07-redcliffs/ai/thumb_bg3.jpg", tag: "208 | 장강", tagStyle: "yellow", line1: "[5만]이 [80만]을", line2: "{불태운} 하룻밤", label: undefined }, // 숫자 대비형 · 위에서 본 장강
+      { bg: "ep/ep07-redcliffs/ai/thumb_bg3.jpg", tag: "208 | 장강", tagStyle: "yellow", line1: "{5만}이 [80만]을", line2: "불태운 하룻밤", label: undefined }, // 숫자 대비형 · 위에서 본 장강
     ],
   }, // ALTS:ep07-redcliffs n=3
 };
