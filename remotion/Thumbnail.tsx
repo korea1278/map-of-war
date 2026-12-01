@@ -1610,6 +1610,26 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep07-redcliffs/ai/thumb_bg3.jpg", tag: "208 | 장강", tagStyle: "yellow", line1: "{5만}이 [80만]을", line2: "불태운 하룻밤", label: undefined }, // 숫자 대비형 · 위에서 본 장강
     ],
   }, // ALTS:ep07-redcliffs n=3
+  // EP08 비수 (383): 재연 그림(thumb_bg) 컬러 — 밝은 낮 위에서 본 좁은 강, 왼쪽 기슭 붉은 깃발의 거대한 대군이 등을 돌려 무너지고 오른쪽의 작은 푸른 군대가 강을 건너 돌격
+  // v5 'TV 우선' — 글자는 위쪽 46% 안, 주인공(무너지는 대군 + 건너오는 소수)은 가운데~아래. 숫자는 research.md (『진서』 87만 [1] · 동진 북부병 8만 [1])
+  // 2026-12-01 표준: 맞서는 두 숫자는 다른 색 — 강한 쪽(전진 87만) 빨강 · 약한 쪽(동진 8만) 노랑, 2줄째는 흰색
+  "ep08-feishui": {
+    bg: "ep/ep08-feishui/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "비수 | 383",
+    tagStyle: "red",
+    line1: "[87만] 대군이 {8만}에게",
+    line2: "싸우기도 전에 무너진 이유",
+    label: { text: "등을 돌린 전진 대군", x: 960, y: 700, style: "yellow" },
+    why: { q: "열 배 대군이 왜 제대로 싸워 보지도 못하고 무너졌나?", e: "의아함 · 통쾌함" },
+    alts: [
+      { tag: "한 발 물러섰다", tagStyle: "black", line1: "조금만 물러났을 뿐인데", line2: "{100만이 무너졌다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep08-feishui/ai/thumb_bg2.jpg", tag: "진나라 군대가 졌다", tagStyle: "cream", line1: "대열 뒤에서 [외친]", line2: "그 사람의 정체", label: undefined }, // 미스터리형 · 강을 건너는 기병
+      { bg: "ep/ep08-feishui/ai/thumb_bg3.jpg", tag: "383 | 회수", tagStyle: "yellow", line1: "[적의 부탁]을 들어준", line2: "황제의 최후", label: undefined }, // 인물 감정형 · 무너지는 대군을 보는 황제
+    ],
+  }, // ALTS:ep08-feishui n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
