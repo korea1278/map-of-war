@@ -206,13 +206,13 @@ P = {
     "salsu": [125.66, 39.625, "살수 · 오늘날 청천강"], "pyongyang": [125.75, 39.02, "평양성"], "camp30": [125.79, 39.15, "평양성 30리 밖 · 수 진영"],
     "taedong_m": [125.05, 38.7, "대동강 어귀"], "temple": [125.7, 39.0, "바깥 성 · 빈 절"],
     # --- 살수 나루 (모식) ---
-    "ford": [125.66, 39.625, "살수 나루 (추정)"], "rear": [125.66, 39.6, "후군 · 신세웅"], "front": [125.66, 39.648, "먼저 건넌 앞쪽 대열"],
-    "gog_f": [125.66, 39.578, "고구려군"], "nbank": [125.66, 39.668, "북쪽 · 압록강 방향"],
+    "ford": [125.655, 39.631, "살수 나루 (추정)"], "rear": [125.655, 39.619, "후군 · 신세웅"], "front": [125.656, 39.645, "먼저 건넌 앞쪽 대열"],
+    "gog_f": [125.655, 39.605, "고구려군"], "nbank": [125.656, 39.656, "북쪽 · 압록강 방향"],
 }
 V = {
-    "east": {"center": [117.0, 37.0], "span": 24.0}, "liaodong": {"center": [123.7, 40.4], "span": 6.6},
-    "sea": {"center": [122.7, 38.4], "span": 7.4}, "nw": {"center": [125.1, 39.6], "span": 2.8},
-    "pyong": {"center": [125.77, 39.09], "span": 0.5}, "field": {"center": [125.66, 39.623], "span": 0.16},
+    "east": {"center": [117.0, 37.0], "span": 24.0}, "liaodong": {"center": [123.6, 40.55], "span": 7.2},
+    "sea": {"center": [122.7, 38.4], "span": 7.4}, "nw": {"center": [125.0, 39.63], "span": 3.6},
+    "pyong": {"center": [125.76, 39.08], "span": 0.62}, "field": {"center": [125.656, 39.627], "span": 0.2},
 }
 LAND = {"home": ["408", "410", "156"], "foreign": ["392", "496"]}
 
@@ -221,7 +221,7 @@ LIAO = [[123.6, 43.2], [123.2, 42.6], [122.8, 42.1], [122.5, 41.6], [122.35, 41.
 YALU = [[126.9, 41.75], [126.3, 41.4], [125.7, 40.95], [125.3, 40.65], [124.9, 40.45], [124.6, 40.25], [124.4, 40.1], [124.25, 39.95], [124.15, 39.82]]
 CHONG = [[126.7, 40.4], [126.3, 40.05], [126.05, 39.85], [125.85, 39.7], [125.72, 39.64], [125.66, 39.625], [125.58, 39.61], [125.43, 39.58]]
 TAEDONG = [[126.6, 39.75], [126.25, 39.45], [125.95, 39.2], [125.82, 39.07], [125.75, 39.0], [125.6, 38.93], [125.45, 38.85], [125.2, 38.73], [125.0, 38.7]]
-FRIVER = [[125.54, 39.613], [125.58, 39.616], [125.62, 39.622], [125.66, 39.625], [125.7, 39.624], [125.74, 39.632], [125.79, 39.642]]
+FRIVER = [[125.55, 39.6], [125.573, 39.611], [125.59, 39.619], [125.61, 39.626], [125.628, 39.626], [125.659, 39.631], [125.684, 39.637], [125.709, 39.645], [125.737, 39.655], [125.761, 39.663]]  # OSM 청천강 본류에 맞춤
 CANAL = [[119.42, 32.39], [118.3, 33.6], [117.2, 34.8], [116.6, 36.6], [116.3, 38.3], [116.0, 39.6]]
 RIVER = lambda path, at=0, on=None, color="#5aa0d8": dict({"k": "line", "path": path, "color": color, "glow": bool(on)}, **({"on": on} if on else {"at": at}))
 RIVS = lambda: [RIVER(LIAO), RIVER(YALU), RIVER(CHONG), RIVER(TAEDONG)]
@@ -272,9 +272,9 @@ GOG_C = "#1f5fbf"
 
 # --- 살수 나루 대열 (모식 · 강은 동서로 흐름, 수나라는 남쪽 기슭에서 북쪽으로 건넘) ---
 # phalanx face: 경로가 서→동이면 face 1 = 남쪽(화면 아래) · face -1 = 북쪽(화면 위)
-SUI_S = [[125.643, 39.607], [125.677, 39.607]]   # 남쪽 기슭 · 아직 건너지 않은 쪽(후군)
-SUI_N = [[125.643, 39.645], [125.677, 39.645]]   # 북쪽 기슭 · 먼저 건넌 앞쪽
-GOG_L = [[125.645, 39.585], [125.675, 39.585]]   # 뒤쫓는 고구려군
+SUI_S = [[125.638, 39.62], [125.672, 39.623]]   # 남쪽 기슭 · 아직 건너지 않은 쪽(후군)
+SUI_N = [[125.64, 39.643], [125.674, 39.648]]   # 북쪽 기슭 · 먼저 건넌 앞쪽
+GOG_L = [[125.64, 39.606], [125.67, 39.607]]   # 뒤쫓는 고구려군
 
 
 def SUI(path=SUI_S, face=-1, run=0, on=None, at=0, depth=None, **kw):
@@ -294,12 +294,12 @@ def GOG(run=0, on=None, at=0, **kw):
 
 
 FBASE = lambda: [RIVER(FRIVER)]
-FIELD = lambda items, tilt=30, **kw: m("field", "field", FBASE() + items, tilt=tilt, **kw)
-NW = lambda items, tilt=14, **kw: m("nw", "nw", RIVS() + items, tilt=tilt, **kw)
-LD = lambda items, tilt=12, **kw: m("liaodong", "liaodong", RIVS() + items, tilt=tilt, **kw)
+FIELD = lambda items, tilt=20, **kw: m("field", "field", FBASE() + items, tilt=tilt, **kw)
+NW = lambda items, tilt=8, **kw: m("nw", "nw", RIVS() + items, tilt=tilt, **kw)
+LD = lambda items, tilt=8, **kw: m("liaodong", "liaodong", RIVS() + items, tilt=tilt, **kw)
 EAST = lambda items, tilt=10, **kw: m("east", "east", RIVS() + items, tilt=tilt, **kw)
 SEA = lambda items, tilt=10, **kw: m("sea", "sea", RIVS() + items, tilt=tilt, **kw)
-PY = lambda items, tilt=22, **kw: m("pyong", "pyong", [RIVER(TAEDONG), zone(PY_Z, None, 0, color="#8a7a5a")] + items, tilt=tilt, **kw)
+PY = lambda items, tilt=12, **kw: m("pyong", "pyong", [RIVER(TAEDONG), zone(PY_Z, None, 0, color="#8a7a5a")] + items, tilt=tilt, **kw)
 LEG = [{"icon": "enemy", "text": "수나라군", "color": SUI_C}, {"icon": "ally", "text": "고구려군", "color": GOG_C}]
 LEG_R = LEG + [{"icon": "line", "text": "강", "color": "#5aa0d8"}]
 FSCALE = "2 km"
@@ -315,7 +315,7 @@ SOUTHZ = [[100.0, 33.0], [110.0, 32.5], [119.0, 33.0], [121.5, 30.0], [118.0, 24
 BASE_E = lambda: [zone(SUIZ, None, 0, color=SUI_C), zone(GOGZ, None, 0, color=GOG_C)]
 
 # ===== 제1막 · 콜드 오프닝 (0~10초 사건 직격 → 모순 3단 → X 반전 → 중앙 질문 카드 → 타이틀) =====
-sc(2, m("east", "field", FBASE() + [SUI(at=0.45), LOCK("ford", 2.2, "살수")], flight=["east", "liaodong", "nw", "field"], flightDur=5.0, hud=True, tilt=30),
+sc(2, m("east", "field", FBASE() + [SUI(at=0.45), LOCK("ford", 2.2, "살수")], flight=["east", "liaodong", "nw", "field"], flightDur=5.0, hud=True, tilt=20),
    date="612. 7", legend=LEG_R, scale=FSCALE,
    hook={"hud": [HUD("612년 7월", "한반도 북쪽의 강 · 살수", "오늘날 청천강으로 보는 것이 통설", on="살수입니다")]}, sfx=SW(0) + PING(2.0), src=[1, 2])
 sc(1, ai("sui_river_retreat"), label=DRAMA, src=[2])
@@ -329,7 +329,7 @@ sc(1, LD([dash_r(FLEE, 0.1), LOCK("liaodong", on="요동까지", text="요동성
    hook={"hud": [HUD("2,700", "살아 돌아간 사람", "『삼국사기』 · 『수서』", color="#FF3B30", on="이천칠백")]}, src=[2, 3])
 sc(1, punch("100명 중 1명도 못 돌아왔다"), src=[2])
 sc(2, black("강을 막았다가 둑을 터뜨렸다?", "기록에는 없다"), hook={"neg": {"text": "둑을 터뜨렸다", "on": "둑을", "xOn": "없습니다"}})
-sc(1, FIELD([SUI(), GOG()], tilt=28), legend=LEG_R, scale=FSCALE, hook={"question": {"text": QUESTION, "at": 0.02}})
+sc(1, FIELD([SUI(), GOG()]), legend=LEG_R, scale=FSCALE, hook={"question": {"text": QUESTION, "at": 0.02}})
 sc(1, {"type": "titlecard", "title": "일곱 번 이기고 사라졌다", "sub": "살수대첩 · 612년", "at": 0, "q": pin("anju")}, flash=True)
 next_act()
 
@@ -477,7 +477,7 @@ next_act()
 
 # ===== 제6막 · 살수 =====
 MID.append(nid())
-sc(2, FIELD([SUI(), LOCK("ford", on="살수에", text="살수")], tilt=30), pauseBefore=0.5, chapter={"num": "제6막", "title": "살수"}, date="612. 7. 24", legend=LEG_R, scale=FSCALE, sfx=SW(0), src=[2, 3])
+sc(2, FIELD([SUI(), LOCK("ford", on="살수에", text="살수")]), pauseBefore=0.5, chapter={"num": "제6막", "title": "살수"}, date="612. 7. 24", legend=LEG_R, scale=FSCALE, sfx=SW(0), src=[2, 3])
 sc(1, FIELD([SUI(), GOG(), badge("gog_f", "바짝 붙은 고구려군", GOG_C, on="바짝", dy=60)]), scale=FSCALE, src=[3])
 sc(2, FIELD([SUI(), GOG(), ring("ford", 1.2, "진을 풀어야 건넌다", "#ffd400", on="진을")]), scale=FSCALE)
 sc(1, FIELD([SUI(run=60, on="강으로"), GOG()]), scale=FSCALE, src=[3])
@@ -511,7 +511,7 @@ sc(2, ai("river_memorial", lower={"date": "오늘날", "title": "살수", "sub":
 next_act()
 
 # ===== 제7막 · 답 =====
-sc(2, FIELD([SUI(SUI_N, at=0), GOG(80, at=0)], tilt=28), hook={"question": {"text": QUESTION, "on": "왜", "kicker": "■ 답 ■"}}, pauseBefore=0.5,
+sc(2, FIELD([SUI(SUI_N, at=0), GOG(80, at=0)]), hook={"question": {"text": QUESTION, "on": "왜", "kicker": "■ 답 ■"}}, pauseBefore=0.5,
    chapter={"num": "제7막", "title": "답"}, legend=LEG_R, scale=FSCALE, sfx=SW(0))
 sc(3, LD([red_a(TO_YALU, 0, 1.2), badge("yalu_w", "100일치 식량 → 굶주림", SUI_C, on="굶주림을", dy=-70)]), legend=LEG_R, scale="100 km", src=[2, 3])
 sc(3, LD([unit("liaodong", "무너지지 않은 성", "blue", 0, pulse=True), red_a(TO_YALU, 0, 1.2), dash_r(NAVY_BACK, on="수군마저")]), src=[3])
