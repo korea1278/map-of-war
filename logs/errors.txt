@@ -91,3 +91,4 @@
 2026-12-02 13:07:25 image yangdi_end (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
 2026-12-02 13:07:25 ep09-salsu: ⚠ 그림 yangdi_end 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
 2026-12-02 13:28:16 ep09-salsu: 목소리↔대본 대조 — 빠짐·덧붙음 22곳 (logs/asr_check_ep09-salsu.txt 확인)
+2026-12-02 13:52:02 ep09-salsu: 새 그림 25장 (cloudflare) · 약 1450뉴런 사용 (하루 무료 1만, 두 저장소 공용)
