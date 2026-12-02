@@ -1630,6 +1630,26 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep08-feishui/ai/thumb_bg3.jpg", tag: "383 | 회수", tagStyle: "yellow", line1: "[적의 부탁]을 들어준", line2: "황제의 최후", label: undefined }, // 인물 감정형 · 무너지는 대군을 보는 황제
     ],
   }, // ALTS:ep08-feishui n=3
+  // EP09 살수 (612): 재연 그림(thumb_bg) 컬러 — 밝은 낮 위에서 본 넓은 강, 붉은 깃발의 거대한 대군이 강 한가운데 반쯤 건넌 채 갇히고 푸른 깃발의 고구려군이 뒤를 들이침
+  // v5 'TV 우선' — 글자는 위쪽 46% 안, 주인공(강에 갇힌 대군 + 뒤를 치는 고구려군)은 가운데~아래. 숫자는 research.md (『삼국사기』 30만 5천 · 2,700 [2][3])
+  // 2026-12-01 표준: 맞서는 두 숫자는 다른 색 — 강한 쪽(30만 5천) 빨강 · 약한 쪽(2,700명) 노랑, 2줄째는 흰색 · 2026-12-02 두 줄 어감 확인(조사 겹침 없음)
+  "ep09-salsu": {
+    bg: "ep/ep09-salsu/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "살수 | 612",
+    tagStyle: "red",
+    line1: "[30만 5천] 중 {2,700명}만",
+    line2: "살아 돌아온 이유",
+    label: { text: "강 한가운데 갇힌 수나라 대군", x: 960, y: 700, style: "yellow" },
+    why: { q: "30만 대군이 어떻게 100명 중 1명도 못 돌아갔나?", e: "의아함 · 통쾌함" },
+    alts: [
+      { tag: "일곱 번 이겼다", tagStyle: "black", line1: "일곱 번 다 이기고", line2: "{30만이 사라졌다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep09-salsu/ai/thumb_bg3.jpg", tag: "적진에 들어간 장수", tagStyle: "cream", line1: "항복하러 [적진에] 간", line2: "총사령관의 정체", label: undefined }, // 미스터리형 · 언덕 위 장수와 대군
+      { bg: "ep/ep09-salsu/ai/thumb_bg2.jpg", tag: "612 | 청천강", tagStyle: "yellow", line1: "강을 [반쯤] 건넜을 때", line2: "무슨 일이 벌어졌나", label: undefined }, // 질문형 · 강으로 내달리는 고구려 기병
+    ],
+  }, // ALTS:ep09-salsu n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
