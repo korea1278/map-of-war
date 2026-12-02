@@ -47,3 +47,47 @@
 2026-11-30 07:41:29 ep07-redcliffs: 러닝타임 20분 4초 — 목표 20분 26초와 10초 이상 차이 (대본 분량 조정 필요)
 2026-12-01 12:39:16 ep08-feishui: 새 그림 30장 (cloudflare) · 약 1740뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-12-01 12:56:09 ep08-feishui: 목소리↔대본 대조 — 빠짐·덧붙음 8곳 (logs/asr_check_ep08-feishui.txt 확인)
+2026-12-02 12:22:45 ep09-salsu: 이미지 엔진 cloudflare 크레딧·권한 문제(429 {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgra) → 이번 실행은 대체 경로 사용
+2026-12-02 12:23:05 ep09-salsu: 그림 bury_grain → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:25:07 image envoy_surrender (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:25:07 ep09-salsu: ⚠ 그림 envoy_surrender 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:26:29 ep09-salsu: 그림 feigned_retreat → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:27:50 ep09-salsu: 그림 flight_north → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:29:11 ep09-salsu: 그림 generals_tent → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:30:32 ep09-salsu: 그림 grand_canal → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:31:55 ep09-salsu: 그림 heavy_pack → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:33:57 image hungry_faces (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:33:58 ep09-salsu: ⚠ 그림 hungry_faces 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:34:18 ep09-salsu: 그림 liaodong_siege → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:35:38 ep09-salsu: 그림 poem_letter → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:37:00 ep09-salsu: 그림 pontoon_short → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:38:21 ep09-salsu: 그림 pyongyang_wall → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:39:41 ep09-salsu: 그림 river_chaos → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:41:02 ep09-salsu: 그림 river_crossing → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:43:02 image river_memorial (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:43:03 ep09-salsu: ⚠ 그림 river_memorial 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:43:24 ep09-salsu: 그림 river_rear_attack → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:44:45 ep09-salsu: 그림 square_march → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-02 12:46:45 image sui_river_retreat (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:46:46 ep09-salsu: ⚠ 그림 sui_river_retreat 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:48:48 image temple_ambush (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:48:49 ep09-salsu: ⚠ 그림 temple_ambush 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:50:50 image thumb_bg (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:50:50 ep09-salsu: ⚠ 그림 thumb_bg 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:52:59 image thumb_bg2 (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:53:00 ep09-salsu: ⚠ 그림 thumb_bg2 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:55:07 image thumb_bg3 (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:55:07 ep09-salsu: ⚠ 그림 thumb_bg3 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:57:14 image turk_tent (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:57:14 ep09-salsu: ⚠ 그림 turk_tent 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 12:59:15 image wall_repair (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 12:59:15 ep09-salsu: ⚠ 그림 wall_repair 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 13:01:18 image wendi_storm (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 13:01:18 ep09-salsu: ⚠ 그림 wendi_storm 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 13:03:20 image yalu_cross (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 13:03:20 ep09-salsu: ⚠ 그림 yalu_cross 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 13:05:23 image yangdi_angry (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 13:05:24 ep09-salsu: ⚠ 그림 yangdi_angry 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 13:07:25 image yangdi_end (pollinations 대체): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
+2026-12-02 13:07:25 ep09-salsu: ⚠ 그림 yangdi_end 생성 실패 → 어두운 자리 표시 그림으로 렌더 계속 (업로드 전 교체 필요): 503 application/json; charset=utf-8 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The C
+2026-12-02 13:28:16 ep09-salsu: 목소리↔대본 대조 — 빠짐·덧붙음 22곳 (logs/asr_check_ep09-salsu.txt 확인)
