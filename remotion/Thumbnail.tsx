@@ -1650,6 +1650,26 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep09-salsu/ai/thumb_bg2.jpg", tag: "612 | 청천강", tagStyle: "yellow", line1: "강을 [반쯤] 건넜을 때", line2: "무슨 일이 벌어졌나", label: undefined }, // 질문형 · 강으로 내달리는 고구려 기병
     ],
   }, // ALTS:ep09-salsu n=3
+  // EP10 야르무크 (636): 재연 그림(thumb_bg) 컬러 — 밝은 낮 위에서 본 황금빛 고원, 붉은 깃발의 동로마 대군이 깊은 협곡 끝에 몰리고 푸른 깃발의 아랍 기병이 뒤로 돌아 들어옴 · 협곡 위 돌다리
+  // v5 'TV 우선' — 글자는 위쪽 46% 안, 주인공(협곡 끝에 몰린 대군 + 돌다리)은 가운데~아래. 병력 숫자는 출처끼리 크게 달라(research.md) 썸네일에 쓰지 않음
+  // 2026-12-02 두 줄 어감 확인(조사 겹침 없음)
+  "ep10-yarmouk": {
+    bg: "ep/ep10-yarmouk/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "야르무크 | 636",
+    tagStyle: "red",
+    line1: "나흘을 [밀어붙인] 제국이",
+    line2: "협곡 끝에 갇힌 이유",
+    label: { text: "협곡 끝에 몰린 동로마 대군", x: 960, y: 700, style: "yellow" },
+    why: { q: "이기고 있던 제국 군대가 왜 퇴로 없는 협곡 끝에 섰나?", e: "의아함 · 통쾌함" },
+    alts: [
+      { tag: "퇴로를 끊었다", tagStyle: "black", line1: "다리 하나를 빼앗자", line2: "{제국이 무너졌다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep10-yarmouk/ai/thumb_bg2.jpg", tag: "아인 다카르 다리", tagStyle: "cream", line1: "그날 밤 [다리 위]에", line2: "누가 서 있었나", label: undefined }, // 미스터리형 · 협곡 위 돌다리의 기병
+      { bg: "ep/ep10-yarmouk/ai/thumb_bg3.jpg", tag: "636 | 시리아", tagStyle: "yellow", line1: "황제가 [작별]을 고한", line2: "엿새간의 싸움", label: undefined }, // 인물 감정형 · 측면을 치는 아랍 기병
+    ],
+  }, // ALTS:ep10-yarmouk n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
