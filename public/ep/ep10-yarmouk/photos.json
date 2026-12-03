@@ -1,0 +1,57 @@
+{
+ "s009-photo#0": {
+  "file": "photos/s009_photo_0.jpg",
+  "title": "File:Hayton BNF886 9v.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Hayton_BNF886_9v.jpg",
+  "w": 1587,
+  "h": 843,
+  "pin": "File:Hayton BNF886 9v.jpg",
+  "cands": []
+ },
+ "s013-photo#0": {
+  "file": "photos/s013_photo_0.jpg",
+  "title": "File:Heraclius with sons.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Heraclius_with_sons.jpg",
+  "w": 1000,
+  "h": 538,
+  "pin": "File:Heraclius with sons.jpg",
+  "cands": []
+ },
+ "s035-photo#0": {
+  "file": "photos/s035_photo_0.jpg",
+  "title": "File:Heraclius with sons.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Heraclius_with_sons.jpg",
+  "w": 1000,
+  "h": 538,
+  "pin": "File:Heraclius with sons.jpg",
+  "cands": []
+ },
+ "s054-photo#0": {
+  "file": "photos/s054_photo_0.jpg",
+  "title": "File:Yarmouk River from Israel 1.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yarmouk_River_from_Israel_1.jpg",
+  "w": 1920,
+  "h": 1238,
+  "pin": "File:Yarmouk River from Israel 1.jpg",
+  "cands": []
+ },
+ "s162-photo#0": {
+  "file": "photos/s162_photo_0.jpg",
+  "title": "File:Z Yarmouk River Himma JO.JPG",
+  "credit": "출처: Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Z_Yarmouk_River_Himma_JO.JPG",
+  "w": 1920,
+  "h": 1280,
+  "pin": "File:Z Yarmouk River Himma JO.JPG",
+  "cands": []
+ }
+}
