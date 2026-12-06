@@ -1670,6 +1670,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep10-yarmouk/ai/thumb_bg3.jpg", tag: "636 | 시리아", tagStyle: "yellow", line1: "황제가 [작별]을 고한", line2: "엿새간의 싸움", label: undefined }, // 인물 감정형 · 측면을 치는 아랍 기병
     ],
   }, // ALTS:ep10-yarmouk n=3
+  "ep11-manzikert": {
+    bg: "ep/ep11-manzikert/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "만지케르트 | 1071",
+    tagStyle: "red",
+    line1: "하루 종일 [도망치던] 군대가",
+    line2: "황제를 {사로잡은} 이유",
+    label: { text: "포위된 동로마 황제", x: 960, y: 700, style: "yellow" },
+    why: { q: "물러나기만 하던 쪽이 어떻게 황제를 사로잡았나?", e: "의아함" },
+    alts: [
+      { tag: "800년 만의 일", tagStyle: "black", line1: "로마 황제가 [산 채로]", line2: "{붙잡혔다}", box2: true }, // 단정 반전형 · 숫자
+      { bg: "ep/ep11-manzikert/ai/thumb_bg2.jpg", tag: "만지케르트 | 1071", tagStyle: "cream", line1: "평화를 [거절한] 황제", line2: "그날 밤 {포로}가 되다", label: undefined }, // 인물 감정형
+      { bg: "ep/ep11-manzikert/ai/thumb_bg3.jpg", tag: "등 뒤의 배신", tagStyle: "yellow", line1: "황제의 [등 뒤]를 맡은", line2: "예비대는 어디 있었나", label: undefined }, // 미스터리형
+    ],
+  }, // ALTS:ep11-manzikert n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
