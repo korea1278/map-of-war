@@ -1684,7 +1684,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     alts: [
       { tag: "800년 만의 일", tagStyle: "black", line1: "로마 황제가 [산 채로]", line2: "{붙잡혔다}", box2: true }, // 단정 반전형 · 숫자
       { bg: "ep/ep11-manzikert/ai/thumb_bg2.jpg", tag: "만지케르트 | 1071", tagStyle: "cream", line1: "평화를 [거절한] 황제", line2: "그날 밤 {포로}가 되다", label: undefined }, // 인물 감정형
-      { bg: "ep/ep11-manzikert/ai/thumb_bg3.jpg", tag: "등 뒤의 배신", tagStyle: "yellow", line1: "황제의 [등 뒤]를 맡은", line2: "예비대는 어디 있었나", label: undefined }, // 미스터리형
+      { bg: "ep/ep11-manzikert/ai/thumb_bg.jpg", bgPos: "70% 70%", tag: "등 뒤의 배신", tagStyle: "yellow", line1: "황제의 [등 뒤]를 맡은", line2: "예비대는 어디 있었나", label: undefined }, // 미스터리형
     ],
   }, // ALTS:ep11-manzikert n=3
 };
