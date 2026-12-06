@@ -828,5 +828,35 @@
   "south": 32.65787573695529,
   "w": 2816,
   "h": 2048
+ },
+ {
+  "name": "anatolia_sea",
+  "file": "geo/anatolia_sea.webp",
+  "west": 22.5,
+  "east": 47.8125,
+  "north": 43.06888777416961,
+  "south": 34.307143856288036,
+  "w": 2304,
+  "h": 1024
+ },
+ {
+  "name": "vanlake",
+  "file": "geo/vanlake.webp",
+  "west": 41.1328125,
+  "east": 44.296875,
+  "north": 39.909736234537185,
+  "south": 37.99616267972812,
+  "w": 2304,
+  "h": 1792
+ },
+ {
+  "name": "malazgirt_zoom",
+  "file": "geo/malazgirt_zoom.webp",
+  "west": 42.36328125,
+  "east": 42.7587890625,
+  "north": 39.19820534889481,
+  "south": 38.95940879245422,
+  "w": 2304,
+  "h": 1792
  }
 ]
