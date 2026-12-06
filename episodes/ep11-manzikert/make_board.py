@@ -238,9 +238,9 @@ P = {
     "byz_adv": [42.55, 39.06, "동로마 가운데"], "plain": [42.55, 39.07, "만지케르트 남쪽 평원"],
 }
 V = {
-    "region": {"center": [38.5, 37.0], "span": 26.0}, "anatolia": {"center": [35.5, 39.0], "span": 16.0},
+    "region": {"center": [38.5, 37.0], "span": 26.0}, "anatolia": {"center": [35.2, 39.4], "span": 20.0},
     "east": {"center": [41.2, 39.3], "span": 8.0}, "van": {"center": [42.55, 38.95], "span": 1.6},
-    "field": {"center": [42.55, 39.07], "span": 0.24},
+    "field": {"center": [42.55, 39.066], "span": 0.36},
 }
 LAND = {"home": ["792"], "foreign": ["760", "368", "364", "051", "268", "031", "300", "100", "196", "422"]}
 
@@ -314,11 +314,11 @@ VAN = lambda items, tilt=10, **kw: m("van", "van", [zone(VANZ, None, 0, color="#
 EAST = lambda items, tilt=8, **kw: m("east", "east", [zone(VANZ, None, 0, color="#5aa0d8")] + items, tilt=tilt, **kw)
 ANA = lambda items, tilt=6, **kw: m("anatolia", "anatolia", [zone(VANZ, None, 0, color="#5aa0d8")] + items, tilt=tilt, **kw)
 REG = lambda items, tilt=6, **kw: m("region", "region", [zone(VANZ, None, 0, color="#5aa0d8")] + items, tilt=tilt, **kw)
-ZB = lambda at=0, text=None, on=None: zone(BYZZ, text, at, on, color=BYZ_C)
-ZS = lambda at=0, text=None, on=None: zone(SELZ, text, at, on, color=SEL_C)
+ZB = lambda at=0, text=None, on=None: dict(zone(BYZZ, text, at, on, color=BYZ_C), op=0.42)
+ZS = lambda at=0, text=None, on=None: dict(zone(SELZ, text, at, on, color=SEL_C), op=0.42)
 LEG = [{"icon": "enemy", "text": "동로마군", "color": BYZ_C}, {"icon": "ally", "text": "셀주크군", "color": SEL_C}]
 LEG_V = LEG + [{"icon": "line", "text": "반 호수", "color": "#5aa0d8"}]
-FSCALE = "2 km"
+FSCALE = "5 km"
 QUESTION = "하루 종일 물러나던 군대가\n어떻게 해 질 녘\n황제를 사로잡았을까"
 
 # ===== 제1막 · 콜드 오프닝 (사건 직격 → 모순 3단 → X 반전 → 중앙 질문 카드 → 타이틀) =====
@@ -499,11 +499,11 @@ sc(1, ANA([ZB(), LOCK("cappadocia", 0, "항복"), badge("cappadocia", "목숨만
 sc(2, ANA([ZB(), LOCK("prote", on="프로티에서")]), date="1072", legend=LEG, scale="300 km", src=[4, 8])
 sc(1, ANA([ZB(), ZS(), LOCK("prote", 0, "프로티섬"), badge("anatolia_c", "술탄과의 약속도 사라지다", "#111", on="약속도", dy=-60)]), legend=LEG, scale="300 km")
 sc(2, globe([42.5, 39.1], [64.5, 39.0], [[42.53, 39.14], [52.0, 38.5], [64.5, 39.0]],
-            [{"ll": [42.53, 39.14], "text": "만지케르트"}, {"ll": [64.5, 39.0], "text": "동쪽 원정길 · 1072년 말", "on": "원정길에서"}], on="원정길에서", dur=3.6), src=[5])
+            [{"ll": [64.5, 39.0], "text": "동쪽 원정길 · 1072년 말", "on": "원정길에서"}], on="원정길에서", dur=3.6), src=[5])
 sc(1, ANA([ZB(), ZS()] + [dash_b(f, on="밀려들기") for f in FLOOD]), legend=LEG, scale="300 km", src=[1, 2])
 sc(1, ANA([ZS(), LOCK("nicaea", on="니케아가"), LOCK("const", 0, "콘스탄티노폴리스")]), date="1077 무렵", src=[1, 2])
 sc(2, globe([29.0, 41.0], [12.5, 41.9], [[28.98, 41.01], [21.0, 40.5], [12.48, 41.9]],
-            [{"ll": [28.98, 41.01], "text": "콘스탄티노폴리스"}, {"ll": [12.48, 41.9], "text": "로마 · 교황", "on": "교황에게"}], on="교황에게", dur=3.6))
+            [{"ll": [12.48, 41.9], "text": "로마 · 교황", "on": "교황에게"}], on="교황에게", dur=3.6))
 sc(2, m("van", "field", [BYZ(), SEL(), LOCK("byz_c", 0.2, "황제")], flight=["van", "field"], flightDur=3.0, tilt=14), legend=LEG, scale=FSCALE)
 sc(2, FIELD([BYZ(path=BYZ_A), SEL(path=SEL_B, bend=40), badge("sel_c", "답은 화살 비가 아니다", SEL_C, on="화살", dy=70)]), legend=LEG, scale=FSCALE)
 sc(1, FIELD([BYZ(path=BYZ_A, run=-40, on="등을"), dash_r(RET, on="늘어지고"), SEL(path=SEL_B, wrap=60, wrapOn="등을")]), legend=LEG, scale=FSCALE)

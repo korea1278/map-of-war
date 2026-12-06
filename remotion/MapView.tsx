@@ -629,7 +629,8 @@ export const MapView: React.FC<{ tl: Timeline }> = ({ tl }) => {
       const cx = pts.reduce((a, p) => a + p[0], 0) / pts.length,
         cy = pts.reduce((a, p) => a + p[1], 0) / pts.length;
       svgItems.push(
-        <g key={i} opacity={k}>
+        // EP11: it.op(0~1)로 영역 빗금을 옅게 — 넓은 제국 영역이 지형·라벨을 덮지 않게 (없으면 예전 그대로)
+        <g key={i} opacity={k * (it.op ?? 1)}>
           <defs>
             <pattern id={pid} width={18} height={18} patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
               <rect width={18} height={18} fill={c} opacity={0.22} />
