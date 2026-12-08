@@ -1687,6 +1687,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep11-manzikert/ai/thumb_bg.jpg", bgPos: "70% 70%", tag: "등 뒤의 배신", tagStyle: "yellow", line1: "황제의 [등 뒤]를 맡은", line2: "예비대는 어디 있었나", label: undefined }, // 미스터리형
     ],
   }, // ALTS:ep11-manzikert n=3
+  "ep12-stirlingbridge": {
+    bg: "ep/ep12-stirlingbridge/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "스털링 다리 | 1297",
+    tagStyle: "red",
+    line1: "[9천] 대군이 다리 하나에",
+    line2: "{무너진} 이유",
+    label: { text: "기병 2기 너비의 나무다리", x: 960, y: 700, style: "yellow" },
+    why: { q: "두 배 가까운 대군이 왜 좁은 다리 하나에서 무너졌나?", e: "의아함" },
+    alts: [
+      { tag: "반만 건너게 했다", tagStyle: "black", line1: "절반만 [건너오게] 두고", line2: "{다리 끝을 막았다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep12-stirlingbridge/ai/thumb_bg2.jpg", tag: "1297 | 스코틀랜드", tagStyle: "cream", line1: "[몇 시간]을 기다린", line2: "반란군의 {계산}", label: undefined }, // 인물 감정형
+      { bg: "ep/ep12-stirlingbridge/ai/thumb_bg3.jpg", tag: "충고를 무시한 대가", tagStyle: "yellow", line1: "[여울]로 가자는 말을", line2: "왜 {무시했나}", label: undefined }, // 미스터리형
+    ],
+  }, // ALTS:ep12-stirlingbridge n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
