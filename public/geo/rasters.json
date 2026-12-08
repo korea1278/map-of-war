@@ -858,5 +858,35 @@
   "south": 38.95940879245422,
   "w": 2304,
   "h": 1792
+ },
+ {
+  "name": "britain_sea",
+  "file": "geo/britain_sea.webp",
+  "west": -11.25,
+  "east": 2.8125,
+  "north": 60.239811169998916,
+  "south": 48.922499263758255,
+  "w": 1280,
+  "h": 1792
+ },
+ {
+  "name": "forth_sea",
+  "file": "geo/forth_sea.webp",
+  "west": -4.921875,
+  "east": -2.109375,
+  "north": 56.752722872057355,
+  "south": 55.77657301866769,
+  "w": 2048,
+  "h": 1280
+ },
+ {
+  "name": "stirling_zoom",
+  "file": "geo/stirling_zoom.webp",
+  "west": -4.02099609375,
+  "east": -3.8671875,
+  "north": 56.15778819063682,
+  "south": 56.0965557505683,
+  "w": 1792,
+  "h": 1280
  }
 ]
