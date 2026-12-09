@@ -78,6 +78,8 @@ def sc(n, visual, **kw):
 def m(fr, to=None, items=None, **kw):
     v = {"type": "map", "from": fr, "to": to or fr, "items": items or []}
     v.update(kw)
+    if "counters" in v:
+        v.setdefault("counterTop", 340)  # 범례(4줄)와 겹치지 않게
     return v
 
 
@@ -158,6 +160,7 @@ def cnt(to, unit, label, on=None, at=None, frm=0, fmt=None, dur=1.6):
 
 # 사진: 위키미디어 공용 파일명을 웹 검색으로 확인한 것만 (2026-12-09)
 PH = {
+    # ⚠️ nuova·cavalry·infantry = 바티칸 도서관 워터마크(ALL RIGHTS RESERVED)가 찍혀 있어 쓰지 않음 (2026-12-09 미리보기)
     "nuova": ("File:Guldensporenslag (Bataille de Courtrai) 1302 Nuova Cronica.jpg", "조반니 빌라니 『새 연대기』 삽화 · 14세기 · 바티칸 도서관", ("쿠르트레 전투", "14세기 삽화")),
     "cavalry": ("File:Cavalerie Guldensporenslag (Bataille de Courtrai) 1302 Nuova Cronica.jpg", "『새 연대기』 삽화 · 프랑스 기병 · 14세기", ("프랑스 기병", "14세기 삽화")),
     "infantry": ("File:Vlaamse Infanterie Guldensporenslag (Bataille de Courtrai) 1302 Nuova Cronica.jpg", "『새 연대기』 삽화 · 플랑드르 보병 · 14세기", ("플랑드르 보병", "14세기 삽화")),
@@ -227,7 +230,7 @@ P = {
     # --- 서유럽 · 플랑드르 ---
     "paris": [2.352, 48.857, "파리"], "bruges": [3.2247, 51.2093, "브뤼헤"], "ghent": [3.7174, 51.0543, "헨트"], "ypres": [2.885, 50.851, "이프르"],
     "courtrai": [3.2658, 50.8275, "쿠르트레"], "lille": [3.0573, 50.6292, "릴"], "arras": [2.781, 50.291, "아라스"], "bulskamp": [2.65, 51.04, "불스캄프"],
-    "london": [-0.128, 51.507, "런던"], "namur": [4.867, 50.467, "나뮈르"], "julich": [6.361, 50.922, "윌리크"], "zeeland": [3.75, 51.5, "제일란트"],
+    "london": [-0.128, 51.507, "런던"], "namur": [4.867, 50.467, "나뮈르"], "julich": [6.361, 50.922, "윌리크"], "zeeland": [3.75, 51.32, "제일란트"],
     "mons": [3.1, 50.48, "몽상페벨"], "roosebeke": [3.005, 50.925, "로제베커"], "oxford": [-1.257, 51.752, "옥스퍼드"], "stanton": [-1.165, 51.785, "스탠턴 세인트 존"],
     "fl_c": [3.05, 51.0, "플랑드르"], "fr_c": [2.4, 48.2, "프랑스"], "eng_c": [-1.3, 52.0, "잉글랜드"], "brabant": [4.55, 50.85, "브라반트"],
     "sea_n": [2.2, 51.55, "북해"],
@@ -236,13 +239,14 @@ P = {
     "abbey": [3.2836, 50.8268, "흐로닝어 수도원"], "field": [3.2765, 50.8268, "흐로닝어 들판"], "fl_pos": [3.2768, 50.8276, "플랑드르군"],
     "fr_pos": [3.2765, 50.8222, "프랑스군"], "fr_camp": [3.2615, 50.8172, "프랑스 진영"], "brook1": [3.2735, 50.8256, "흐로닝어 개울"],
     "brook2": [3.2815, 50.8251, "큰 개울"], "reserve": [3.2768, 50.8292, "예비대"], "rear": [3.2705, 50.8186, "프랑스 후위"],
-    "baggage": [3.2652, 50.8165, "짐 마차"], "leie": [3.2795, 50.8348, "레이에강"], "mud": [3.2765, 50.8252, "진흙땅"], "gap": [3.2768, 50.8270, "뚫린 곳"],
+    "baggage": [3.2652, 50.8165, "짐 마차"], "leie": [3.2790, 50.8392, "레이에강"], "mud": [3.2765, 50.8252, "진흙땅"], "gap": [3.2768, 50.8270, "뚫린 곳"],
     "right": [3.2812, 50.8264, "오른쪽 끝"], "block": [3.2690, 50.8292, "막힌 길"],
 }
 V = {
-    "europe": {"center": [2.0, 50.0], "span": 9.0}, "flanders": {"center": [3.25, 50.95], "span": 1.7},
-    "field": {"center": [3.2755, 50.8262], "span": 0.05}, "town": {"center": [3.2690, 50.8282], "span": 0.036},
-    "brook": {"center": [3.2772, 50.8254], "span": 0.026},
+    # 2026-12-09 미리보기: 실제 화면 폭이 span의 약 0.6배라 모든 뷰가 좁게 보여 지명·화살표가 잘림 → 넓힘
+    "europe": {"center": [2.4, 50.2], "span": 15.0}, "flanders": {"center": [3.25, 50.92], "span": 3.2},
+    "field": {"center": [3.2760, 50.8268], "span": 0.07}, "town": {"center": [3.2680, 50.8290], "span": 0.06},
+    "brook": {"center": [3.2772, 50.8256], "span": 0.032},
 }
 LAND = {"home": ["056"], "foreign": ["250", "528", "826", "276", "442"]}
 
@@ -252,11 +256,12 @@ RIVER_C = "#5aa0d8"
 BROOK_C = "#7fb8e0"
 
 # --- 레이에강 (모식 · 오늘날 지도 기준 개략 — 쿠르트레 북쪽을 서→동으로 굽이침) ---
-LEIE = [[3.236, 50.8205], [3.2455, 50.8238], [3.2535, 50.8268], [3.2585, 50.8296], [3.2625, 50.8322], [3.2685, 50.8334], [3.2755, 50.8343],
-        [3.2825, 50.8357], [3.2885, 50.8385], [3.2935, 50.8425], [3.2985, 50.8468]]
+# 2026-12-09: courtrai_zoom.webp 래스터의 강둑을 픽셀로 읽어 다시 그림 (오늘날 운하화된 물길)
+LEIE = [[3.230, 50.8143], [3.2368, 50.8235], [3.2454, 50.8268], [3.2574, 50.8295], [3.2660, 50.8333], [3.2703, 50.8354], [3.2780, 50.8381],
+        [3.2849, 50.8436], [3.2952, 50.8479], [3.3021, 50.8517], [3.3072, 50.856]]
 # --- 개울 2줄기 (모식 · 위치는 학계에서도 논쟁) ---
 GROEN = [[3.2688, 50.8243], [3.2712, 50.8251], [3.2738, 50.8257], [3.2762, 50.8258], [3.2785, 50.8254]]
-GROTE = [[3.2785, 50.8254], [3.2808, 50.8249], [3.2832, 50.8247], [3.2856, 50.8256], [3.2872, 50.8285], [3.2882, 50.8322], [3.2878, 50.8366]]
+GROTE = [[3.2785, 50.8254], [3.2808, 50.8249], [3.2832, 50.8247], [3.2856, 50.8256], [3.2872, 50.8285], [3.2882, 50.8322], [3.2878, 50.8366], [3.2866, 50.8410], [3.2858, 50.8446]]
 DITCH = [[3.2722, 50.8263], [3.2768, 50.8265], [3.2812, 50.8259]]
 TOWNZ = [[3.2572, 50.8236], [3.2690, 50.8236], [3.2712, 50.8266], [3.2700, 50.8316], [3.2622, 50.8330], [3.2568, 50.8292]]
 ABBEYZ = [[3.2818, 50.8257], [3.2856, 50.8257], [3.2856, 50.8281], [3.2818, 50.8281]]
@@ -296,7 +301,7 @@ REBELS_IN = [[3.08, 51.24], [3.2247, 51.2093]]
 ESCAPE = [[3.2247, 51.2093], [3.12, 51.05], [3.0573, 50.68]]
 G_BRUGES = [[3.2247, 51.2093], [3.22, 51.0], [3.262, 50.84]]
 G_YPRES = [[2.885, 50.851], [3.07, 50.85], [3.25, 50.83]]
-G_ZEE = [[3.75, 51.5], [3.55, 51.25], [3.38, 51.0], [3.28, 50.84]]
+G_ZEE = [[3.75, 51.32], [3.55, 51.2], [3.38, 51.0], [3.28, 50.84]]
 G_GHENT = [[3.7174, 51.0543], [3.5, 50.94], [3.29, 50.835]]
 FR_MARCH = [[2.781, 50.291], [3.0573, 50.6292], [3.25, 50.81]]
 G_NAMUR = [[4.867, 50.467], [4.2, 50.7], [3.3, 50.83]]
@@ -316,12 +321,12 @@ TOWN_Z = lambda: dict(zone(TOWNZ, None, 0, color="#9a8f80"), op=0.42)
 ABBEY_Z = lambda: dict(zone(ABBEYZ, None, 0, color="#b49a6a"), op=0.5)
 MUD_Z = lambda at=0, on=None, t=None: dict(zone(MUDZ, t, at, on, color="#7f6a4a"), op=0.45)
 BASE = lambda: [RIV(), TOWN_Z(), ABBEY_Z(), MUD_Z()] + BRK()
-FIELD = lambda items, tilt=16, **kw: m("field", "field", BASE() + items, tilt=tilt, **kw)
+FIELD = lambda items, tilt=10, **kw: m("field", "field", BASE() + items, tilt=tilt, **kw)
 BROOK = lambda items, tilt=20, **kw: m("brook", "brook", BASE() + items, tilt=tilt, **kw)
 TOWN = lambda items, tilt=14, **kw: m("town", "town", [RIV(), TOWN_Z(), ABBEY_Z()] + BRK() + items, tilt=tilt, **kw)
-FLA = lambda items, tilt=8, **kw: m("flanders", "flanders", items, tilt=tilt, **kw)
-EUR = lambda items, tilt=6, **kw: m("europe", "europe", items, tilt=tilt, **kw)
-ZFL = lambda at=0, text=None, on=None, color=FL_C: dict(zone(FLZ, text, at, on, color=color), op=0.35)
+FLA = lambda items, tilt=0, **kw: m("flanders", "flanders", items, tilt=tilt, **kw)
+EUR = lambda items, tilt=0, **kw: m("europe", "europe", items, tilt=tilt, **kw)
+ZFL = lambda at=0, text=None, on=None, color=FL_C: dict(zone(FLZ, text, at, on, color=color), op=0.22)
 LEG = [{"icon": "enemy", "text": "프랑스군", "color": FR_C}, {"icon": "ally", "text": "플랑드르군", "color": FL_C}]
 LEG_F = LEG + [{"icon": "line", "text": "레이에강", "color": RIVER_C}, {"icon": "line", "text": "개울 · 모식", "color": BROOK_C}]
 FS = "500 m"
@@ -339,11 +344,11 @@ sc(1, ranks([5, 6, 6, 6, 6, 5], vs=[9, 10, 10, 10, 10, 9], title="기사 대 시
    hook={"hud": [HUD("유럽 최고", "프랑스 기사", "어릴 때부터 싸움만", color="#FF3B30", on="최고의")]}, src=[1])
 sc(1, FIELD([FLX(), FRX(), badge("fl_pos", "기병 10명?", FL_C, on="열 명뿐", dy=-60)]), legend=LEG_F, scale=FS,
    hook={"hud": [HUD("10명", "플랑드르 기병", "헨트 연대기", color="#FF3B30", on="열 명뿐")]}, src=[1])
-sc(1, cmp("기사 1명", "=", "보병", "10명 몫", "blue", "red"), hook={"hud": [HUD("1 : 10", "당시의 믿음", "기사 1명 = 보병 10명", color="#FF3B30", on="몫을")]}, src=[4])
+sc(1, cmp("기사 1명", "=", "보병", "10명 몫", "blue", "red"), src=[4])
 sc(2, black("숫자로 이긴 싸움?", "두 군대의 수는 비슷했다"), hook={"neg": {"text": "숫자로 이긴 싸움", "on": "숫자가", "xOn": "비슷했습니다"}}, src=[1])
 sc(1, ai("spurs_church", kb="out"), label=DRAMA, hook={"hud": [HUD("500쌍", "금빛 박차", "이튿날 교회에", color="#FF3B30", on="오백")]}, src=[1, 4])
 sc(1, FIELD([FLX(), FRX(), LOCK("mud", 0, "진흙 개울")]), legend=LEG_F, scale=FS, hook={"question": {"text": QUESTION, "at": 0.02}})
-sc(1, {"type": "titlecard", "title": "기사를 진흙에 묻었다", "sub": "쿠르트레 황금 박차 전투 · 1302년", "at": 0, "q": pin("nuova")}, flash=True)
+sc(1, {"type": "titlecard", "title": "기사를 진흙에 묻었다", "sub": "쿠르트레 황금 박차 전투 · 1302년", "at": 0, "q": pin("battle2")}, flash=True)
 next_act()
 
 # ===== 제2막 · 부자 땅을 노린 왕 =====
@@ -360,7 +365,7 @@ sc(1, EUR([ZFL(), badge("paris", "칼을 쥔 주인", FR_C, on="칼을", dy=60),
 sc(1, EUR([ZFL(), blue_a(TAX, on="세금을", w=1.2), badge("fl_c", "세금 · 간섭", FR_C, on="세금을", dy=60)]), legend=LEG, scale="200 km")
 sc(2, EUR([ZFL(), arr(ALLY, "#ffd400", w=1.0, on="잉글랜드 편에"), blue_a(INV97, on="군대를", w=1.3)]), date="1297", legend=LEG, scale="200 km", src=[1, 4])
 sc(3, globe([-0.5, 51.5], [3.0, 51.1], [[-0.13, 51.5], [1.4, 51.4], [3.2, 51.3]], [{"ll": [-0.13, 51.5], "text": "런던"}, {"ll": [3.2, 51.3], "text": "플랑드르 · 1297", "on": "에드워드가"}],
-            on="에드워드가", dur=3.4), src=[1])
+            on="에드워드가", dur=3.4, zoom={"to": 2.6, "at": 0.2, "dur": 1.6}), src=[1])
 sc(2, FLA([ZFL(), blue_a(INV97[1:], 0, 1.2), LOCK("bulskamp", on="불스캄프에서"), clash("bulskamp", on="집니다", size=0.8), unit("bulskamp", "로베르 다르투아", "blue", 1.2, pulse=True)]),
    date="1297. 8", legend=LEG, scale="50 km", src=[4])
 sc(2, ai("robert_artois", lower={"date": "1297년", "title": "아르투아 백작 로베르", "sub": "불스캄프의 승자"}), label=DRAMA, src=[4])
@@ -440,7 +445,7 @@ next_act()
 MID.append(nid())
 sc(3, FIELD([FLX(FL_ARC, on="늘어섭니다"), LOCK("leie", on="등지고", text="레이에강 · 등 뒤")]), pauseBefore=0.5, chapter={"num": "제5막", "title": "물러나라는 명령"},
    date="1302. 7. 11", clock="아침", legend=LEG_F, scale=FS, sfx=SW(0), src=[1])
-sc(4, ai("dismounted_nobles", lower={"date": "7월 11일 아침", "title": "말에서 내린 귀족들", "sub": "나뮈르의 기 · 윌리크의 빌럼"}), label=DRAMA, src=[4])
+sc(4, ph("goedendag", pos="60% 50%", marks=[mk("귀족도 말에서 내려 같은 줄에", 0.5, 0.12, "말에서")]), label=plabel("goedendag"), src=[4])
 sc(3, ai("priest_blessing", lower={"date": "7월 11일 아침", "title": "싸움 전의 기도", "sub": "전해지는 이야기"}), label=DRAMA)
 sc(4, checklist("플랑드르 지휘관들의 명령", [{"text": "포로를 잡지 말 것", "on": "첫째"}, {"text": "전리품에 손대지 말 것", "on": "둘째"}, {"text": "대열을 벗어나 쫓지 말 것", "on": "셋째"}]), src=[1, 4])
 sc(3, text("몸값 = 목숨 보험", "yellow", "지면 포로 · 몸값 내면 풀려나는 기사의 규칙"))
@@ -468,14 +473,14 @@ sc(2, BROOK([FLX(FL_ARC), FRX([[3.2728, 50.8258], [3.2804, 50.8254]], at=0), blu
 sc(3, ai("scattered_charge", lower={"date": "7월 11일", "title": "흩어진 돌격", "sub": "개울을 건넌 다음"}), label=DRAMA, src=[4])
 sc(3, BROOK([FLX(FL_ARC), FRX([[3.2730, 50.8262], [3.2802, 50.8258]], at=0), clash("gap", on="창과", size=1.0), badge("fl_pos", "창 · 고덴닥", FL_C, on="고덴닥이", dy=-60)]),
    legend=LEG_F, scale=BS, src=[1])
-sc(1, ph("cavalry", pos="50% 50%", marks=[mk("말에서 떨어진 기사", 0.5, 0.12, "떨어진")]), label=plabel("cavalry"), src=[1])
+sc(1, ph("chest", pos="50% 75%", kb="out", marks=[mk("쓰러지는 기사들", 0.5, 0.12, "떨어진")]), label=plabel("chest"), src=[1])
 sc(3, FIELD([FLX(FL_ARC), FRX([[3.2730, 50.8262], [3.2802, 50.8258]], at=0), badge("fl_pos", "포로 없음", FL_C, on="명령뿐이었죠", dy=-70)]), legend=LEG_F, scale=FS, src=[4])
 sc(2, doc("브라반트 기사들의 일화", ["프랑스 편 브라반트 기사들", "플랑드르 말로 '사자여'를 외침", "박차를 단 사람은 살려 주지 않음"], "일화", "The Low Countries [4] 요지"), src=[4])
 sc(3, FIELD([FLX(FL_ARC), RESX(on="예비대가"), red_a([[3.2768, 50.8290], [3.2768, 50.8272]], on="메웁니다", w=1.0), unit("reserve", "예비대 · 얀 판 레네서", "red", 0.6)]), legend=LEG_F, scale=FS, src=[1])
 sc(3, ranks([5, 4, 3, 3, 4, 5], vs=[10, 11, 12, 12, 11, 10], title="두꺼운 대열", labels=[{"text": "흩어진 기사", "x": 0.25, "y": 0.42}, {"text": "등을 받쳐 주는 시민군", "x": 0.75, "y": 0.42}]))
 sc(2, BROOK([FLX(FL_ARC), FRX([[3.2730, 50.8262], [3.2802, 50.8258]], at=0), ring("mud", 0.12, "앞은 창 · 뒤는 진흙", "#ffd400", on="갇힌")]), legend=LEG_F, scale=BS, src=[1])
 sc(3, FIELD([FLX(FL_ARC), blue_a(ART, on="다시", w=1.2), clash("right", on="찢었다고", size=0.9), mark("right", "blue", text="로베르 다르투아", on="끌려")]), legend=LEG_F, scale=FS, src=[4])
-sc(1, ph("nuova", pos="50% 50%"), label=plabel("nuova"), src=[1])
+sc(1, ph("battle2", pos="50% 50%"), label=plabel("battle2"), src=[1])
 sc(4, doc("이 들판에서 쓰러진 프랑스 지휘부", ["로베르 다르투아 · 총사령관", "라울 드 네슬 · 대원수", "원수 2명", "피에르 플로트 · 옛 총독 샤티용"], "전사", "research.md [1] 요지"), src=[1])
 sc(2, TOWN([unit("castle", "프랑스 수비대", "blue", 0), blue_a(SORTIE, on="뛰쳐나옵니다", w=1.0), clash("block", on="막았죠", size=0.7)]), legend=LEG_F, scale=FS, src=[1])
 sc(2, FIELD([FLX(FL_ARC), mark("rear", "blue", text="프랑스 후위 700"), dash_b(REAR_GO, on="짐"), mark("baggage", "blue", text="짐 마차", on="짐")]), legend=LEG_F, scale=FS, src=[1])
@@ -505,8 +510,8 @@ sc(1, ph("monument", pos="50% 35%", marks=[mk("600주년 기념상", 0.5, 0.12, 
 sc(2, ph("monument", pos="50% 40%", kb="out", marks=[mk("7월 11일 · 플랑드르 공동체 기념일", 0.5, 0.12, "기념일입니다")]), label=plabel("monument"), src=[1])
 sc(2, text("땅을 고르고 대열을 지키면", "yellow", "걷는 사람도 말 탄 기사를 이긴다"))
 sc(1, globe([3.3, 50.8], [-3.94, 56.09], [[3.27, 50.83], [0.5, 53.5], [-3.94, 56.09]],
-            [{"ll": [3.27, 50.83], "text": "쿠르트레 · 1302"}, {"ll": [-3.94, 56.09], "text": "배넉번 · 1314", "on": "스코틀랜드였습니다"}], on="스코틀랜드였습니다", dur=3.6))
-sc(1, {"type": "endcard", "title": "쿠르트레 들판에 쓰러진 모든 이들을 기억하며", "q": pin("battle2")}, tail=1.0)
+            [{"ll": [3.27, 50.83], "text": "쿠르트레 · 1302"}, {"ll": [-3.94, 56.09], "text": "배넉번 · 1314", "on": "스코틀랜드였습니다"}], on="스코틀랜드였습니다", dur=3.6, zoom={"to": 2.4, "at": 0.1, "dur": 1.6}))
+sc(1, {"type": "endcard", "title": "쿠르트레 들판에 쓰러진 모든 이들을 기억하며", "q": pin("monument")}, tail=1.0)
 assert CUR["i"] == len(ACTS[6]), (CUR, len(ACTS[6]))
 
 
@@ -527,7 +532,6 @@ AI = {
     "militia_guilds": RE + "a medieval Flemish town square where weavers, butchers and dyers in work clothes take up long spiked clubs and pikes from a cart, seen from behind" + END,
     "flemish_line": RE + "a long dense formation of " + FLS + " standing behind a muddy brook, a medieval town and church tower behind them, seen from behind and above" + END,
     "knight_mounted": RE + "a single heavily armored French knight on a huge barded warhorse standing still in a meadow, seen from the side at a distance, scale and weight emphasized" + END,
-    "dismounted_nobles": RE + "Flemish noblemen in mail sending their horses away to the rear and stepping into the front rank among " + FLS + ", seen from behind" + END,
     "priest_blessing": RE + "morning, a priest in plain robes walking along the front of a kneeling dense formation of town militia with pikes raised, seen from far behind" + END,
     "war_council": RE + "inside a large blue campaign tent, French noblemen in mail arguing around a table with a map, seen from far behind" + END,
     "scattered_charge": RE + "French knights on horseback struggling out of a muddy brook in disorder, horses stumbling in the mud, a dense wall of long pikes and spiked clubs waiting just ahead, seen from a distance" + END,
