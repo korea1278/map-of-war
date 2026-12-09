@@ -1704,6 +1704,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep12-stirlingbridge/ai/thumb_bg3.jpg", tag: "충고를 무시한 대가", tagStyle: "yellow", line1: "[여울]로 가자는 말을", line2: "왜 {무시했나}", label: undefined }, // 미스터리형
     ],
   }, // ALTS:ep12-stirlingbridge n=3
+  "ep13-courtrai": {
+    bg: "ep/ep13-courtrai/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "쿠르트레 | 1302",
+    tagStyle: "red",
+    line1: "[유럽 최강] 기사단이",
+    line2: "{베 짜던} 시민에게 진 이유",
+    label: { text: "진흙 개울에 멈춘 프랑스 기사", x: 960, y: 700, style: "yellow" },
+    why: { q: "유럽 최강 기사단이 왜 직조공·푸줏간 주인들에게 졌나?", e: "의아함" },
+    alts: [
+      { tag: "황금 박차 전투", tagStyle: "black", line1: "기사를 [진흙에]", line2: "{묻어 버렸다}", box2: true }, // 단정 반전형
+      { bg: "ep/ep13-courtrai/ai/thumb_bg2.jpg", tag: "1302 | 플랑드르", tagStyle: "cream", line1: "이기던 [자기 편]을", line2: "밟고 {돌격}한 기사들", label: undefined }, // 인물 감정형
+      { bg: "ep/ep13-courtrai/ai/thumb_bg3.jpg", tag: "하루 만에 | 박차 500쌍", tagStyle: "yellow", line1: "교회에 걸린 [박차 500쌍]", line2: "{주인들}은 어디 갔나", label: undefined }, // 미스터리형
+    ],
+  }, // ALTS:ep13-courtrai n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
