@@ -236,7 +236,7 @@ P = {
     "eng_c": [-1.6, 53.4, "잉글랜드"], "wales_c": [-3.7, 52.4, "웨일스"], "ire_c": [-7.6, 53.3, "아일랜드"], "highlands": [-4.8, 57.0, "고지대"],
     # --- 배넉번 근접 (모식 · 배넉번·펠스트림·로마 길·양군은 개략) ---
     "castle": [-3.9463, 56.1239, "스털링 성"], "newpark": [-3.937, 56.0945, "뉴 파크"], "ninians": [-3.939, 56.1065, "세인트 니니언스 교회"],
-    "gillies": [-3.972, 56.1065, "길리스 힐"], "burn_lbl": [-3.950, 56.0858, "배넉번"], "carse": [-3.906, 56.1025, "카스 늪지"],
+    "gillies": [-3.972, 56.1065, "길리스 힐"], "burn_lbl": [-3.914, 56.0905, "배넉번"], "carse": [-3.906, 56.1025, "카스 늪지"],
     "pel": [-3.914, 56.1100, "펠스트림 개울"], "forth": [-3.895, 56.1215, "포스강"], "road": [-3.926, 56.0800, "로마 길"],
     "duel": [-3.9325, 56.0912, "결투 자리"], "bohun": [-3.929, 56.0885, "헨리 드 보훈"], "bruce": [-3.935, 56.0932, "로버트 브루스"],
     "eng_van": [-3.926, 56.0830, "잉글랜드 선두"], "eng_camp": [-3.905, 56.1035, "잉글랜드 야영지"], "clif": [-3.918, 56.0990, "클리퍼드 · 보몬트"],
@@ -250,7 +250,7 @@ P = {
 V = {
     "britain": {"center": [-2.8, 54.5], "span": 16.0}, "scot": {"center": [-3.6, 56.6], "span": 8.5},
     "south": {"center": [-3.0, 55.62], "span": 6.0}, "stir": {"center": [-3.55, 56.05], "span": 2.2},
-    "area": {"center": [-3.928, 56.105], "span": 0.25}, "field": {"center": [-3.918, 56.100], "span": 0.12},
+    "area": {"center": [-3.928, 56.105], "span": 0.25}, "field": {"center": [-3.920, 56.0945], "span": 0.13},
     "carse": {"center": [-3.910, 56.1015], "span": 0.08}, "duel": {"center": [-3.931, 56.0905], "span": 0.05},
 }
 LAND = {"home": ["826"], "foreign": ["372", "250"]}
@@ -394,7 +394,7 @@ next_act()
 
 # ===== 제3막 · 한여름까지의 약속 =====
 MID = []
-sc(2, AREA([unit("castle", "잉글랜드 수비대 · 모브레이", "red", 0.5, pulse=True), ring("castle", 0.45, "포위", "#ffd400", on="에워쌉니다")]), pauseBefore=0.5,
+sc(2, AREA([unit("castle", "잉글랜드 수비대 · 모브레이", "red", 0.5, pulse=True), ring("castle", 0.45, None, "#ffd400", on="에워쌉니다")]), pauseBefore=0.5,
    chapter={"num": "제3막", "title": "한여름까지의 약속"}, date="1313", legend=LEG_F, scale=AS, sfx=SW(0), src=[1, 2])
 sc(1, ph("castle", pos="50% 40%", marks=[mk("바위 위의 성", 0.5, 0.12, "바위")]), label=plabel("castle"))
 sc(2, doc("스털링 성의 약속", ["1314년 6월 24일 한여름까지", "잉글랜드 구원군이 오지 않으면", "성을 스코틀랜드에 내준다"], "약속", "research.md [1][2] 요지"), src=[1, 2])
@@ -419,8 +419,8 @@ next_act()
 MID.append(nid())
 sc(1, AREA([LOCK("castle", 0.3)]), pauseBefore=0.5, chapter={"num": "제4막", "title": "하나뿐인 길"}, legend=LEG_F, scale=AS, sfx=SW(0))
 sc(2, AREA([RD(on="큰길은", glow=True), badge("road", "옛 로마 길", "#111", on="로마", dy=50)]), legend=LEG_F, scale=AS, src=[10])
-sc(2, FIELD([BRN(on="배넉번이라는", glow=True), LOCK("newpark", on="뉴 파크의"), badge("burn_lbl", "배넉 개울", "#111", on="배넉 개울", dy=-50)]), legend=LEG_F, scale=FS, src=[1])
-sc(2, FIELD([badge("burn_lbl", "가파르고 깊은 개울가", "#111", on="가파르고", dy=-50), WOOD_Z(on="숲이었고요", t="뉴 파크 숲")]), legend=LEG_F, scale=FS, src=[2])
+sc(2, FIELD([BRN(on="배넉번이라는", glow=True), LOCK("newpark", on="뉴 파크의"), badge("burn_lbl", "배넉 개울", "#111", on="배넉 개울", dy=50)]), legend=LEG_F, scale=FS, src=[1])
+sc(2, FIELD([badge("burn_lbl", "가파르고 깊은 개울가", "#111", on="가파르고", dy=50), WOOD_Z(on="숲이었고요", t="뉴 파크 숲")]), legend=LEG_F, scale=FS, src=[2])
 sc(3, FIELD([CARSE_Z(on="카스라고", t="카스 늪지", op=0.6), badge("forth", "포스강", "#111", on="포스강까지", dy=0)] + [dict(line(r, color=BURN_C, on="실핏줄처럼"), glow=False) for r in RILLS]),
    legend=LEG_F, scale=FS, src=[2])
 sc(1, FIELD([CARSE_Z(op=0.6)]), legend=LEG_F, scale=FS, clip=CLIP("토머스 그레이 기록 · 재구성", "[[깊고 젖은 고약한 늪]]", on="고약한"), src=[2])
@@ -485,7 +485,7 @@ sc(2, CARSE([CARSE_Z(t="좁고 질척한 땅", op=0.6), BRN(glow=True), PELL(on=
    legend=LEG_F, scale=CS, src=[1, 2])
 sc(1, ai("carse_night", lower={"date": "1314년 6월 23일 밤", "title": "늪 속의 야영", "sub": "거의 잠들지 못한 밤"}), label=DRAMA, src=[2])
 sc(2, FIELD([LOCK("eng_camp", 0), arr(SETON, "#ffd400", on="빠져나옵니다", w=0.9), mark("seton", "blue", text="알렉산더 시턴", on="시턴이었죠")]), legend=LEG_F, scale=FS, src=[1, 2])
-sc(2, FIELD([mark("seton", "blue", text="알렉산더 시턴"), LOCK("newpark", 0.1, "뉴 파크 · 브루스")]), legend=LEG_F, scale=FS,
+sc(2, FIELD([mark("seton", "blue", text="알렉산더 시턴")]), legend=LEG_F, scale=FS,
    clip=CLIP("시턴의 말 · 연대기 요지 · 재구성", "잉글랜드군은 [[사기가 바닥]]입니다\n내일 치면 반드시 이깁니다", on="사기가"), src=[1, 2])
 sc(3, punch("물러서지 않고 먼저 친다"), src=[1])
 sc(2, FIELD(SCH3(on="걸어", run=30, runOn="내려갔죠") + [blue_a(SCO_DOWN, on="내려갔죠", w=1.0), ENX(ENG_CAV, at=0.2), ENX(ENG_FOOT, at=0.3, d=(5, 6, 6, 5))]),
