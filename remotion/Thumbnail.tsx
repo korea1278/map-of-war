@@ -1721,6 +1721,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep13-courtrai/ai/thumb_bg3.jpg", tag: "하루 만에 | 박차 500쌍", tagStyle: "yellow", line1: "교회에 걸린 [박차 500쌍]", line2: "{주인들}은 어디 갔나", label: undefined }, // 미스터리형
     ],
   }, // ALTS:ep13-courtrai n=3
+  "ep14-bannockburn": {
+    bg: "ep/ep14-bannockburn/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "배넉번 | 1314",
+    tagStyle: "red",
+    line1: "[2배 넘는] 대군이",
+    line2: "{늪에 갇힌} 이유",
+    label: { text: "늪으로 밀려나는 잉글랜드 기사", x: 960, y: 700, style: "yellow" },
+    why: { q: "두 배가 넘는 대군이 왜 싸워 보기도 전에 늪에 갇혔나?", e: "의아함" },
+    alts: [
+      { tag: "배넉번 전투", tagStyle: "black", line1: "무릎 꿇은 적에게", line2: "{무너진} 잉글랜드 왕", box2: true }, // 단정 반전형
+      { bg: "ep/ep14-bannockburn/ai/thumb_bg2.jpg", tag: "기병 2,000 대 500", tagStyle: "cream", line1: "[기병 2천]이", line2: "{창병}에게 막힌 이유", label: undefined }, // 숫자 대비형
+      { bg: "ep/ep14-bannockburn/ai/thumb_bg3.jpg", tag: "도끼 한 자루", tagStyle: "yellow", line1: "갑옷도 없이 [기사]에게", line2: "{마주 달린} 왕", label: undefined }, // 인물 감정형
+    ],
+  }, // ALTS:ep14-bannockburn n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
