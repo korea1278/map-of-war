@@ -121,3 +121,5 @@
 2026-12-09 00:56:07 ep13-courtrai: 목소리↔대본 대조 — 빠짐·덧붙음 8곳 (logs/asr_check_ep13-courtrai.txt 확인)
 2026-12-10 00:27:51 ep14-bannockburn: 새 그림 20장 (cloudflare) · 약 1160뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-12-10 00:38:06 ep14-bannockburn: 목소리↔대본 대조 — 빠짐·덧붙음 4곳 (logs/asr_check_ep14-bannockburn.txt 확인)
+2026-12-13 12:46:18 ep15-morgarten: 새 그림 20장 (cloudflare) · 약 1160뉴런 사용 (하루 무료 1만, 두 저장소 공용)
+2026-12-13 13:02:21 ep15-morgarten: 목소리↔대본 대조 — 빠짐·덧붙음 6곳 (logs/asr_check_ep15-morgarten.txt 확인)
