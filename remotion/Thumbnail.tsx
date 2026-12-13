@@ -1738,6 +1738,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep14-bannockburn/ai/thumb_bg3.jpg", tag: "도끼 한 자루", tagStyle: "yellow", line1: "갑옷도 없이 [기사]에게", line2: "{마주 달린} 왕", label: undefined }, // 인물 감정형
     ],
   }, // ALTS:ep14-bannockburn n=3
+  "ep15-morgarten": {
+    bg: "ep/ep15-morgarten/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "모르가르텐 | 1315",
+    tagStyle: "red",
+    line1: "[호수와 비탈] 사이에",
+    line2: "{갇혀 버린} 기사단",
+    label: { text: "호숫가 좁은 길에 갇힌 합스부르크 기사단", x: 960, y: 700, style: "yellow" },
+    why: { q: "유럽 명문가의 기사단이 어떻게 산골 농민에게 호숫가에 갇혔나?", e: "의아함" },
+    alts: [
+      { tag: "모르가르텐 전투", tagStyle: "black", line1: "들어갈 길만 묻고", line2: "{나올 길}은 몰랐다", box2: true }, // 단정 반전형
+      { bg: "ep/ep15-morgarten/ai/thumb_bg2.jpg", tag: "기사단 대 농민 1,500", tagStyle: "cream", line1: "[합스부르크] 기사단이", line2: "{농민}에게 갇힌 이유", label: undefined }, // 숫자·대비형
+      { bg: "ep/ep15-morgarten/ai/thumb_bg3.jpg", tag: "어릿광대의 경고", tagStyle: "yellow", line1: "출발 전 [어릿광대]가", line2: "{던진 한마디}", label: undefined }, // 미스터리형
+    ],
+  }, // ALTS:ep15-morgarten n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)

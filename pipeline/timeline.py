@@ -18,6 +18,7 @@ TARGET_SEC = 500    # 목표 러닝타임 8분 20초 (스토리보드 target_sec
 MAX_PRE = 0.15      # 장면 앞 무음 상한
 MUSIC_GAIN = 1.33   # 배경음악 +2.5dB
 MAX_SUB = 21        # 자막 한 줄 최대 글자 수 (64px 기준)
+SUB_IDEAL = None    # 자막 한 덩어리 목표 글자 수 — 보드 "sub_ideal" (없으면 MAX_SUB의 0.62배 · 예전 그대로)
 MOCK_CPS = 6.8      # 목업용 초당 글자 수
 
 
@@ -170,6 +171,8 @@ def _kiwi_adjust(base, last, nxt_first):
         return min(base, 1.5) if form in _CLAUSE_EC else max(base, 6.0)  # 이음말 뒤는 자연스러움 · '줄지어 들어옵니다'는 붙임
     if tag in ("JC", "JKB") and form in ("과", "와", "하고", "랑", "이랑") and nxt_first and nxt_first.startswith("NN"):
         return max(base, 7.0)  # 'A와 B' 나열은 붙임
+    if tag == "NNP" and nxt_first == "NNP" and SUB_IDEAL:
+        return max(base, 12.0)  # 고유명사+고유명사 (윌리엄 월리스 · 에드워드 브루스) — 12~16자 표준에서만
     if tag.startswith("NN") and nxt_first and nxt_first.startswith(("NN", "SN")):
         return max(base, 8.0)  # 명사+명사 (부대·지명·기관 이름)
     return base
@@ -188,11 +191,17 @@ def _brk_cost0(w, nxt, lang, ktag=None):
         return 0.0
     if any(ch.isdigit() for ch in w) and nxt and not any(ch.isdigit() for ch in nxt):
         return 8.0  # 숫자 + 단위/명사
+    if lang == "ko" and nxt and nxt[:1].isdigit():
+        # 2026-12-13 자막 표준(12~16자): '1만 / 5천' · '1314년 / 11월 / 15일' · '레오폴트 / 1세'처럼 숫자 덩어리를 가르지 않음
+        if any(ch.isdigit() for ch in w):
+            return 14.0
+        if re.match(r"^\d+(세|대|명|년|월|일|천|만|척|기|배|km|m)", nxt):
+            return 11.0
     if lang == "ko":
         if (nxt and nxt.startswith(KO_AUX) and core.endswith(("고", "어", "아", "지", "게", "해"))) or (ktag and ktag[1] == "VX"):
             return 10.0  # 보조 용언 (~고 있다, ~지 않다, ~어 버리다)
         if core.endswith("의"):
-            return 7.0
+            return 9.0 if SUB_IDEAL else 7.0
         if core.endswith(KO_CONN):
             return 1.5
         if core.endswith(KO_PART):
@@ -228,7 +237,8 @@ def split_phrase(t, lang):
             ln = words[j - 1][2] - words[i][1]
             if ln > MAX_SUB + 3 and j - i > 1:
                 break
-            c = best[i] + 2.0 + max(0, ln - MAX_SUB) * 3.0 + ((ln - 0.62 * MAX_SUB) / MAX_SUB) ** 2 * 3.0
+            ideal = SUB_IDEAL if SUB_IDEAL else 0.62 * MAX_SUB
+            c = best[i] + 2.0 + max(0, ln - MAX_SUB) * (8.0 if SUB_IDEAL else 3.0) + ((ln - ideal) / MAX_SUB) ** 2 * 3.0
             if j < W:
                 c += _brk_cost(words[j - 1][0], words[j][0], lang, (kt[0][j - 1], kt[1][j]) if kt else None)
             if ln < short and W > 1:
@@ -352,6 +362,9 @@ def build(ep, mock=False, gap=None):
     global MAX_SUB
     # 2026-11-13 롱폼 표준(LONGFORM_STANDARD 3): 한 줄 25~35자 — 스토리보드 "sub_max"로 지정 (EP27부터 28, 없으면 예전 21)
     MAX_SUB = 44 if lang != "ko" else int(board.get("sub_max", 21))
+    # 2026-12-10 사용자 자막 기준: 한 번에 공백 포함 12~16자 → 보드 "sub_max": 16, "sub_ideal": 13 (없으면 예전 편 그대로)
+    global SUB_IDEAL
+    SUB_IDEAL = float(board["sub_ideal"]) if (lang == "ko" and board.get("sub_ideal")) else None
     global STYLE
     STYLE = int(board.get("style", 1))
     rasters = read_json(ROOT / "public" / "geo" / "rasters.json", [])
