@@ -234,19 +234,19 @@ P = {
     # --- 내슈비츠 (중부 스위스) ---
     "zug": [8.516, 47.166, "추크"], "schwyz": [8.654, 47.021, "슈비츠"], "einsiedeln": [8.752, 47.127, "아인지델른 수도원"], "arth": [8.523, 47.063, "아르트"],
     "lucerne": [8.310, 47.050, "루체른"], "brunig": [8.139, 46.757, "브뤼니크 고개"], "altdorf": [8.644, 46.880, "알트도르프 · 우리"], "stans": [8.366, 46.958, "슈탄스 · 운터발덴"],
-    "brunnen": [8.607, 46.996, "브루넨"], "sattel": [8.636, 47.082, "자텔"], "winterthur": [9.0, 47.50, "빈터투어"], "hunenberg": [8.425, 47.175, "휘넨베르크"],
+    "brunnen": [8.607, 46.996, "브루넨"], "sattel": [8.636, 47.082, "자텔"], "winterthur": [8.724, 47.500, "빈터투어"], "hunenberg": [8.425, 47.175, "휘넨베르크"],
     "sempach": [8.193, 47.135, "젬파흐"], "entlebuch": [8.064, 46.993, "엔틀레부흐"], "aegeri_c": [8.616, 47.12, "에게리 호수"],
     "uri_c": [8.62, 46.84, "우리"], "schwyz_c": [8.70, 47.03, "슈비츠"], "unter_c": [8.33, 46.92, "운터발덴"], "lake4": [8.45, 47.0, "피어발트슈테터 호수"],
     # --- 에게리 호수 근접 (모식 · 호수 윤곽·옛길·늪·매복 위치는 개략) ---
-    "unteraegeri": [8.584, 47.137, "운터에게리"], "oberaegeri": [8.614, 47.137, "오버에게리"], "denkmal": [8.6385, 47.1055, "기념비 · 추크 설"],
-    "schornen": [8.6435, 47.0945, "셔르넨 · 슈비츠 설"], "morg_alp": [8.6581, 47.1083, "모르가르텐 풀밭"], "figlen": [8.652, 47.100, "비탈과 숲"],
-    "marsh": [8.633, 47.0985, "늪과 웅덩이"], "block": [8.6428, 47.0975, "길을 막은 벽"], "col_head": [8.6420, 47.0995, "행렬 앞머리"],
-    "col_mid": [8.6380, 47.1090, "행렬 한가운데"], "col_tail": [8.6315, 47.1180, "행렬 꼬리"], "ambush": [8.6475, 47.1050, "매복"],
-    "flee": [8.6345, 47.1060, "호수로"], "leo": [8.6370, 47.1120, "레오폴트"],
+    "unteraegeri": [8.584, 47.137, "운터에게리"], "oberaegeri": [8.614, 47.137, "오버에게리"], "denkmal": [8.6420, 47.1055, "기념비 · 추크 설"],
+    "schornen": [8.6435, 47.0935, "셔르넨 · 슈비츠 설"], "morg_alp": [8.6581, 47.1083, "모르가르텐 풀밭"], "figlen": [8.6530, 47.1010, "비탈과 숲"],
+    "marsh": [8.6340, 47.0925, "늪과 웅덩이"], "block": [8.6412, 47.0978, "길을 막은 벽"], "col_head": [8.6421, 47.1000, "행렬 앞머리"],
+    "col_mid": [8.6432, 47.1080, "행렬 한가운데"], "col_tail": [8.6440, 47.1155, "행렬 꼬리"], "ambush": [8.6510, 47.1060, "매복"],
+    "flee": [8.6385, 47.1070, "호수로"], "leo": [8.6440, 47.1150, "레오폴트"],
 }
 V = {
     "europe": {"center": [10.6, 48.6], "span": 16.0}, "alps": {"center": [8.9, 47.0], "span": 6.5},
-    "swiss": {"center": [8.45, 47.0], "span": 1.9}, "valley": {"center": [8.60, 47.10], "span": 0.30},
+    "swiss": {"center": [8.45, 47.08], "span": 2.4}, "north": {"center": [8.62, 47.36], "span": 2.4}, "valley": {"center": [8.60, 47.10], "span": 0.30},
     "lake": {"center": [8.618, 47.112], "span": 0.16}, "field": {"center": [8.640, 47.104], "span": 0.085},
     "pass": {"center": [8.6405, 47.1015], "span": 0.05},
 }
@@ -276,23 +276,23 @@ def _lake():
     return pts_l + pts_r[::-1] + [pts_l[0]]
 
 
-LAKEZ = _lake()
-ROUTE = [[8.516, 47.166], [8.560, 47.150], [8.584, 47.141], [8.614, 47.140], [8.628, 47.126], [8.6345, 47.1155], [8.6385, 47.1080],
-         [8.6415, 47.1010], [8.6435, 47.0945], [8.6395, 47.0870], [8.636, 47.082]]
-ROUTE_N = ROUTE[:5]
-ROUTE_S = ROUTE[4:]
-MARSHZ = [[8.6305, 47.1005], [8.6385, 47.1012], [8.6412, 47.0965], [8.6400, 47.0915], [8.6330, 47.0915], [8.6280, 47.0960]]
-SLOPEZ = [[8.6420, 47.1135], [8.6500, 47.1140], [8.6600, 47.1060], [8.6560, 47.0960], [8.6470, 47.0935], [8.6440, 47.1000], [8.6405, 47.1080]]
-COL = [[8.6315, 47.1180], [8.6420, 47.0995]]          # 약 2km 행렬 (북→남)
-COL_N = [[8.6280, 47.1240], [8.6345, 47.1150]]        # 행진 중 (호수 동쪽 기슭)
-SWISS = [[8.6490, 47.1105], [8.6500, 47.0990]]        # 비탈 위 매복 (서쪽=길을 봄)
-ROCK1 = [[8.6485, 47.1080], [8.6395, 47.1065]]
-ROCK2 = [[8.6495, 47.1030], [8.6410, 47.1025]]
-ROCK3 = [[8.6480, 47.1120], [8.6375, 47.1110]]
-CHARGE = [[8.6480, 47.1060], [8.6405, 47.1055]]
-DROWN1 = [[8.6355, 47.1100], [8.6300, 47.1085]]
-DROWN2 = [[8.6375, 47.1050], [8.6330, 47.1035]]
-ESCAPE = [[8.6345, 47.1155], [8.6280, 47.1260], [8.6140, 47.1420]]
+LAKEZ = [[8.58959, 47.13777], [8.58908, 47.13678], [8.5938, 47.13415], [8.59517, 47.12954], [8.59663, 47.12943], [8.59715, 47.12721], [8.59534, 47.12662], [8.59457, 47.12505], [8.59251, 47.12434], [8.59225, 47.12283], [8.59792, 47.12125], [8.60393, 47.12113], [8.61302, 47.1181], [8.61792, 47.11558], [8.62341, 47.11477], [8.62401, 47.11307], [8.62495, 47.11301], [8.62487, 47.10781], [8.62659, 47.10595], [8.62925, 47.106], [8.63045, 47.10285], [8.63208, 47.10203], [8.63208, 47.10022], [8.63088, 47.10016], [8.63088, 47.09958], [8.6277, 47.09747], [8.62822, 47.09636], [8.6289, 47.09706], [8.63276, 47.09706], [8.63379, 47.09549], [8.63517, 47.0966], [8.63517, 47.09759], [8.63766, 47.09958], [8.64186, 47.10063], [8.64221, 47.10156], [8.64015, 47.10162], [8.63997, 47.10384], [8.64212, 47.10799], [8.64143, 47.10805], [8.64143, 47.10951], [8.64238, 47.11015], [8.64264, 47.11477], [8.63972, 47.11804], [8.63869, 47.11804], [8.63697, 47.11926], [8.63422, 47.12551], [8.63156, 47.12662], [8.62985, 47.12925], [8.6283, 47.13007], [8.61895, 47.13281], [8.61886, 47.13439], [8.61972, 47.13468], [8.61809, 47.13538], [8.61294, 47.13602], [8.61174, 47.1334], [8.6083, 47.13363], [8.60564, 47.13661], [8.60427, 47.13696], [8.59654, 47.13655], [8.58959, 47.13777]]  # 2026-12-13 morgarten_zoom.webp 평평한 호수면을 픽셀로 따라 그림 (rasters.json 실제 범위 · 메르카토르 y)
+ROUTE = [[8.516, 47.166], [8.560, 47.150], [8.584, 47.141], [8.612, 47.1395], [8.623, 47.1355], [8.6315, 47.1305], [8.6350, 47.1260], [8.6380, 47.1200],
+         [8.6425, 47.1170], [8.6442, 47.1110], [8.6435, 47.1050], [8.6418, 47.1010], [8.6385, 47.0970], [8.6430, 47.0935], [8.6400, 47.0870], [8.636, 47.082]]
+ROUTE_N = ROUTE[:6]
+ROUTE_S = ROUTE[5:]
+MARSHZ = [[8.6305, 47.0985], [8.6345, 47.0955], [8.6380, 47.0958], [8.6400, 47.0925], [8.6370, 47.0895], [8.6310, 47.0905], [8.6275, 47.0950]]
+SLOPEZ = [[8.6460, 47.1185], [8.6540, 47.1190], [8.6610, 47.1080], [8.6570, 47.0960], [8.6480, 47.0935], [8.6448, 47.1000], [8.6455, 47.1100]]
+COL = [[8.6446, 47.1160], [8.6428, 47.0995]]          # 약 1.9km 행렬 (북→남, 호수 동쪽 기슭 옛길)
+COL_N = [[8.6325, 47.1290], [8.6385, 47.1200]]        # 행진 중
+SWISS = [[8.6505, 47.1140], [8.6495, 47.1000]]        # 비탈 위 매복 (서쪽=길을 봄)
+ROCK1 = [[8.6490, 47.1080], [8.6445, 47.1075]]
+ROCK2 = [[8.6492, 47.1030], [8.6435, 47.1028]]
+ROCK3 = [[8.6495, 47.1120], [8.6448, 47.1115]]
+CHARGE = [[8.6488, 47.1060], [8.6443, 47.1058]]
+DROWN1 = [[8.6440, 47.1100], [8.6385, 47.1095]]
+DROWN2 = [[8.6432, 47.1045], [8.6385, 47.1040]]
+ESCAPE = [[8.6440, 47.1160], [8.6375, 47.1215], [8.6320, 47.1310], [8.6200, 47.1400]]
 # --- 넓은 지도 경로 (개략) ---
 GOTT = [[7.588, 47.56], [8.31, 47.05], [8.62, 46.95], [8.644, 46.88], [8.567, 46.559], [9.19, 45.464]]
 LEO_MAIN = [[8.516, 47.166], [8.584, 47.141], [8.628, 47.126], [8.636, 47.082], [8.654, 47.021]]
@@ -301,7 +301,7 @@ D_LUZ = [[8.310, 47.050], [8.366, 46.958]]
 D_BRUN = [[8.139, 46.757], [8.30, 46.88], [8.366, 46.958]]
 D_ENT = [[8.064, 46.993], [8.25, 46.97], [8.366, 46.958]]
 RAID = [[8.654, 47.021], [8.700, 47.075], [8.752, 47.127]]
-LEO_FLEE = [[8.636, 47.10], [8.6, 47.16], [8.75, 47.35], [9.0, 47.50]]
+LEO_FLEE = [[8.636, 47.11], [8.60, 47.17], [8.66, 47.35], [8.724, 47.50]]
 STRASS_BACK = [[8.30, 46.88], [8.139, 46.757], [8.0, 46.70]]
 SWABIA_IN = [[9.6, 48.3], [9.0, 47.7], [8.516, 47.166]]
 VIENNA_W = [[16.373, 48.208], [12.5, 47.9], [9.6, 48.3]]
@@ -321,6 +321,7 @@ LAKEV = lambda items, tilt=8, **kw: m("lake", "lake", BASE() + items, tilt=tilt,
 FIELD = lambda items, tilt=10, **kw: m("field", "field", BASE() + items, tilt=tilt, **kw)
 PASS = lambda items, tilt=12, **kw: m("pass", "pass", BASE() + items, tilt=tilt, **kw)
 SWISS_M = lambda items, tilt=0, **kw: m("swiss", "swiss", items, tilt=tilt, **kw)
+NORTH_M = lambda items, tilt=0, **kw: m("north", "north", items, tilt=tilt, **kw)
 ALPS = lambda items, tilt=0, **kw: m("alps", "alps", items, tilt=tilt, **kw)
 EUR = lambda items, tilt=0, **kw: m("europe", "europe", items, tilt=tilt, **kw)
 VALS = lambda at=0, on=None: [ring("schwyz_c", 9, "슈비츠", SWI_C, at, on), ring("uri_c", 11, "우리", SWI_C, at, on), ring("unter_c", 10, "운터발덴", SWI_C, at, on)]
@@ -363,14 +364,14 @@ sc(1, ai("alpine_pasture", lower={"title": "세 골짜기", "sub": "소와 양�
 sc(1, SWISS_M(VALS() + [LOCK("gotthard", on="고개", text="고트하르트 고개")]), legend=LEG, scale="20 km", src=[1])
 sc(2, ALPS([line(GOTT, on="가장", color="#ffd400"), LOCK("gotthard", 0.2), LOCK("milan", on="이탈리아로", text="이탈리아"), badge("gotthard", "통행료", "#111", on="통행료를", dy=60)]),
    legend=LEG, scale="100 km", src=[1])
-sc(2, ALPS([line(GOTT, 0, "#ffd400"), LOCK("habsburg", on="합스부르크였습니다", text="합스부르크 성"), red_a([[8.19, 47.46], [12.0, 48.0], [16.373, 48.208]], on="오스트리아까지", w=1.0), LOCK("vienna", on="오스트리아까지", text="빈 · 오스트리아")]),
+sc(2, EUR([line(GOTT, 0, "#ffd400"), LOCK("habsburg", on="합스부르크였습니다", text="합스부르크 성"), red_a([[8.19, 47.46], [12.0, 48.0], [16.373, 48.208]], on="오스트리아까지", w=1.0), LOCK("vienna", on="오스트리아까지", text="빈 · 오스트리아")]),
    legend=LEG, scale="100 km", src=[1])
 sc(1, ph("map1315", pos="50% 50%", marks=[mk("서약 동지와 합스부르크 · 1315년 무렵", 0.5, 0.12, "불안했습니다")]), label=plabel("map1315"), src=[1])
 sc(2, SWISS_M(VALS() + [badge("schwyz_c", "서로 돕는다", SWI_C, on="맹세를", dy=-60)]), date="1291", legend=LEG, scale="20 km", src=[1])
 sc(1, doc("1291년 세 골짜기의 맹세", ["누가 쳐들어오면 함께 막는다", "바깥에서 온 재판관은 받지 않는다", "우리 일은 우리가 정한다"], "맹세", "research.md [1] 요지 · 재구성"), src=[1])
 sc(2, SWISS_M(VALS() + [LOCK("einsiedeln", on="아인지델른이라는")]), legend=LEG, scale="20 km", src=[1, 3])
 sc(1, ai("forest_clearing", lower={"title": "숲을 베어 낸 목동들", "sub": "새 목초지"}), label=DRAMA, src=[1])
-sc(2, SWISS_M(VALS() + [LOCK("einsiedeln", 0), badge("einsiedeln", "여기도 우리 땅", "#111", on="여기도", dy=60), ring("einsiedeln", 6, "다툰 경계", "#ffd400", on="경계를")]), legend=LEG, scale="20 km", src=[3])
+sc(2, SWISS_M(VALS() + [LOCK("einsiedeln", 0), badge("einsiedeln", "여기도 우리 땅", "#111", on="여기도", dy=60), ring("einsiedeln", 6, None, "#ffd400", on="경계를")]), legend=LEG, scale="20 km", src=[3])
 sc(1, SWISS_M(VALS() + [LOCK("einsiedeln", 0), LOCK("habsburg", on="보호자인", text="보호자 · 합스부르크")]), legend=LEG, scale="20 km")
 sc(2, ALPS([LOCK("konstanz", on="콘스탄츠의", text="콘스탄츠 주교"), red_a([[9.175, 47.66], [8.7, 47.1]], on="파문해", w=0.9), badge("aegeri_c", "파문", HAB_C, on="파문해", dy=60)]), legend=LEG, scale="100 km", src=[1])
 sc(2, SWISS_M(VALS() + [blue_a(RAID, on="덮쳤거든요", w=1.1), LOCK("einsiedeln", 0)]), date="1314. 1. 6", clock="밤", legend=LEG, scale="20 km", src=[1])
@@ -426,7 +427,7 @@ sc(2, SWISS_M(VALS() + [LOCK("hunenberg", on="휘넨베르크라는"), arr([[8.4
 sc(1, ai("arrow_message", lower={"title": "휘넨베르크의 화살", "sub": "깃에 적은 경고"}), label=DRAMA, src=[1])
 sc(2, black("모르가르텐을 조심하라", "성 오트마르 축일 전날"), src=[1, 10])
 sc(1, doc("화살 편지의 날짜", ["성 오트마르 축일 · 11월 16일", "그 전날 = 11월 15일", "1430년 무렵 유스팅거 연대기에 처음"], "전설", "research.md [1][10] 요지"), src=[1, 10])
-sc(2, SWISS_M(VALS() + [LOCK("hunenberg", 0), badge("hunenberg", "100년 넘게 지난 뒤의 기록 · 전설", "#111", on="백 년", dy=60)]), legend=LEG, scale="20 km", src=[1, 3])
+sc(2, SWISS_M(VALS() + [LOCK("hunenberg", 0), badge("hunenberg", "100년 넘게 지난 뒤의 기록 · 전설", "#111", on="백 년", dy=-60)]), legend=LEG, scale="20 km", src=[1, 3])
 sc(2, SWISS_M(VALS() + [red_a(LEO_MAIN, 0, 1.2), badge("sattel", "미리 알고 있었다", SWI_C, on="미리", dy=60)]), legend=LEG, scale="20 km")
 sc(2, SWISS_M(VALS() + [blue_a([[8.654, 47.021], [8.636, 47.082]], on="모였습니다", w=1.1), blue_a([[8.644, 46.88], [8.62, 47.0], [8.636, 47.08]], on="우리와", w=0.9),
                         blue_a([[8.366, 46.958], [8.55, 47.02], [8.632, 47.078]], on="운터발덴에서도", w=0.9), unit("sattel", "600명 · 우리와 운터발덴", "blue", 0.6)]), legend=LEG, scale="20 km", src=[1])
@@ -486,9 +487,9 @@ sc(2, ph("bataille", pos="50% 40%"), label=plabel("bataille"), src=[1])
 sc(1, punch("공작은?"))
 sc(1, LAKEV([dash_r(ESCAPE, on="빠져나와"), mark("leo", "red", text="레오폴트", on="공작은")]), legend=LEG_F, scale=LS)
 sc(1, ai("duke_escape", lower={"date": "1315년 11월 15일", "title": "달아나는 공작", "sub": "산길로"}), label=DRAMA)
-sc(1, SWISS_M([red_a(LEO_FLEE, on="빈터투어에", w=1.1), LOCK("winterthur", on="빈터투어에")]), clock="저녁", legend=LEG, scale="20 km")
-sc(2, SWISS_M([LOCK("winterthur", 0, "빈터투어"), badge("winterthur", "어린 요하네스", "#111", on="어린", dy=60)]), legend=LEG, scale="20 km")
-sc(1, SWISS_M([LOCK("winterthur", 0, "빈터투어")]), legend=LEG, scale="20 km", clip=CLIP("빈터투어 연대기 · 요지 · 재구성", "슬픔에 짓눌려\n[[반쯤 죽은 사람]] 같았다", on="반쯤"))
+sc(1, NORTH_M([red_a(LEO_FLEE, on="빈터투어에", w=1.1), LOCK("winterthur", on="빈터투어에")]), clock="저녁", legend=LEG, scale="20 km")
+sc(2, NORTH_M([LOCK("winterthur", 0, "빈터투어"), badge("winterthur", "어린 요하네스", "#111", on="어린", dy=60)]), legend=LEG, scale="20 km")
+sc(1, NORTH_M([LOCK("winterthur", 0, "빈터투어")]), legend=LEG, scale="20 km", clip=CLIP("빈터투어 연대기 · 요지 · 재구성", "슬픔에 짓눌려\n[[반쯤 죽은 사람]] 같았다", on="반쯤"))
 sc(2, SWISS_M(VALS() + [dash_r(STRASS_BACK, on="돌렸습니다"), LOCK("brunig", 0.2), mark("brunig", "red", text="슈트라스베르크 백작", on="백작도")]), legend=LEG, scale="20 km", src=[1])
 sc(2, SWISS_M(VALS() + [dash_r([[8.523, 47.063], [8.516, 47.166]], on="물러납니다"), dash_r([[8.366, 46.958], [8.31, 47.05]], on="물러납니다"), badge("schwyz_c", "풀려 버린 올가미", SWI_C, on="올가미가", dy=-60)]),
    legend=LEG, scale="20 km")
@@ -531,7 +532,7 @@ sc(2, PASS([HAX(COL), SWX(SWISS), ring("col_head", 0.05, "달릴 수도 돌아�
 sc(2, ph("tschachtlan", pos="50% 30%", kb="out", marks=[mk("어릿광대의 말", 0.5, 0.12, "어릿광대의")]), label=plabel("tschachtlan"), src=[1])
 sc(1, punch("공작이 진 곳은 회의실"))
 sc(3, text("직접 본 기록은 없다", "yellow", "가장 가까운 기록도 20~30년 뒤 · 1340년대"), src=[1, 3])
-sc(1, SWISS_M([LOCK("winterthur", 0.2, "빈터투어 연대기")]), legend=LEG, scale="20 km", clip=CLIP("스위스 역사 사전 요지", "성경 속 이야기를\n[[본떠 꾸민]] 대목이 많다", on="본떠", rec=False), src=[3])
+sc(1, NORTH_M([LOCK("winterthur", 0.2, "빈터투어 연대기")]), legend=LEG, scale="20 km", clip=CLIP("스위스 역사 사전 요지", "성경 속 이야기를\n[[본떠 꾸민]] 대목이 많다", on="본떠", rec=False), src=[3])
 sc(2, black("정말 큰 싸움이 있기는 했을까?", "몇몇 학자들의 물음"), src=[3, 10])
 sc(1, VALLEY([ring("denkmal", 1.2, "2015년 금속 탐지 조사", "#ffd400", on="금속")]), date="2015", legend=LEG_F, scale=VS, src=[7, 8])
 sc(1, VALLEY([ring("denkmal", 1.2, None, "#ffd400", 0), badge("denkmal", "단검 · 화살촉 · 박차", "#111", on="단검과", dy=-50)]), legend=LEG_F, scale=VS, src=[5, 7])
@@ -556,30 +557,32 @@ assert CUR["i"] == len(ACTS[6]), (CUR, len(ACTS[6]))
 
 # ===== 재연 그림 — 실사풍 시네마틱 재연 (지도사 표준 4-5항 · Cloudflare FLUX 무료 엔진) =====
 RE = "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, "
+NOFLAG = ", no flags, no banners, no pennants, no crosses or emblems on any cloth"
+HAS2 = "early 14th century knights in mail hauberks and plain dark crimson surcoats without any symbols, great helms and blank shields on heavy warhorses"
 HAS = "early 14th century Habsburg knights in mail hauberks and plain red surcoats with great helms and heater shields on heavy warhorses, plain red pennants"
 SWS = "early 14th century Swiss mountain peasants in rough wool tunics and simple iron caps carrying halberds and long axes"
 END = ", people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted."
 AI = {
-    "column_lake": RE + "misty morning, a long column of " + HAS + " riding two abreast along a narrow path between a still lake and a steep forested slope, seen from far behind and above" + END,
+    "column_lake": RE + "misty morning, a long column of " + HAS2 + " riding two abreast along a narrow path between a still lake and a steep forested slope, seen from far behind and above" + NOFLAG + END,
     "valley_men": RE + "a group of " + SWS + " standing on a forested hillside above a lake, seen from far behind" + END,
     "alpine_pasture": RE + "summer, cows and goats grazing on a steep green alpine pasture above a deep blue lake, a few wooden farmhouses, high mountains, seen from a distance" + END,
     "forest_clearing": RE + "herdsmen felling tall fir trees to clear a new mountain pasture on a forested slope, tree stumps, cattle nearby, seen from a distance" + END,
     "abbey_raid": RE + "winter night, a large Romanesque stone abbey in a snowy high valley, torch-carrying armed peasants streaming through the gate, seen from far away" + END,
-    "young_duke": RE + "a young duke in a rich red mantle over armour seen from behind standing in a stone castle hall before a group of knights, banners without symbols, candlelight" + END,
-    "knights_zug": RE + "a small lakeside walled medieval town at dawn with many " + HAS + " assembling outside the gate, squires, foot soldiers with spears, seen from a high distance" + END,
-    "letzi_wall": RE + "a defensive barrier of sharpened tree trunks and an earth bank blocking a narrow mountain road between a lake and a hillside, armed peasants behind it, seen from a distance" + END,
+    "young_duke": RE + "a young duke in a rich red mantle over armour seen from behind standing in a stone castle hall before a group of knights, bare stone walls, candlelight" + NOFLAG + END,
+    "knights_zug": RE + "a small lakeside walled medieval town at dawn with many " + HAS2 + " assembling outside the gate, squires, foot soldiers with spears, seen from a high distance" + NOFLAG + END,
+    "letzi_wall": RE + "a defensive barrier of sharpened tree trunks and an earth bank blocking a narrow mountain road between a lake and a hillside, armed peasants behind it, seen from a distance" + NOFLAG + END,
     "war_council": RE + "candlelit war council in a castle hall, armoured nobles around a table seen from behind, a court jester in a motley hood sitting at the side, seen from a distance" + END,
     "arrow_message": RE + "dusk, a crossbow bolt with a small rolled parchment tied to it flying over a wooden palisade on a mountain road, seen from the side at a distance" + END,
     "slope_ambush": RE + "dawn, " + SWS + " hiding among fir trees on a steep slope above a lakeside path, piles of large rocks and felled logs ready at the edge, seen from far behind them" + END,
     "halberd": RE + "close view of a medieval Swiss halberd with an axe blade, spike and hook held upright by a peasant seen from behind, other halberds in the forest behind" + END,
     "misty_lake": RE + "very early morning, dense low fog over a still dark lake below steep wooded slopes, a faint line of mounted riders on the shore path far away" + END,
     "rocks_fall": RE + "large rocks and logs tumbling down a steep wooded slope onto a crowded column of mounted knights on a narrow lakeside path, rearing horses, dust, seen from a high distance across the lake" + END,
-    "halberd_attack": RE + SWS + " rushing down a slope with raised halberds into a stalled column of knights on a narrow path by a lake, seen from far behind the peasants" + END,
+    "halberd_attack": RE + SWS + " rushing down a slope with raised halberds into a stalled column of knights on a narrow path by a lake, seen from far behind the peasants" + NOFLAG + END,
     "duke_escape": RE + "late afternoon, a lone nobleman in a red mantle on horseback led by a guide on foot up a narrow steep forest path away from a lake, seen from far behind" + END,
-    "brunnen_oath": RE + "December, a small lakeside village by a large mountain lake, three groups of representatives in winter cloaks around a table with a parchment and wax seals, seen from far behind" + END,
+    "brunnen_oath": RE + "December, a small lakeside village by a large mountain lake, three groups of representatives in winter cloaks around a table with a parchment and wax seals, seen from far behind" + NOFLAG + END,
     # 썸네일 배경: 2026-11-28 사용자 지시 — 밝은 낮·선명한 색·무슨 장면인지 한눈에 · 후보 3장
-    "thumb_bg": "Epic historical war illustration, bright daylight, clear blue sky, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: battle of Morgarten 1315. Seen from a high aerial angle: a long column of armoured knights with red pennants trapped on a narrow path between a bright blue lake and a steep green forested slope, Swiss peasants with halberds rushing down the slope and rolling big rocks and logs onto them, snowy alps in the distance. No blood, no text, no letters, no logos, no watermark, no frame, no borders, no modern national flags, no white cross flags.",
-    "thumb_bg2": "Epic historical war illustration, bright daylight, clear blue sky, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: armoured medieval knights with red pennants and rearing warhorses falling into a bright blue alpine lake while big rocks and logs roll down a green slope, peasants with halberds on the slope. No blood, no text, no letters, no logos, no watermark, no frame, no borders, no modern national flags, no white cross flags.",
+    "thumb_bg": "Epic historical war illustration, bright daylight, clear blue sky, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: battle of Morgarten 1315. Seen from a high aerial angle: a long column of armoured knights trapped on a narrow path between a bright blue lake and a steep green forested slope, Swiss peasants with halberds rushing down the slope and rolling big rocks and logs onto them, snowy alps in the distance. No blood, no text, no letters, no logos, no watermark, no frame, no borders, no modern national flags, no flags or banners with crosses.",
+    "thumb_bg2": "Epic historical war illustration, bright daylight, clear blue sky, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: armoured medieval knights on rearing warhorses falling into a bright blue alpine lake while big rocks and logs roll down a green slope, peasants with halberds on the slope. No blood, no text, no letters, no logos, no watermark, no frame, no borders, no modern national flags, no flags or banners with crosses.",
     "thumb_bg3": "Epic historical war illustration, bright daylight, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a medieval court jester in a colourful motley hood whispering beside a young duke in shining armour and red mantle looking at a battle map on a table, knights in the background, bright window light. No blood, no text, no letters, no logos, no watermark, no frame, no borders, no modern national flags.",
 }
 
