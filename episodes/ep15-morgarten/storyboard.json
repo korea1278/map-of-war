@@ -375,14 +375,12 @@
   }
  ],
  "ai_images": {
-  "column_lake": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, misty morning, a long column of early 14th century knights in mail hauberks and plain dark crimson surcoats without any symbols, great helms and blank shields on heavy warhorses riding two abreast along a narrow path between a still lake and a steep forested slope, seen from far behind and above, no flags, no banners, no pennants, no crosses or emblems on any cloth, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "valley_men": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, a group of early 14th century Swiss mountain peasants in rough wool tunics and simple iron caps carrying halberds and long axes standing on a forested hillside above a lake, seen from far behind, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "alpine_pasture": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, summer, cows and goats grazing on a steep green alpine pasture above a deep blue lake, a few wooden farmhouses, high mountains, seen from a distance, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "forest_clearing": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, herdsmen felling tall fir trees to clear a new mountain pasture on a forested slope, tree stumps, cattle nearby, seen from a distance, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "abbey_raid": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, winter night, a large Romanesque stone abbey in a snowy high valley, torch-carrying armed peasants streaming through the gate, seen from far away, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "young_duke": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, a young duke in a rich red mantle over armour seen from behind standing in a stone castle hall before a group of knights, bare stone walls, candlelight, no flags, no banners, no pennants, no crosses or emblems on any cloth, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "knights_zug": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, a small lakeside walled medieval town at dawn with many early 14th century knights in mail hauberks and plain dark crimson surcoats without any symbols, great helms and blank shields on heavy warhorses assembling outside the gate, squires, foot soldiers with spears, seen from a high distance, no flags, no banners, no pennants, no crosses or emblems on any cloth, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
-  "letzi_wall": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, a defensive barrier of sharpened tree trunks and an earth bank blocking a narrow mountain road between a lake and a hillside, armed peasants behind it, seen from a distance, no flags, no banners, no pennants, no crosses or emblems on any cloth, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "war_council": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, candlelit war council in a castle hall, armoured nobles around a table seen from behind, a court jester in a motley hood sitting at the side, seen from a distance, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "arrow_message": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, dusk, a crossbow bolt with a small rolled parchment tied to it flying over a wooden palisade on a mountain road, seen from the side at a distance, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
   "slope_ambush": "Cinematic photorealistic historical reenactment, 1315 AD central Switzerland, a long narrow lake in a green pre-alpine valley with steep wooded slopes and alpine pastures, late autumn, natural film color, 35mm documentary still, dawn, early 14th century Swiss mountain peasants in rough wool tunics and simple iron caps carrying halberds and long axes hiding among fir trees on a steep slope above a lakeside path, piles of large rocks and felled logs ready at the edge, seen from far behind them, people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted.",
@@ -929,11 +927,13 @@
     "안개 낀 호숫가 좁은 길을 따라 기사들의 행렬이 길게 늘어서 있습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "column_lake",
-    "kb": "in"
+    "type": "photo",
+    "kb": "in",
+    "q": "s002-photo",
+    "tag": "슈툼프 연대기 목판화 · 1547년",
+    "pos": "50% 45%"
    },
-   "label": "재연 일러스트",
+   "label": "모르가르텐 전투 · 요하네스 슈툼프 『스위스 연대기』 목판화 · 1547년",
    "src": [
     1
    ]
@@ -4347,15 +4347,65 @@
     "뾰족하게 깎은 통나무를 박고 흙을 쌓아 길을 막은 거죠."
    ],
    "visual": {
-    "type": "ai",
-    "img": "letzi_wall",
-    "kb": "in",
-    "lower": {
-     "title": "렛치",
-     "sub": "뾰족한 통나무와 흙벽"
-    }
+    "type": "map",
+    "from": "swiss",
+    "to": "swiss",
+    "items": [
+     {
+      "k": "ring",
+      "p": "schwyz_c",
+      "km": 9,
+      "color": "#1f5fbf",
+      "text": "슈비츠",
+      "at": 0
+     },
+     {
+      "k": "ring",
+      "p": "uri_c",
+      "km": 11,
+      "color": "#1f5fbf",
+      "text": "우리",
+      "at": 0
+     },
+     {
+      "k": "ring",
+      "p": "unter_c",
+      "km": 10,
+      "color": "#1f5fbf",
+      "text": "운터발덴",
+      "at": 0
+     },
+     {
+      "k": "marker",
+      "p": "arth",
+      "color": "blue",
+      "text": "렛치",
+      "at": 0.1
+     },
+     {
+      "k": "badge",
+      "p": "arth",
+      "text": "뾰족한 통나무와 흙벽",
+      "color": "#1f5fbf",
+      "dy": 60,
+      "on": "뾰족하게"
+     }
+    ],
+    "tilt": 0
    },
-   "label": "재연 일러스트",
+   "legend": [
+    {
+     "icon": "enemy",
+     "text": "합스부르크군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "ally",
+     "text": "서약 동지 · 골짜기군",
+     "color": "#1f5fbf"
+    }
+   ],
+   "scale": "20 km",
    "src": [
     4
    ]
@@ -13176,13 +13226,24 @@
     "쉽게 말해 좁은 시골길에 버스 수십 대가 한 줄로 늘어선 꼴이었죠."
    ],
    "visual": {
-    "type": "ai",
-    "img": "column_lake",
-    "kb": "out"
+    "type": "photo",
+    "kb": "out",
+    "q": "s093-photo",
+    "tag": "에게리 호수 · 오늘날",
+    "pos": "50% 55%",
+    "marks": [
+     {
+      "text": "좁은 호숫가 길",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "yellow",
+      "on": "버스"
+     }
+    ]
    },
-   "label": "재연 일러스트",
+   "label": "동쪽 하늘에서 본 에게리 호수",
    "src": [
-    1
+    11
    ]
   },
   {
@@ -25633,6 +25694,7 @@
     ],
     "tilt": 10
    },
+   "date": "1315",
    "legend": [
     {
      "icon": "enemy",

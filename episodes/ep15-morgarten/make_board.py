@@ -338,7 +338,7 @@ sc(1, m("europe", "field", BASE() + [HAX(COL, at=1.6), SWX(SWISS, at=2.0), LOCK(
         flight=["europe", "swiss", "lake", "field"], flightDur=5.0, hud=True, tilt=12, demSea=True),
    date="1315. 11. 15", clock="아침", legend=LEG_F, scale=FS,
    hook={"hud": [HUD("1315년 11월 15일", "아침 · 에게리 호숫가", "알프스 기슭", on="에게리")]}, sfx=SW(0) + PING(2.6), src=[1, 3])
-sc(1, ai("column_lake"), label=DRAMA, src=[1])
+sc(1, ph("stumpf", pos="50% 45%"), label=plabel("stumpf"), src=[1])  # 2026-12-14 column_lake 그림에 흰 십자 옷 → 사료 목판화로
 sc(2, FIELD([HAX(COL), SWX(SWISS), swarm(ROCK1, "blue", 70, 1.6, on="돌덩이와"), swarm(ROCK2, "blue", 70, 1.6, on="돌덩이와"), clash("col_mid", on="엉켜", size=0.9)]),
    legend=LEG_F, scale=FS, sfx=FAR(0.3), src=[1])
 sc(1, punch("그런데 이상한 점"))
@@ -397,7 +397,7 @@ sc(2, SWISS_M([unit("zug", "공작의 군대", "red", 0)]), legend=LEG, scale="2
 sc(1, SWISS_M([unit("zug", "공작의 군대", "red", 0), badge("schwyz_c", "벌을 주러 가는 길", HAB_C, on="벌을", dy=-60)]), legend=LEG, scale="20 km")
 sc(2, SWISS_M(VALS() + [mark("arth", "blue", text="렛치", on="벽을"), mark("sattel", "blue", text="?", on="길목마다")]), legend=LEG, scale="20 km", src=[4])
 sc(1, ph("letzi", pos="50% 45%", marks=[mk("렛치 · 길을 막는 벽", 0.5, 0.12, "렛치라고")]), label=plabel("letzi"), src=[6])
-sc(1, ai("letzi_wall", lower={"title": "렛치", "sub": "뾰족한 통나무와 흙벽"}), label=DRAMA, src=[4])
+sc(1, SWISS_M(VALS() + [mark("arth", "blue", text="렛치", at=0.1), badge("arth", "뾰족한 통나무와 흙벽", SWI_C, on="뾰족하게", dy=60)]), legend=LEG, scale="20 km", src=[4])
 sc(1, SWISS_M(VALS() + [mark("arth", "blue", text="렛치 · 쉬운 길목", on="아르트에"), LOCK("arth", on="아르트에")]), legend=LEG, scale="20 km", src=[4, 5])
 sc(2, SWISS_M(VALS() + [LOCK("zug", 0), badge("zug", "여러 방향에서 한꺼번에", HAB_C, on="여러", dy=-60)]), legend=LEG, scale="20 km", src=[1])
 sc(1, SWISS_M(VALS() + [dash_r(D_ARTH, on="아르트")]), legend=LEG, scale="20 km", src=[1])
@@ -460,7 +460,7 @@ sc(2, punch("달릴 땐 힘 · 떨어지면 짐"))
 sc(1, LAKEV([HAX(COL_N, at=0.2), red_a(ROUTE_S[:3], on="내려가죠", w=1.0)]), legend=LEG_F, scale=LS, src=[1])
 sc(2, LAKEV([HAX(COL_N), badge("col_tail", "기사 · 보병 · 짐수레", HAB_C, on="앞에는", dy=-50), badge("col_tail", "두세 줄", "#111", on="두세", dy=50)]), legend=LEG_F, scale=LS)
 sc(1, LAKEV([HAX(COL), ring("col_mid", 1.0, "약 2km", "#ffd400", on="이 킬로미터")]), legend=LEG_F, scale=LS, src=[1])
-sc(1, ai("column_lake", kb="out"), label=DRAMA, src=[1])
+sc(1, ph("lake", pos="50% 55%", kb="out", marks=[mk("좁은 호숫가 길", 0.5, 0.12, "버스")]), label=plabel("lake"), src=[11])
 sc(2, black("고개만 넘으면 끝이다", "기사들의 속마음"))
 sc(1, LAKEV([HAX(COL), SWX(SWISS, at=0.1, op=0.4), badge("ambush", "?", SWI_C, on="덤벼들리라고는", dy=-50)]), legend=LEG_F, scale=LS)
 sc(1, FIELD([HAX(COL, at=0.1), red_a([[8.6395, 47.1050], [8.6420, 47.0990]], on="고갯길로", w=1.0)]), clock="아침", legend=LEG_F, scale=FS, src=[1])
@@ -540,7 +540,7 @@ sc(1, FIELD([LOCK("denkmal", 0.2), LOCK("schornen", 0.4)]), legend=LEG_F, scale=
 sc(1, ph("denkmal", pos="50% 45%", marks=[mk("추크 설 · 호수 남쪽 끝 기슭", 0.5, 0.12, "추크")]), label=plabel("denkmal"), src=[1])
 sc(1, ph("kapelle", pos="50% 45%", marks=[mk("슈비츠 설 · 셔르넨", 0.5, 0.12, "셔르넨을")]), label=plabel("kapelle"), src=[6])
 sc(1, ph("denkmal", pos="50% 30%", kb="out", marks=[mk("1908년 · 슈비츠 대표 불참", 0.5, 0.12, "천구백팔년")]), label=plabel("denkmal"), date="1908", src=[1])
-sc(1, FIELD([HAX(COL), SWX(SWISS), mark("col_mid", "red", text="공작의 패배", on="크게")]), legend=LEG_F, scale=FS, src=[1, 3])
+sc(1, FIELD([HAX(COL), SWX(SWISS), mark("col_mid", "red", text="공작의 패배", on="크게")]), date="1315", legend=LEG_F, scale=FS, src=[1, 3])
 sc(1, SWISS_M(VALS(on="세 골짜기를")), legend=LEG, scale="20 km", src=[3])
 sc(1, punch("지도를 넓혀 보면"))
 sc(3, globe([3.3, 50.8], [8.64, 47.11], [[3.27, 50.83], [-3.93, 56.09], [8.64, 47.11]],
@@ -563,14 +563,12 @@ HAS = "early 14th century Habsburg knights in mail hauberks and plain red surcoa
 SWS = "early 14th century Swiss mountain peasants in rough wool tunics and simple iron caps carrying halberds and long axes"
 END = ", people seen from behind or at a distance, faces not identifiable, no blood, no gore, no modern national flags, no white cross flags, no text, no letters, no captions, no logos, no readable symbols, no religious figures depicted."
 AI = {
-    "column_lake": RE + "misty morning, a long column of " + HAS2 + " riding two abreast along a narrow path between a still lake and a steep forested slope, seen from far behind and above" + NOFLAG + END,
     "valley_men": RE + "a group of " + SWS + " standing on a forested hillside above a lake, seen from far behind" + END,
     "alpine_pasture": RE + "summer, cows and goats grazing on a steep green alpine pasture above a deep blue lake, a few wooden farmhouses, high mountains, seen from a distance" + END,
     "forest_clearing": RE + "herdsmen felling tall fir trees to clear a new mountain pasture on a forested slope, tree stumps, cattle nearby, seen from a distance" + END,
     "abbey_raid": RE + "winter night, a large Romanesque stone abbey in a snowy high valley, torch-carrying armed peasants streaming through the gate, seen from far away" + END,
     "young_duke": RE + "a young duke in a rich red mantle over armour seen from behind standing in a stone castle hall before a group of knights, bare stone walls, candlelight" + NOFLAG + END,
     "knights_zug": RE + "a small lakeside walled medieval town at dawn with many " + HAS2 + " assembling outside the gate, squires, foot soldiers with spears, seen from a high distance" + NOFLAG + END,
-    "letzi_wall": RE + "a defensive barrier of sharpened tree trunks and an earth bank blocking a narrow mountain road between a lake and a hillside, armed peasants behind it, seen from a distance" + NOFLAG + END,
     "war_council": RE + "candlelit war council in a castle hall, armoured nobles around a table seen from behind, a court jester in a motley hood sitting at the side, seen from a distance" + END,
     "arrow_message": RE + "dusk, a crossbow bolt with a small rolled parchment tied to it flying over a wooden palisade on a mountain road, seen from the side at a distance" + END,
     "slope_ambush": RE + "dawn, " + SWS + " hiding among fir trees on a steep slope above a lakeside path, piles of large rocks and felled logs ready at the edge, seen from far behind them" + END,
