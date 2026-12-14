@@ -328,6 +328,27 @@
     50.2525
    ],
    "span": 0.12
+  },
+  "france_s": {
+   "center": [
+    1.0,
+    46.2
+   ],
+   "span": 26.0
+  },
+  "channel2": {
+   "center": [
+    1.4,
+    50.1
+   ],
+   "span": 13.0
+  },
+  "area_s": {
+   "center": [
+    1.83,
+    50.165
+   ],
+   "span": 0.6
   }
  },
  "music": [
@@ -1091,7 +1112,7 @@
       9
      ]
     },
-    "title": "작은 군대 대 유럽 최강 기사",
+    "title": "소수 대 유럽 최강 기사",
     "labels": [
      {
       "text": "잉글랜드군",
@@ -2031,11 +2052,11 @@
    ],
    "visual": {
     "type": "document",
-    "org": "research.md 요지 · 재구성",
+    "org": "프랑스 왕실 계보 · 요지",
     "head": "프랑스 왕관의 핏줄",
     "rows": [
      "샤를 4세 · 아들 없이 세상을 떠남",
-     "누이 이사벨의 아들 → 에드워드 3세 · 잉글랜드 왕",
+     "누이 이사벨의 아들 → 에드워드 3세",
      "사촌 → 발루아 가문의 필리프"
     ],
     "stamp": "왕위 다툼",
@@ -2236,8 +2257,8 @@
    ],
    "visual": {
     "type": "map",
-    "from": "france",
-    "to": "france",
+    "from": "france_s",
+    "to": "france_s",
     "items": [
      {
       "k": "zone",
@@ -2315,8 +2336,8 @@
    ],
    "visual": {
     "type": "map",
-    "from": "france",
-    "to": "france",
+    "from": "france_s",
+    "to": "france_s",
     "items": [
      {
       "k": "zone",
@@ -2364,10 +2385,10 @@
      },
      {
       "k": "badge",
-      "p": "london",
-      "text": "내가 프랑스의 진짜 왕",
+      "p": "paris",
+      "text": "에드워드: 내가 진짜 왕",
       "color": "#1f5fbf",
-      "dy": 60,
+      "dy": -60,
       "on": "진짜"
      }
     ],
@@ -2419,8 +2440,8 @@
    ],
    "visual": {
     "type": "map",
-    "from": "channel",
-    "to": "channel",
+    "from": "channel2",
+    "to": "channel2",
     "items": [
      {
       "k": "lock",
@@ -2485,8 +2506,8 @@
    ],
    "visual": {
     "type": "map",
-    "from": "channel",
-    "to": "channel",
+    "from": "channel2",
+    "to": "channel2",
     "items": [
      {
       "k": "lock",
@@ -2499,7 +2520,7 @@
       "p": "paris",
       "text": "말 탄 기사 · 압도적",
       "color": "#c9242c",
-      "dy": 60,
+      "dy": -60,
       "on": "기사"
      },
      {
@@ -2583,7 +2604,7 @@
       "p": "england_c",
       "text": "평민 궁수",
       "color": "#1f5fbf",
-      "dy": 60,
+      "dy": -70,
       "on": "평민"
      }
     ],
@@ -3936,7 +3957,7 @@
    ],
    "visual": {
     "type": "document",
-    "org": "research.md [1] 요지",
+    "org": "연대기·연구 요지",
     "head": "프랑스군 원수",
     "rows": [
      "왕을 대신해 군대의 질서를 잡는 자리",
@@ -5252,7 +5273,7 @@
       "p": "amiens",
       "text": "강과 바다 사이에 몰아넣었다",
       "color": "#c9242c",
-      "dy": 60,
+      "dy": -70,
       "on": "몰아넣었다"
      }
     ],
@@ -8923,8 +8944,8 @@
    ],
    "visual": {
     "type": "map",
-    "from": "area",
-    "to": "area",
+    "from": "area_s",
+    "to": "area_s",
     "items": [
      {
       "k": "line",
@@ -9086,8 +9107,8 @@
    ],
    "visual": {
     "type": "map",
-    "from": "area",
-    "to": "area",
+    "from": "area_s",
+    "to": "area_s",
     "items": [
      {
       "k": "line",
@@ -9259,7 +9280,7 @@
     },
     "right": {
      "title": "요즘 학자들",
-     "big": "기사 8천 + 석궁병 2천~6천 + 보병",
+     "big": "기사 8천 + 석궁 수천",
      "icon": "none",
      "color": "blue",
      "at": 0.6
@@ -12345,7 +12366,8 @@
    },
    "src": [
     1
-   ]
+   ],
+   "date": ""
   },
   {
    "id": "s104",
@@ -12631,7 +12653,9 @@
    "scale": "500 m",
    "src": [
     1
-   ]
+   ],
+   "date": "1346. 8. 26",
+   "clock": "저녁"
   },
   {
    "id": "s105",
@@ -17530,7 +17554,7 @@
    ],
    "visual": {
     "type": "document",
-    "org": "research.md [1] 요지",
+    "org": "연대기·연구 요지",
     "head": "주검 속의 이름들",
     "rows": [
      "왕 1명 · 보헤미아의 요한",
@@ -20509,7 +20533,8 @@
    },
    "src": [
     1
-   ]
+   ],
+   "date": ""
   },
   {
    "id": "s155",
@@ -20520,7 +20545,8 @@
    "visual": {
     "type": "punch",
     "text": "지도를 넓혀 보면"
-   }
+   },
+   "date": "1346"
   },
   {
    "id": "s156",
@@ -20589,7 +20615,8 @@
        50.25
       ],
       "text": "크레시 · 1346",
-      "on": "크레시에서"
+      "on": "크레시에서",
+      "side": "left"
      }
     ],
     "dur": 5.0,
@@ -20649,10 +20676,13 @@
      },
      {
       "k": "badge",
-      "p": "france_c",
+      "p": [
+       -0.5,
+       48.9
+      ],
       "text": "걸어서 싸운 사람들의 승리",
       "color": "#1f5fbf",
-      "dy": 60,
+      "dy": 30,
       "on": "반세기도"
      }
     ],
