@@ -1755,6 +1755,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep15-morgarten/ai/thumb_bg3.jpg", tag: "어릿광대의 경고", tagStyle: "yellow", line1: "출발 전 [어릿광대]가", line2: "{던진 한마디}", label: undefined }, // 미스터리형
     ],
   }, // ALTS:ep15-morgarten n=3
+  "ep16-crecy": {
+    bg: "ep/ep16-crecy/ai/thumb_bg.jpg",
+    bgPos: "50% 58%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "크레시 | 1346",
+    tagStyle: "red",
+    line1: "[기사의 시대]에",
+    line2: "{평민 궁수}에게 진 이유",
+    label: { text: "언덕 위 장궁병과 비탈을 오르는 프랑스 기사", x: 960, y: 700, style: "yellow" },
+    why: { q: "유럽 최강 프랑스 기사들이 왜 평민 궁수들에게 무너졌나?", e: "의아함" },
+    alts: [
+      { bg: "ep/ep16-crecy/ai/thumb_bg2.jpg", bgPos: "50% 40%", tag: "크레시 전투", tagStyle: "black", line1: "15번 돌격하고도", line2: "{멈추지 못했다}", box2: true, label: undefined }, // 단정 반전형
+      { bg: "ep/ep16-crecy/ai/thumb_bg.jpg", bgPos: "50% 30%", tag: "귀족 1,542 대 40", tagStyle: "cream", line1: "[귀족 1,542명] 쓰러질 때", line2: "{잉글랜드는 40명}", label: undefined }, // 숫자 대비형
+      { bg: "ep/ep16-crecy/ai/thumb_bg3.jpg", tag: "장님 왕의 돌격", tagStyle: "yellow", line1: "앞을 못 보는 [왕]이", line2: "{말을 묶고} 달렸다", label: undefined }, // 인물 감정형
+    ],
+  }, // ALTS:ep16-crecy n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
