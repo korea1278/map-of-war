@@ -185,5 +185,27 @@
   "h": 1920,
   "pin": "File:2004-Morgarten-Kapelle.jpg",
   "cands": []
+ },
+ "s002-photo#0": {
+  "file": "photos/s002_photo_0.jpg",
+  "title": "File:Battle of Morgarten.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Morgarten.jpg",
+  "w": 400,
+  "h": 311,
+  "pin": "File:Battle of Morgarten.jpg",
+  "cands": []
+ },
+ "s093-photo#0": {
+  "file": "photos/s093_photo_0.jpg",
+  "title": "File:Aerial image of Ägerisee (view from the east).jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_%C3%84gerisee_(view_from_the_east).jpg",
+  "w": 1920,
+  "h": 1031,
+  "pin": "File:Aerial image of Ägerisee (view from the east).jpg",
+  "cands": []
  }
 }
