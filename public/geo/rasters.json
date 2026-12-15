@@ -950,6 +950,26 @@
   "h": 2048
  },
  {
+  "name": "estuary",
+  "file": "geo/estuary.webp",
+  "west": -0.3515625,
+  "east": 1.0546875,
+  "north": 50.06419173665909,
+  "south": 49.15296965617039,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "name": "artois",
+  "file": "geo/artois.webp",
+  "west": 1.7578125,
+  "east": 3.8671875,
+  "north": 50.73645513701065,
+  "south": 49.38237278700956,
+  "w": 1536,
+  "h": 1536
+ },
+ {
   "name": "somme",
   "file": "geo/somme.webp",
   "west": 1.0546875,
@@ -968,5 +988,15 @@
   "south": 50.21909462044748,
   "w": 1536,
   "h": 1280
+ },
+ {
+  "name": "agincourt_zoom",
+  "file": "geo/agincourt_zoom.webp",
+  "west": 2.0654296875,
+  "east": 2.21923828125,
+  "north": 50.499452103967734,
+  "south": 50.41551870402676,
+  "w": 1792,
+  "h": 1536
  }
 ]
