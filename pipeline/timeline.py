@@ -18,7 +18,17 @@ TARGET_SEC = 500    # 목표 러닝타임 8분 20초 (스토리보드 target_sec
 MAX_PRE = 0.15      # 장면 앞 무음 상한
 MUSIC_GAIN = 1.33   # 배경음악 +2.5dB
 MAX_SUB = 21        # 자막 한 줄 최대 글자 수 (64px 기준)
-NOPERIOD = False    # 2026-12-14 사용자 지시: 자막에서 마침표(.) 빼기 — 보드 "sub_noperiod": true (숫자 사이 소수점은 유지)
+NOPERIOD = False    # 화면 자막·SRT에서 마침표·쉼표 빼기 (2026-12-15 영구 규칙: 한국어는 기본 켬 · 보드 "sub_keep_punct": true로만 끔)
+HARD_SPLIT = False  # 2026-12-15 영구 규칙: 한 자막 최대 MAX_SUB자 엄수(어절 단위) + 쉼표·문장 부호에서 무조건 끊기 — 새 표준 보드(sub_ideal 있음)에서 켬
+SUB_PUNCT = ",.?!"  # 이 부호로 끝나는 어절 뒤에서는 반드시 자막을 나눔
+
+
+def strip_sub_punct(t):
+    """최종 화면 자막 텍스트에서 마침표(.)·쉼표(,)·말줄임표를 지운다. 물음표·느낌표는 남긴다.
+    숫자 사이의 소수점·천 단위 쉼표('1.5', '1,542')는 숫자가 망가지지 않게 남긴다. TTS 대본에는 쓰지 않는다."""
+    t = t.replace("…", " ")
+    t = re.sub(r"(?<!\d)[.,]|[.,](?!\d)", "", t)
+    return re.sub(r"\s+", " ", t).strip()
 SUB_IDEAL = None    # 자막 한 덩어리 목표 글자 수 — 보드 "sub_ideal" (없으면 MAX_SUB의 0.62배 · 예전 그대로)
 MOCK_CPS = 6.8      # 목업용 초당 글자 수
 
@@ -179,6 +189,9 @@ def _kiwi_adjust(base, last, nxt_first):
     return base
 
 
+KO_BOUND = {"채", "채로", "것", "것은", "것이", "것을", "것도", "수", "수가", "수는", "수도", "줄", "듯", "듯이", "뿐", "뿐이었습니다", "만큼", "데", "바", "적", "적이", "지", "척", "김에", "대로", "때", "때문에", "중", "동안"}
+
+
 def _brk_cost(w, nxt, lang, ktag=None):
     c = _brk_cost0(w, nxt, lang, ktag)
     return _kiwi_adjust(c, *ktag) if (ktag and lang == "ko" and c > 0) else c
@@ -199,6 +212,8 @@ def _brk_cost0(w, nxt, lang, ktag=None):
         if re.match(r"^\d+(세|대|명|년|월|일|천|만|척|기|배|km|m)", nxt):
             return 11.0
     if lang == "ko":
+        if nxt and re.sub(r"[,.?!]+$", "", nxt) in KO_BOUND:
+            return 10.0  # 의존 명사 앞(말탄 / 채 · 할 / 수 · 본 / 적)은 끊지 않음 (2026-12-15)
         if (nxt and nxt.startswith(KO_AUX) and core.endswith(("고", "어", "아", "지", "게", "해"))) or (ktag and ktag[1] == "VX"):
             return 10.0  # 보조 용언 (~고 있다, ~지 않다, ~어 버리다)
         if core.endswith("의"):
@@ -223,10 +238,13 @@ def _brk_cost0(w, nxt, lang, ktag=None):
 def split_phrase(t, lang):
     """뜻 단위 최소 비용 분할. 반환: [(chunk, start_frac, end_frac)] — split_chunks와 같은 형식."""
     n = len(t)
-    if n <= MAX_SUB:
-        return [(t, 0.0, 1.0)]
     words = [(m.group(), m.start(), m.end()) for m in re.finditer(r"\S+", t)]
     W = len(words)
+    # 2026-12-15 영구 규칙: 어절(띄어쓰기) 단위로만 묶고, 쉼표·문장 부호로 끝나는 어절 뒤에서는 글자 수와 상관없이 끊는다
+    punct_end = [w.rstrip("\"'”’)")[-1:] in SUB_PUNCT for w, _, _ in words]
+    forced = HARD_SPLIT and any(punct_end[:-1])
+    if n <= MAX_SUB and not forced:
+        return [(t, 0.0, 1.0)]
     short = 6 if lang == "ko" else 12
     kt = _kiwi_tags(t) if lang == "ko" else None
     INF = 1e18
@@ -236,14 +254,18 @@ def split_phrase(t, lang):
     for j in range(1, W + 1):
         for i in range(j - 1, -1, -1):
             ln = words[j - 1][2] - words[i][1]
-            if ln > MAX_SUB + 3 and j - i > 1:
-                break
+            if ln > (MAX_SUB if HARD_SPLIT else MAX_SUB + 3) and j - i > 1:
+                break  # 최대 글자 수를 넘으면 어절을 자르지 않고 그 어절 전체를 다음 자막으로
+            if HARD_SPLIT and i < j - 1 and punct_end[i]:
+                break  # 쉼표·마침표·물음표·느낌표 뒤는 반드시 끊기 (어절 i가 부호로 끝나면 i+1부터는 같은 자막에 못 붙음)
             ideal = SUB_IDEAL if SUB_IDEAL else 0.62 * MAX_SUB
             c = best[i] + 2.0 + max(0, ln - MAX_SUB) * (8.0 if SUB_IDEAL else 3.0) + ((ln - ideal) / MAX_SUB) ** 2 * 3.0
             if j < W:
                 c += _brk_cost(words[j - 1][0], words[j][0], lang, (kt[0][j - 1], kt[1][j]) if kt else None)
             if ln < short and W > 1:
-                c += 4.0
+                c += 9.0 if HARD_SPLIT else 4.0  # 2026-12-15: 문장 끝 동사 한 어절만 따로 떨어지는 자막('불렸습니다') 줄이기
+            elif HARD_SPLIT and ln < 9 and W > 1:
+                c += 2.5
             if c < best[j]:
                 best[j], prev[j] = c, i
     cuts, j = [], W
@@ -366,8 +388,9 @@ def build(ep, mock=False, gap=None):
     # 2026-12-10 사용자 자막 기준: 한 번에 공백 포함 12~16자 → 보드 "sub_max": 16, "sub_ideal": 13 (없으면 예전 편 그대로)
     global SUB_IDEAL
     SUB_IDEAL = float(board["sub_ideal"]) if (lang == "ko" and board.get("sub_ideal")) else None
-    global NOPERIOD
-    NOPERIOD = bool(board.get("sub_noperiod"))
+    global NOPERIOD, HARD_SPLIT
+    NOPERIOD = lang == "ko" and not board.get("sub_keep_punct")
+    HARD_SPLIT = SUB_IDEAL is not None
     global STYLE
     STYLE = int(board.get("style", 1))
     rasters = read_json(ROOT / "public" / "geo" / "rasters.json", [])
@@ -425,7 +448,7 @@ def build(ep, mock=False, gap=None):
                 chunks.append({"text": c, "start": round(pre + cs, 3), "end": round(pre + ce, 3)})
             if NOPERIOD:
                 for c in chunks:
-                    c["text"] = re.sub(r"(?<!\d)\.|\.(?!\d)", "", c["text"]).strip()
+                    c["text"] = strip_sub_punct(c["text"])
             lines.append({"text": sub, "start": round(pre + ls, 3), "end": round(pre + le, 3), "chunks": chunks})
         dur = sc["dur"] if not sc["lines"] else pre + adur + GAP_ + sc.get("tail", 0)
         def resolve(vis):
