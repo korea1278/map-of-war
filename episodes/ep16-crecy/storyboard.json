@@ -4,6 +4,7 @@
  "lang": "ko",
  "sub_max": 16,
  "sub_ideal": 13,
+ "sub_noperiod": true,
  "voice": "0mlAtfsvMzFpppUuNWkV",
  "tts_model": "eleven_v3",
  "tempo": 1.0,

@@ -18,6 +18,7 @@ TARGET_SEC = 500    # 목표 러닝타임 8분 20초 (스토리보드 target_sec
 MAX_PRE = 0.15      # 장면 앞 무음 상한
 MUSIC_GAIN = 1.33   # 배경음악 +2.5dB
 MAX_SUB = 21        # 자막 한 줄 최대 글자 수 (64px 기준)
+NOPERIOD = False    # 2026-12-14 사용자 지시: 자막에서 마침표(.) 빼기 — 보드 "sub_noperiod": true (숫자 사이 소수점은 유지)
 SUB_IDEAL = None    # 자막 한 덩어리 목표 글자 수 — 보드 "sub_ideal" (없으면 MAX_SUB의 0.62배 · 예전 그대로)
 MOCK_CPS = 6.8      # 목업용 초당 글자 수
 
@@ -365,6 +366,8 @@ def build(ep, mock=False, gap=None):
     # 2026-12-10 사용자 자막 기준: 한 번에 공백 포함 12~16자 → 보드 "sub_max": 16, "sub_ideal": 13 (없으면 예전 편 그대로)
     global SUB_IDEAL
     SUB_IDEAL = float(board["sub_ideal"]) if (lang == "ko" and board.get("sub_ideal")) else None
+    global NOPERIOD
+    NOPERIOD = bool(board.get("sub_noperiod"))
     global STYLE
     STYLE = int(board.get("style", 1))
     rasters = read_json(ROOT / "public" / "geo" / "rasters.json", [])
@@ -420,6 +423,9 @@ def build(ep, mock=False, gap=None):
                 else:
                     cs, ce = ls + fa * (le - ls), ls + fb * (le - ls)
                 chunks.append({"text": c, "start": round(pre + cs, 3), "end": round(pre + ce, 3)})
+            if NOPERIOD:
+                for c in chunks:
+                    c["text"] = re.sub(r"(?<!\d)\.|\.(?!\d)", "", c["text"]).strip()
             lines.append({"text": sub, "start": round(pre + ls, 3), "end": round(pre + le, 3), "chunks": chunks})
         dur = sc["dur"] if not sc["lines"] else pre + adur + GAP_ + sc.get("tail", 0)
         def resolve(vis):

@@ -658,7 +658,7 @@ music = [{"id": "drone", "from": "s001", "to": sid(chap[0] - 1), "volume": 0.2},
 chars = sum(len(say(l)) for s in S for l in s["lines"])
 # target_sec: 승현 eleven_v3 실측(EP15 7,509자 = 18:45 → 초당 약 6.7자) → 미리보기 실측으로 갱신
 board = {"title": "멈추지 못한 기사들: 크레시 전투", "subtitle": "평민 궁수들 앞에서 프랑스 기사들이 밤까지 무너진 날 · 1346년",
-         "lang": "ko", "sub_max": 16, "sub_ideal": 13, "voice": "0mlAtfsvMzFpppUuNWkV", "tts_model": "eleven_v3", "tempo": 1.0, "max_pause": 0.65,
+         "lang": "ko", "sub_max": 16, "sub_ideal": 13, "sub_noperiod": True, "voice": "0mlAtfsvMzFpppUuNWkV", "tts_model": "eleven_v3", "tempo": 1.0, "max_pause": 0.65,
          "look": "archive", "sub_style": "dark", "map_tone": "day", "card_max": 0.25,
          "tts_mode": "act", "style": 2, "sfx_policy": "doc", "bgm_rel_db": -24, "sync_limit": 0.5,
          "target_sec": round(chars / 6.7), "midrolls": MID, "land": LAND, "places": P, "views": V, "music": music, "ai_images": AI, "scenes": S}
