@@ -1772,6 +1772,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep16-crecy/ai/thumb_bg3.jpg", tag: "장님 왕의 돌격", tagStyle: "yellow", line1: "앞을 못 보는 [왕]이", line2: "{말을 묶고} 달렸다", label: undefined }, // 인물 감정형
     ],
   }, // ALTS:ep16-crecy n=3
+  "ep17-agincourt": {
+    bg: "ep/ep17-agincourt/ai/thumb_bg.jpg",
+    bgPos: "50% 58%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)", // 컬러 · 밝은 낮 (2026-11-28 표준)
+    tv: true,
+    tag: "아쟁쿠르 | 1415",
+    tagStyle: "red",
+    line1: "{굶주린 군대}가",
+    line2: "[기사단]을 이긴 이유",
+    label: { text: "두 숲 사이 진흙밭에 갇힌 프랑스 귀족들", x: 960, y: 700, style: "yellow" },
+    why: { q: "굶고 병든 군대가 어떻게 강철 갑옷의 기사단을 이겼나?", e: "의아함" },
+    alts: [
+      { bg: "ep/ep17-agincourt/ai/thumb_bg2.jpg", bgPos: "50% 40%", tag: "아쟁쿠르 전투", tagStyle: "black", line1: "강철 갑옷을 막은 건", line2: "{진흙과 말뚝}", box2: true, label: undefined }, // 단정 반전형
+      { bg: "ep/ep17-agincourt/ai/thumb_bg.jpg", bgPos: "50% 30%", tag: "3시간의 진흙밭", tagStyle: "cream", line1: "[6천 명]이 쓰러질 때", line2: "{확인된 건 112명}", label: undefined }, // 숫자 대비형
+      { bg: "ep/ep17-agincourt/ai/thumb_bg3.jpg", tag: "헨리 5세의 명령", tagStyle: "yellow", line1: "이긴 줄 안 순간", line2: "[왕이 내린] {명령}", label: undefined }, // 미스터리·인물 감정형
+    ],
+  }, // ALTS:ep17-agincourt n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
