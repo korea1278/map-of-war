@@ -20,6 +20,16 @@
   "h": 1280
  },
  {
+  "name": "danube_sea",
+  "file": "geo/danube_sea.webp",
+  "west": 11.25,
+  "east": 33.75,
+  "north": 50.73645513701065,
+  "south": 36.5978891330702,
+  "w": 2048,
+  "h": 1792
+ },
+ {
   "name": "korea",
   "file": "geo/korea.webp",
   "west": 122.34375,
@@ -998,5 +1008,25 @@
   "south": 50.41551870402676,
   "w": 1792,
   "h": 1536
+ },
+ {
+  "name": "belgrade_area",
+  "file": "geo/belgrade_area.webp",
+  "west": 19.3359375,
+  "east": 21.796875,
+  "north": 45.583289756006316,
+  "south": 44.087585028245165,
+  "w": 1792,
+  "h": 1536
+ },
+ {
+  "name": "belgrade_zoom",
+  "file": "geo/belgrade_zoom.webp",
+  "west": 20.28076171875,
+  "east": 20.6103515625,
+  "north": 44.902577996288876,
+  "south": 44.73112559264325,
+  "w": 3840,
+  "h": 2816
  }
 ]
