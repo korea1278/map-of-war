@@ -1,9 +1,9 @@
 # ep18-belgrade 완성됐습니다 (2026-12-17)
 
 ## 받기
-- [영상 받기 (MP4)](https://github.com/korea1278/map-of-war/releases/download/ep18-belgrade-20261217-0802/ep18-belgrade.mp4)
-- [자막 받기 (SRT)](https://github.com/korea1278/map-of-war/releases/download/ep18-belgrade-20261217-0802/ep18-belgrade.srt)
-- [릴리스 페이지](https://github.com/korea1278/map-of-war/releases/tag/ep18-belgrade-20261217-0802)
+- [영상 받기 (MP4)](https://github.com/korea1278/map-of-war/releases/download/ep18-belgrade-20261217-1058/ep18-belgrade.mp4)
+- [자막 받기 (SRT)](https://github.com/korea1278/map-of-war/releases/download/ep18-belgrade-20261217-1058/ep18-belgrade.srt)
+- [릴리스 페이지](https://github.com/korea1278/map-of-war/releases/tag/ep18-belgrade-20261217-1058)
 
 영상 길이 19:26
 
