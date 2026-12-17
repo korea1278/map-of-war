@@ -1801,7 +1801,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     line2: "{못 넘은 성}의 비밀",
     why: { q: "대포 300문을 끌고 온 술탄은 왜 성 하나를 못 넘었나?", e: "의아함" },
     alts: [
-      { bg: "ep/ep18-belgrade/ai/thumb_bg3.jpg", bgPos: "50% 55%", tag: "명령 없는 돌격", tagStyle: "black", line1: "[정복자]를 쫓아낸 건", line2: "{낫을 든 농민들}", box2: true }, // 단정 반전형
+      { bg: "ep/ep18-belgrade/ai/thumb_bg3.jpg", bgPos: "50% 55%", tag: "명령 없는 돌격", tagStyle: "cream", line1: "[정복자]를 쫓아낸 건", line2: "{몽둥이 든 농민들}", box2: true }, // 단정 반전형
       { bg: "ep/ep18-belgrade/ai/thumb_bg2.jpg", bgPos: "50% 60%", tag: "메흐메트 2세", tagStyle: "yellow", line1: "[콘스탄티노플]은 뚫었는데", line2: "{이 성}은 왜 못 넘었나" }, // 질문형
       { bg: "ep/ep18-belgrade/ai/thumb_bg.jpg", bgPos: "50% 62%", tag: "1456년 여름", tagStyle: "cream", line1: "왕은 [달아났고]", line2: "농민이 {성을 지켰다}" }, // 인물·감정형
     ],

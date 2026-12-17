@@ -292,10 +292,7 @@
   "hunyadi_wall": "Cinematic photorealistic historical reenactment, summer 1456 on the Danube river in the Balkans, warm natural light, natural film color, 35mm documentary still, an old commander in plate armour leaning on a rampart and looking down at a battlefield full of dust, seen from behind, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
   "cavalry_gate": "Cinematic photorealistic historical reenactment, summer 1456 on the Danube river in the Balkans, warm natural light, natural film color, 35mm documentary still, fifteenth century Hungarian soldiers in mail shirts, simple steel helmets and plain dark cloaks on horseback galloping out of a large stone fortress gate into a dusty field, seen from the side at a distance, bare spears against a plain empty sky, plain undyed cloth and simple brown wool clothing, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
   "sultan_fights": "Cinematic photorealistic historical reenactment, summer 1456 on the Danube river in the Balkans, warm natural light, natural film color, 35mm documentary still, a young Ottoman ruler in gilded mail and a large white turban on a dark horse drawing a curved sword among his guards in a dusty camp, seen from behind, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
-  "empty_camp": "Cinematic photorealistic historical reenactment, summer 1456 on the Danube river in the Balkans, warm natural light, natural film color, 35mm documentary still, early morning, an abandoned army camp with many empty pale tents, scattered carts and huge bronze cannons left behind, an empty quiet scene, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
-  "wagon_retreat": "Cinematic photorealistic historical reenactment, summer 1456 on the Danube river in the Balkans, warm natural light, natural film color, 35mm documentary still, night, a long line of ox wagons covered with canvas moving along a dark road by a few lanterns, seen from a distance, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
   "sultan_wagon": "Cinematic photorealistic historical reenactment, summer 1456 on the Danube river in the Balkans, warm natural light, natural film color, 35mm documentary still, inside a covered wooden wagon at night, a wounded young ruler in a white turban lying on cushions under a blanket, one lantern, two attendants beside him, seen from behind, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
-  "fortress_today": "Photorealistic documentary still, present day, people strolling along a grassy hilltop park beside old pale stone fortress walls above the meeting point of two wide rivers, warm sunset light, seen from behind, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
   "boy_king": "Cinematic photorealistic historical reenactment, January 1458, a fourteen year old boy in a rich dark cloak riding a horse through a snowy medieval city street lined with a cheering crowd, seen from behind, 35mm documentary still, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
   "bell_tower": "Cinematic photorealistic still, a large old bronze bell swinging inside a stone bell tower with midday sunlight coming through the arches, rooftops of an old European town below, 35mm documentary still, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
   "noon_people": "Cinematic photorealistic historical reenactment, late fifteenth century, farmers in a wheat field stopping work and standing still at midday, a village with a stone tower far away, seen from behind, 35mm documentary still, people seen from behind or at a distance, calm restrained scene, plain unmarked surfaces, clean image without writing.",
@@ -4858,12 +4855,12 @@
     "kb": "in",
     "q": "s024-photo",
     "tag": "후녀디 야노시 · 1488년 목판화",
-    "pos": "50% 25%",
+    "pos": "50% 0%",
     "marks": [
      {
       "text": "후녀디 야노시",
       "x": 0.5,
-      "y": 0.12,
+      "y": 0.72,
       "color": "yellow",
       "on": "후녀디"
      }
@@ -6379,9 +6376,16 @@
      {
       "k": "ring",
       "p": "bank",
-      "km": 0.9,
+      "km": 0.6,
       "color": "#111",
+      "on": "없다는"
+     },
+     {
+      "k": "badge",
+      "p": "bank",
       "text": "성 밖의 군대 · 없음",
+      "color": "#111",
+      "dy": -110,
       "on": "없다는"
      }
     ],
@@ -6427,12 +6431,12 @@
     "kb": "in",
     "q": "s033-photo",
     "tag": "카피스트라노 · 1480년대 제단화",
-    "pos": "50% 35%",
+    "pos": "50% 8%",
     "marks": [
      {
       "text": "수도사 카피스트라노 · 70살",
       "x": 0.5,
-      "y": 0.12,
+      "y": 0.74,
       "color": "yellow",
       "on": "카피스트라노였습니다"
      }
@@ -12457,12 +12461,12 @@
     "kb": "in",
     "q": "s075-photo",
     "tag": "카피스트라노 · 1480년대 제단화",
-    "pos": "50% 30%",
+    "pos": "50% 8%",
     "marks": [
      {
       "text": "강기슭에서 기도하는 수도사",
       "x": 0.5,
-      "y": 0.12,
+      "y": 0.74,
       "color": "yellow",
       "on": "기도했다고"
      }
@@ -21058,15 +21062,187 @@
     "오스만 진영이 텅 비어 있었거든요."
    ],
    "visual": {
-    "type": "ai",
-    "img": "empty_camp",
-    "kb": "in",
-    "lower": {
-     "date": "1456년 7월 23일 아침",
-     "title": "텅 빈 진영"
-    }
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "zone",
+      "path": [
+       [
+        20.4478,
+        44.8243
+       ],
+       [
+        20.4483,
+        44.8268
+       ],
+       [
+        20.451,
+        44.8284
+       ],
+       [
+        20.455,
+        44.8282
+       ],
+       [
+        20.4556,
+        44.8258
+       ],
+       [
+        20.4535,
+        44.8243
+       ]
+      ],
+      "color": "#9a8462",
+      "at": 0,
+      "op": 0.55
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        20.4481,
+        44.8222
+       ],
+       [
+        20.4492,
+        44.8243
+       ],
+       [
+        20.4525,
+        44.8243
+       ],
+       [
+        20.4532,
+        44.8222
+       ],
+       [
+        20.4512,
+        44.8208
+       ],
+       [
+        20.449,
+        44.8209
+       ]
+      ],
+      "color": "#4a4038",
+      "at": 0,
+      "op": 0.72
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        20.4486,
+        44.8218
+       ],
+       [
+        20.4526,
+        44.8218
+       ]
+      ],
+      "depth": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "blue",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       20.4512,
+       44.815
+      ],
+      "text": "",
+      "color": "#555555",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       20.4547,
+       44.814
+      ],
+      "text": "",
+      "color": "#555555",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       20.4582,
+       44.8137
+      ],
+      "text": "",
+      "color": "#555555",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       20.4617,
+       44.8143
+      ],
+      "text": "",
+      "color": "#555555",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       20.4652,
+       44.8155
+      ],
+      "text": "",
+      "color": "#555555",
+      "at": 0
+     },
+     {
+      "k": "ring",
+      "p": [
+       20.463,
+       44.8095
+      ],
+      "km": 0.45,
+      "color": "#111",
+      "text": "텅 빈 진영",
+      "on": "비어"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
    },
-   "label": "재연 일러스트",
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "헝가리군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "오스만군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "농민 십자군",
+     "color": "#2f8a4a"
+    },
+    {
+     "icon": "line",
+     "text": "성벽 · 진영은 모식",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "500 m",
+   "date": "1456. 7. 23",
+   "clock": "아침",
    "src": [
     1
    ]
@@ -21459,12 +21635,361 @@
     }
    ],
    "visual": {
-    "type": "ai",
-    "img": "wagon_retreat",
-    "kb": "in",
-    "lower": {
-     "title": "어둠 속의 수레"
-    },
+    "type": "map",
+    "from": "south",
+    "to": "south",
+    "items": [
+     {
+      "k": "line",
+      "path": [
+       [
+        13.01,
+        48.73
+       ],
+       [
+        13.62,
+        48.57
+       ],
+       [
+        14.31,
+        48.33
+       ],
+       [
+        15.09,
+        48.18
+       ],
+       [
+        15.61,
+        48.43
+       ],
+       [
+        16.42,
+        48.23
+       ],
+       [
+        17.15,
+        48.14
+       ],
+       [
+        17.57,
+        47.83
+       ],
+       [
+        18.69,
+        47.78
+       ],
+       [
+        19.11,
+        47.8
+       ],
+       [
+        19.05,
+        47.43
+       ],
+       [
+        18.9,
+        47.09
+       ],
+       [
+        18.93,
+        46.84
+       ],
+       [
+        18.92,
+        46.5
+       ],
+       [
+        18.69,
+        46.02
+       ],
+       [
+        18.85,
+        45.81
+       ],
+       [
+        18.9,
+        45.57
+       ],
+       [
+        19.04,
+        45.42
+       ],
+       [
+        19.36,
+        45.25
+       ],
+       [
+        19.81,
+        45.23
+       ],
+       [
+        20.22,
+        45.18
+       ],
+       [
+        20.35,
+        45.07
+       ],
+       [
+        20.3,
+        44.98
+       ],
+       [
+        20.4,
+        44.865
+       ],
+       [
+        20.455,
+        44.84
+       ],
+       [
+        20.63,
+        44.85
+       ],
+       [
+        20.63,
+        44.77
+       ],
+       [
+        20.76,
+        44.67
+       ],
+       [
+        21.36,
+        44.83
+       ],
+       [
+        21.66,
+        44.69
+       ],
+       [
+        22.15,
+        44.5
+       ],
+       [
+        22.47,
+        44.73
+       ],
+       [
+        22.7,
+        44.54
+       ],
+       [
+        22.52,
+        44.38
+       ],
+       [
+        22.69,
+        44.23
+       ],
+       [
+        23.03,
+        44.09
+       ],
+       [
+        22.86,
+        43.86
+       ],
+       [
+        23.33,
+        43.89
+       ],
+       [
+        24.16,
+        43.75
+       ],
+       [
+        24.96,
+        43.75
+       ],
+       [
+        25.4,
+        43.65
+       ],
+       [
+        26.12,
+        44.0
+       ],
+       [
+        27.03,
+        44.18
+       ],
+       [
+        27.97,
+        44.28
+       ],
+       [
+        28.03,
+        44.64
+       ],
+       [
+        27.88,
+        44.88
+       ],
+       [
+        28.03,
+        45.4
+       ],
+       [
+        28.75,
+        45.23
+       ],
+       [
+        29.6,
+        45.2
+       ]
+      ],
+      "color": "#5aa0d8",
+      "glow": false,
+      "at": 0
+     },
+     {
+      "k": "line",
+      "path": [
+       [
+        15.23,
+        46.05
+       ],
+       [
+        16.23,
+        45.76
+       ],
+       [
+        16.44,
+        45.44
+       ],
+       [
+        16.95,
+        45.24
+       ],
+       [
+        17.48,
+        45.12
+       ],
+       [
+        18.15,
+        45.1
+       ],
+       [
+        18.79,
+        45.01
+       ],
+       [
+        19.19,
+        44.93
+       ],
+       [
+        19.65,
+        44.96
+       ],
+       [
+        19.73,
+        44.76
+       ],
+       [
+        20.13,
+        44.72
+       ],
+       [
+        20.274,
+        44.665
+       ],
+       [
+        20.32,
+        44.74
+       ],
+       [
+        20.39,
+        44.795
+       ],
+       [
+        20.441,
+        44.81
+       ],
+       [
+        20.447,
+        44.83
+       ]
+      ],
+      "color": "#5aa0d8",
+      "glow": false,
+      "at": 0
+     },
+     {
+      "k": "line",
+      "path": [
+       [
+        20.18,
+        46.26
+       ],
+       [
+        20.09,
+        46.0
+       ],
+       [
+        20.16,
+        45.74
+       ],
+       [
+        20.06,
+        45.6
+       ],
+       [
+        20.23,
+        45.44
+       ],
+       [
+        20.28,
+        45.14
+       ]
+      ],
+      "color": "#5aa0d8",
+      "glow": false,
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "belgrade",
+      "text": "베오그라드",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        20.6,
+        44.65
+       ],
+       [
+        21.3,
+        44.0
+       ],
+       [
+        21.95,
+        43.3
+       ],
+       [
+        23.2,
+        42.75
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": [
+       22.6,
+       43.9
+      ],
+      "text": "부상자를 실은 수레",
+      "color": "#c9242c",
+      "dy": -30,
+      "on": "수레가"
+     }
+    ],
+    "tilt": 0,
     "counters": [
      {
       "from": 0,
@@ -21474,9 +21999,22 @@
       "dur": 1.6,
       "on": "백사십"
      }
-    ]
+    ],
+    "counterTop": 340
    },
-   "label": "재연 일러스트",
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "헝가리군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "오스만군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km",
    "src": [
     2
    ]
@@ -23983,12 +24521,12 @@
     "kb": "in",
     "q": "s155-photo",
     "tag": "카피스트라노 · 1480년대 제단화",
-    "pos": "50% 35%",
+    "pos": "50% 8%",
     "marks": [
      {
       "text": "카피스트라노 · 10월 23일",
       "x": 0.5,
-      "y": 0.12,
+      "y": 0.74,
       "color": "yellow",
       "on": "카피스트라노도"
      }
@@ -25969,15 +26507,113 @@
     "오늘날 그 언덕은 시민들이 산책하는 공원이 되어 있습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "fortress_today",
-    "kb": "in",
-    "lower": {
-     "date": "오늘날",
-     "title": "오늘날의 요새 공원"
-    }
+    "type": "map",
+    "from": "fort",
+    "to": "fort",
+    "items": [
+     {
+      "k": "zone",
+      "path": [
+       [
+        20.4478,
+        44.8243
+       ],
+       [
+        20.4483,
+        44.8268
+       ],
+       [
+        20.451,
+        44.8284
+       ],
+       [
+        20.455,
+        44.8282
+       ],
+       [
+        20.4556,
+        44.8258
+       ],
+       [
+        20.4535,
+        44.8243
+       ]
+      ],
+      "color": "#9a8462",
+      "at": 0,
+      "op": 0.55
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        20.4481,
+        44.8222
+       ],
+       [
+        20.4492,
+        44.8243
+       ],
+       [
+        20.4525,
+        44.8243
+       ],
+       [
+        20.4532,
+        44.8222
+       ],
+       [
+        20.4512,
+        44.8208
+       ],
+       [
+        20.449,
+        44.8209
+       ]
+      ],
+      "color": "#4a4038",
+      "at": 0,
+      "op": 0.72
+     },
+     {
+      "k": "badge",
+      "p": [
+       20.4565,
+       44.825
+      ],
+      "text": "오늘날 · 시민들의 공원",
+      "color": "#2f8a4a",
+      "dy": 0,
+      "on": "공원이"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
    },
-   "label": "재연 일러스트"
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "헝가리군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "오스만군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "농민 십자군",
+     "color": "#2f8a4a"
+    },
+    {
+     "icon": "line",
+     "text": "성벽 · 진영은 모식",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "200 m",
+   "date": "오늘날"
   },
   {
    "id": "s167",

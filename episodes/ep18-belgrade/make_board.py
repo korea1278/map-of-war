@@ -313,7 +313,7 @@ CITY = mv("city", WALLS, LEG_F, "1 km", True, 6)
 FIELD = mv("field", WALLS, LEG_F, "500 m", True, 8)
 FORT = mv("fort", WALLS, LEG_F, "200 m", True, 8)
 A = lambda n, img, title, sub=None, date=None, vis=None, **kw: sc(n, ai(img, lower={**({"date": date} if date else {}), "title": title, **({"sub": sub} if sub else {})}, **(vis or {})), label="재연 일러스트", **kw)
-PHO = lambda n, key, text=None, on=None, pos="50% 40%", vis=None, **kw: sc(n, ph(key, pos=pos, marks=[mk(text, 0.5, 0.12, on)] if text else None, **(vis or {})), label=plabel(key), **kw)
+PHO = lambda n, key, text=None, on=None, pos="50% 40%", vis=None, my=0.12, **kw: sc(n, ph(key, pos=pos, marks=[mk(text, 0.5, my, on)] if text else None, **(vis or {})), label=plabel(key), **kw)
 QUESTION = "콘스탄티노플을 무너뜨린\n정복자는 왜 강가의\n성 하나를 넘지 못했을까"
 MID = []
 
@@ -345,7 +345,7 @@ SOUTH(1, [LOCK("edirne", 0), ring("edirne", 60, None, OTT_C, on="에디르네에
 NORTHV(2, [LOCK("buda", 0.1, "부다 · 라슬로 5세")], counters=[cnt(16, "살", "헝가리 왕의 나이", on="열여섯")], date="1456", src=[2, 5])
 NORTHV(2, [LOCK("buda", 0, "부다"), dash_b(TO_VIENNA, on="빈으로"), LOCK("vienna", on="빈으로"), badge("vienna", "왕 · 울리크 백작", HUN_C, on="울리크", dy=80)], src=[2])
 A(2, "empty_throne", "주인이 비운 집", "부다의 왕궁")
-PHO(2, "hunyadi", "후녀디 야노시", "후녀디", pos="50% 25%", src=[5])
+PHO(2, "hunyadi", "후녀디 야노시", "후녀디", pos="50% 0%", my=0.72, src=[5])
 A(2, "old_general", "평생을 싸운 노장", "후녀디 야노시", src=[5])
 SOUTH(1, [LOCK("varna", on="바르나에서는")], date="1444", src=[5])
 SOUTH(1, [LOCK("kosovo", on="코소보에서는")], date="1448", src=[5])
@@ -353,8 +353,8 @@ SOUTH(1, [LOCK("varna", 0), LOCK("kosovo", 0), badge([23.6, 44.3], "두 번의 �
 CITY(2, GAR(0.2, on="병사") + [blue_a([[20.4250, 44.8260], [20.4370, 44.8235], [20.4470, 44.8240]], on="베오그라드에", w=1.1)], counters=[cnt(5000, "명", "자기 돈으로 산 병사", on="오천")], date="1456", src=[1])
 CITY(2, GAR() + [badge("upper", "처남 실라지", HUN_C, on="실라지", dy=85), badge("lower", "큰아들 라슬로", HUN_C, on="라슬로도", dy=-75)], src=[1])
 sc(1, punch("온 집안을 걸다"))
-CITY(1, GAR() + [ring("bank", 0.9, "성 밖의 군대 · 없음", "#111", on="없다는")])
-PHO(2, "capistrano", "수도사 카피스트라노 · 70살", "카피스트라노였습니다", pos="50% 35%", src=[6])
+CITY(1, GAR() + [ring("bank", 0.6, None, "#111", on="없다는"), badge("bank", "성 밖의 군대 · 없음", "#111", on="없다는", dy=-110)])
+PHO(2, "capistrano", "수도사 카피스트라노 · 70살", "카피스트라노였습니다", pos="50% 8%", my=0.74, src=[6])
 A(2, "preaching", "광장을 가득 채운 설교", src=[6])
 sc(2, doc("설교의 어두운 얼굴", ["1450년대 초 독일 남부", "설교 뒤 유대인을 쫓아낸 도시들", "오늘날에도 비판받는 대목"], "그늘", "전기 자료 요지"), src=[6])
 MIDV(2, [LOCK("belgrade", 0), arr([[21.6, 46.7], [20.7, 45.2]], PEA_C, w=1.0, on="베오그라드로"), arr([[18.6, 46.4], [20.2, 45.2]], PEA_C, w=1.0, on="베오그라드로"), badge([20.0, 46.0], "베오그라드로 가자", PEA_C, on="베오그라드로", dy=0)], date="1456 · 여름", src=[2, 7])
@@ -403,7 +403,7 @@ A(1, "ramming", "사슬에 부딪치다", date="1456년 7월 14일", sfx=[{"id":
 RIVER(2, [CLINK(0), CHAIN(), CFLEET(0.1, sail="튀어나왔습니다")], counters=[cnt(40, "척", "성안에서 준비한 배 · 약", on="사십")], src=[1])
 RIVER(1, [CLINK(0), CHAIN(), dict(CFLEET(0), pts=[[20.4254, 44.8484], [20.4294, 44.8461], [20.4333, 44.8442]]), badge([20.4294, 44.8461], "베오그라드의 세르비아 사람들", PEA_C, on="세르비아", dy=80)], src=[1])
 RIVER(1, [CHAIN(), HFLEET(0, pts=[[20.4053, 44.8522], [20.4068, 44.855], [20.4088, 44.8574]]), dict(CFLEET(0), pts=[[20.4171, 44.8473], [20.4196, 44.8501], [20.4215, 44.8522]]), clash(CHAINP[1], on="모래배가", size=0.9), clash(CHAINP[3], on="물어뜯습니다", size=0.9)], src=[1, 8])
-PHO(1, "capistrano", "강기슭에서 기도하는 수도사", "기도했다고", pos="50% 30%", src=[9])
+PHO(1, "capistrano", "강기슭에서 기도하는 수도사", "기도했다고", pos="50% 8%", my=0.74, src=[9])
 RIVER(1, [CHAIN(), HFLEET(0, pts=[[20.4053, 44.8522], [20.4068, 44.855], [20.4088, 44.8574]]), dict(CFLEET(0), pts=[[20.4171, 44.8473], [20.4196, 44.8501], [20.4215, 44.8522]]), clash(CHAINP[2], 0.1, 1.2)], counters=[cnt(5, "시간", "이어진 싸움", on="다섯", fmt="clock")], src=[1, 8], sfx=FAR(0.2))
 A(1, "burning_ship", "불붙은 후녀디의 큰 배", src=[8])
 sc(1, punch("사슬이 끊어졌다"), src=[1, 8])
@@ -471,9 +471,9 @@ FIELD(1, GAR() + GUNS(c=HUN_C) + [PHX([[20.4600, 44.8084], [20.4700, 44.8096]], 
 sc(2, doc("술탄은 어디를 다쳤나", ["이마라는 기록", "무릎이라는 기록", "왼쪽 가슴이라는 편지"], "엇갈림", "여러 기록 요지"), src=[1, 8])
 FIELD(2, GAR() + GUNS(c=HUN_C) + [PHX([[20.4590, 44.8099], [20.4690, 44.8112]], JAN_C, -1, (5, 5, 5), 0, px=7), red_a([[20.4690, 44.8069], [20.4640, 44.8109]], on="새", w=1.0)], counters=[cnt(6000, "명", "뒤늦게 투입된 병력", on="육천")], src=[3, 7])
 FIELD(3, GAR() + [PHX([[20.4600, 44.8084], [20.4700, 44.8096]], "red", -1, (4, 4, 4), 0, px=7), blue_a([[20.4600, 44.8144], [20.4560, 44.8175], [20.4525, 44.8205]], on="불러들입니다", w=1.0)], tone="night", clock="밤", src=[2])
-A(2, "empty_camp", "텅 빈 진영", date="1456년 7월 23일 아침", src=[1])
+FIELD(2, GAR() + GUNS(c="#555555") + [ring([20.4630, 44.8095], 0.45, "텅 빈 진영", "#111", on="비어")], date="1456. 7. 23", clock="아침", src=[1])
 SOUTH(1, [LOCK("belgrade", 0), dash_r([[20.6, 44.65], [21.3, 44.0], [21.95, 43.3], [23.2, 42.75]], on="떠났습니다"), LOCK("sofia", on="수레에")], date="1456. 7. 23", clock="", src=[1, 7])
-A(1, "wagon_retreat", "어둠 속의 수레", vis={"counters": [cnt(140, "대", "부상자를 실은 수레", on="백사십")]}, src=[2])
+SOUTH(1, [LOCK("belgrade", 0), dash_r([[20.6, 44.65], [21.3, 44.0], [21.95, 43.3], [23.2, 42.75]], 0), badge([22.6, 43.9], "부상자를 실은 수레", OTT_C, on="수레가", dy=-30)], counters=[cnt(140, "대", "부상자를 실은 수레", on="백사십")], src=[2])
 FIELD(1, GAR() + GUNS(c=HUN_C) + [badge([20.4690, 44.8190], "남겨진 대포", HUN_C, on="대포들은", dy=0)], src=[1])
 sc(2, cmp("적게 보면", "1만 3천", "많이 보면", "5만", "blue", "red"), src=[1, 2])
 FIELD(1, GAR(), counters=[cnt(10000, "명", "수비 쪽 피해 · 많게는 · 이하", on="만 명")], src=[2])
@@ -494,7 +494,7 @@ sc(2, black("달콤하기만 했을까?", "그렇지 않았다"))
 CITY(1, GAR() + PEAS() + [ring("bank", 0.8, None, "#111", on="흑사병이"), ring("belgrade", 0.8, "흑사병", "#111", on="흑사병이")], src=[1, 6])
 CITY(2, [LOCK("zemun", 0.1, "제문"), badge("zemun", "후녀디 · 8월 11일", "#111", on="후녀디가", dy=80)], counters=[cnt(20, "일", "승리 뒤", on="이십")], date="1456. 8. 11", src=[1, 5])
 PHO(3, "mehmed", "적이었지만 슬프다", "슬프다", pos="50% 25%", src=[2])
-PHO(1, "capistrano", "카피스트라노 · 10월 23일", "카피스트라노도", pos="50% 35%", date="1456. 10. 23", src=[6])
+PHO(1, "capistrano", "카피스트라노 · 10월 23일", "카피스트라노도", pos="50% 8%", my=0.74, date="1456. 10. 23", src=[6])
 NORTHV(1, [LOCK("vienna", 0.1), LOCK("buda", 0.1)], date="1456")
 NORTHV(3, [LOCK("buda", 0, "부다"), badge("buda", "큰아들 라슬로 처형", "#111", on="처형합니다", dy=80)], date="1457. 3", src=[5, 12])
 NORTHV(2, [LOCK("buda", 0, "부다"), dash_b(TO_VIENNA, on="달아납니다"), LOCK("vienna", 0.1), badge([15.4, 48.35], "프라하로", "#111", on="프라하에서", dy=-20)], date="1457", src=[12])
@@ -505,7 +505,7 @@ A(2, "noon_people", "하나로 섞인 이야기", src=[11])
 SOUTH(1, [LOCK("const", 0.1), LOCK("belgrade", 0.1), badge("belgrade", "끝내 열지 못한 문", HUN_C, on="끝내", dy=80)], date="1481", src=[1])
 MIDV(3, [LOCK("belgrade", 0.1), badge("belgrade", "1521년 · 술레이만", OTT_C, on="천오백이십일년이었죠", dy=80), red_a([[20.2, 44.95], [19.4, 45.6], [18.8, 45.9]], on="헝가리도", w=1.1), LOCK([18.68, 45.99], on="헝가리도", text="모하치 · 1526")], counters=[cnt(65, "년", "성이 더 버틴 시간", on="육십오")], date="1521", src=[1])
 sc(1, punch("정말로 대문이었다"))
-A(1, "fortress_today", "오늘날의 요새 공원", date="오늘날")
+FORT(1, [badge([20.4565, 44.8250], "오늘날 · 시민들의 공원", "#2f8a4a", on="공원이", dy=0)], date="오늘날")
 CITY(1, [badge([20.4720, 44.8298], "다뉴브강", "#2f7ab8", 0.3, 0), badge([20.4410, 44.8128], "사바강", "#2f7ab8", 0.5, 0)], date="오늘날")
 sc(1, {"type": "endcard", "title": "강가의 성에서 쓰러진 모든 이들을 기억하며", "q": pin("fortress")}, tail=1.0)
 assert CUR["i"] == len(ACTS[6]), (CUR, len(ACTS[6]))
@@ -548,10 +548,7 @@ AI = {
     "hunyadi_wall": RE + "an old commander in plate armour leaning on a rampart and looking down at a battlefield full of dust, seen from behind" + END,
     "cavalry_gate": RE + HUS + " on horseback galloping out of a large stone fortress gate into a dusty field, seen from the side at a distance" + PLAIN + END,
     "sultan_fights": RE + "a young Ottoman ruler in gilded mail and a large white turban on a dark horse drawing a curved sword among his guards in a dusty camp, seen from behind" + END,
-    "empty_camp": RE + "early morning, an abandoned army camp with many empty pale tents, scattered carts and huge bronze cannons left behind, an empty quiet scene" + END,
-    "wagon_retreat": RE + "night, a long line of ox wagons covered with canvas moving along a dark road by a few lanterns, seen from a distance" + END,
     "sultan_wagon": RE + "inside a covered wooden wagon at night, a wounded young ruler in a white turban lying on cushions under a blanket, one lantern, two attendants beside him, seen from behind" + END,
-    "fortress_today": "Photorealistic documentary still, present day, people strolling along a grassy hilltop park beside old pale stone fortress walls above the meeting point of two wide rivers, warm sunset light, seen from behind" + END,
     "boy_king": "Cinematic photorealistic historical reenactment, January 1458, a fourteen year old boy in a rich dark cloak riding a horse through a snowy medieval city street lined with a cheering crowd, seen from behind, 35mm documentary still" + END,
     "bell_tower": "Cinematic photorealistic still, a large old bronze bell swinging inside a stone bell tower with midday sunlight coming through the arches, rooftops of an old European town below, 35mm documentary still" + END,
     "noon_people": "Cinematic photorealistic historical reenactment, late fifteenth century, farmers in a wheat field stopping work and standing still at midday, a village with a stone tower far away, seen from behind, 35mm documentary still" + END,
