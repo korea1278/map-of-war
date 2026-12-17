@@ -144,3 +144,7 @@
 2026-12-15 16:24:51 ep17-agincourt: 러닝타임 19분 36초 — 목표 19분 14초와 10초 이상 차이 (대본 분량 조정 필요)
 2026-12-15 16:25:23 ep17-agincourt: 러닝타임 19분 36초 — 목표 19분 14초와 10초 이상 차이 (대본 분량 조정 필요)
 2026-12-17 05:44:47 하천 데이터(belgrade) 실패(기존 유지): 504 Server Error: Gateway Timeout for url: https://maps.mail.ru/osm/tools/overpass/api/interpreter
+2026-12-17 06:02:46 ep18-belgrade: 새 그림 38장 (cloudflare) · 약 2204뉴런 사용 (하루 무료 1만, 두 저장소 공용)
+2026-12-17 06:16:19 ep18-belgrade: 목소리↔대본 대조 — 빠짐·덧붙음 1곳 (logs/asr_check_ep18-belgrade.txt 확인)
+2026-12-17 06:16:46 ep18-belgrade: 러닝타임 19분 27초 — 목표 19분 16초와 10초 이상 차이 (대본 분량 조정 필요)
+2026-12-17 06:17:12 ep18-belgrade: 러닝타임 19분 27초 — 목표 19분 16초와 10초 이상 차이 (대본 분량 조정 필요)
