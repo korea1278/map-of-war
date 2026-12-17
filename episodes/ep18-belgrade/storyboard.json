@@ -1,0 +1,279 @@
+{
+ "title": "시험",
+ "subtitle": "굶고 병든 군대가 프랑스 귀족들을 진흙 속에 멈춰 세운 날 · 1415년",
+ "lang": "ko",
+ "sub_max": 18,
+ "sub_ideal": 14,
+ "voice": "0mlAtfsvMzFpppUuNWkV",
+ "tts_model": "eleven_v3",
+ "tempo": 1.0,
+ "max_pause": 0.65,
+ "look": "archive",
+ "sub_style": "dark",
+ "map_tone": "day",
+ "card_max": 0.25,
+ "tts_mode": "act",
+ "style": 2,
+ "sfx_policy": "doc",
+ "bgm_rel_db": -24,
+ "sync_limit": 0.5,
+ "target_sec": 60,
+ "midrolls": [],
+ "land": {
+  "home": [
+   "688",
+   "348",
+   "642",
+   "191",
+   "070",
+   "100",
+   "807",
+   "499",
+   "008",
+   "300",
+   "792",
+   "040",
+   "380",
+   "703",
+   "705",
+   "616",
+   "203",
+   "498",
+   "804",
+   "276"
+  ],
+  "foreign": []
+ },
+ "places": {},
+ "views": {
+  "danube": {
+   "center": [
+    21.5,
+    44.5
+   ],
+   "span": 26
+  },
+  "mid": {
+   "center": [
+    20.8,
+    45.3
+   ],
+   "span": 11
+  },
+  "area": {
+   "center": [
+    20.5,
+    44.95
+   ],
+   "span": 1.9
+  },
+  "city": {
+   "center": [
+    20.44,
+    44.825
+   ],
+   "span": 0.17
+  },
+  "fort": {
+   "center": [
+    20.452,
+    44.82
+   ],
+   "span": 0.07
+  }
+ },
+ "music": [
+  {
+   "id": "drone",
+   "from": "s001",
+   "to": "s014",
+   "volume": 0.2
+  }
+ ],
+ "ai_images": {},
+ "scenes": [
+  {
+   "id": "s001",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "danube",
+    "to": "danube",
+    "items": [],
+    "tilt": 0,
+    "demSea": true
+   }
+  },
+  {
+   "id": "s002",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "mid",
+    "to": "mid",
+    "items": [],
+    "tilt": 0,
+    "demSea": true
+   }
+  },
+  {
+   "id": "s003",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "area",
+    "to": "area",
+    "items": [],
+    "tilt": 0,
+    "demSea": true
+   }
+  },
+  {
+   "id": "s004",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "city",
+    "to": "city",
+    "items": [],
+    "tilt": 0,
+    "demSea": true
+   }
+  },
+  {
+   "id": "s005",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "fort",
+    "to": "fort",
+    "items": [],
+    "tilt": 0,
+    "demSea": true
+   }
+  },
+  {
+   "id": "s006",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s006-photo"
+   }
+  },
+  {
+   "id": "s007",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s007-photo"
+   }
+  },
+  {
+   "id": "s008",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s008-photo"
+   }
+  },
+  {
+   "id": "s009",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s009-photo"
+   }
+  },
+  {
+   "id": "s010",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s010-photo"
+   }
+  },
+  {
+   "id": "s011",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s011-photo"
+   }
+  },
+  {
+   "id": "s012",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s012-photo"
+   }
+  },
+  {
+   "id": "s013",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s013-photo"
+   }
+  },
+  {
+   "id": "s014",
+   "act": 1,
+   "lines": [
+    "지형과 사진을 확인하는 시험 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s014-photo"
+   }
+  }
+ ]
+}
