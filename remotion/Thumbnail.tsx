@@ -1789,6 +1789,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep17-agincourt/ai/thumb_bg3.jpg", bgPos: "50% 30%", bgFilter: "saturate(1.15) contrast(1.04) brightness(1.32)", tag: "헨리 5세의 명령", tagStyle: "yellow", line1: "이긴 줄 안 순간", line2: "[왕이 내린] {명령}", label: undefined }, // 미스터리·인물 감정형
     ],
   }, // ALTS:ep17-agincourt n=3
+  // EP18 베오그라드 포위전 (2026-12-17) — v5 'TV 우선' · 컬러 · 밝은 낮
+  "ep18-belgrade": {
+    bg: "ep/ep18-belgrade/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.04)",
+    tv: true,
+    tag: "베오그라드 | 1456",
+    tagStyle: "red",
+    line1: "[대포 300문]으로도",
+    line2: "{못 넘은 성}의 비밀",
+    why: { q: "대포 300문을 끌고 온 술탄은 왜 성 하나를 못 넘었나?", e: "의아함" },
+    alts: [
+      { bg: "ep/ep18-belgrade/ai/thumb_bg3.jpg", bgPos: "50% 55%", tag: "명령 없는 돌격", tagStyle: "black", line1: "[정복자]를 쫓아낸 건", line2: "{낫을 든 농민들}", box2: true }, // 단정 반전형
+      { bg: "ep/ep18-belgrade/ai/thumb_bg2.jpg", bgPos: "50% 60%", tag: "메흐메트 2세", tagStyle: "yellow", line1: "[콘스탄티노플]은 뚫었는데", line2: "{이 성}은 왜 못 넘었나" }, // 질문형
+      { bg: "ep/ep18-belgrade/ai/thumb_bg.jpg", bgPos: "50% 62%", tag: "1456년 여름", tagStyle: "cream", line1: "왕은 [달아났고]", line2: "농민이 {성을 지켰다}" }, // 인물·감정형
+    ],
+  }, // ALTS:ep18-belgrade n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
