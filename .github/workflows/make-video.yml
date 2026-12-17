@@ -49,3 +49,14 @@ jobs:
       mode: full
       redo: ""   # 다시 만들기는 미리보기에서 이미 함 — 두 번 만들면 비용이 두 번 듦
     secrets: inherit
+
+  # 2026-12-17: auto 한 번으로 썸네일까지 — 본 렌더가 끝나면 이어서 만들고 완성 페이지(RESULT.md)에 붙인다
+  thumbs:
+    needs: final
+    if: github.event.inputs.mode == 'auto'
+    uses: ./.github/workflows/render-episode.yml
+    with:
+      episode: ${{ github.event.inputs.episode }}
+      mode: thumb
+      redo: ""
+    secrets: inherit
