@@ -244,7 +244,6 @@
   "hail_storm": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, extreme close view of heavy rain and white hailstones bouncing off a muddy path and armour plates, dark stormy light, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
   "camphor_tree": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a huge old camphor tree being blown over by a violent storm wind on a hill pass, rain lashing, no people, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
   "imagawa_shelter": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, soldiers in armour crouching under trees and white camp curtains to escape a heavy downpour on a wooded hill, seen from a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
-  "wet_guns": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, close view of an old matchlock gun lying on wet grass in heavy rain, the slow match soaked and dark, no people, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
   "charge_uphill": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, just after a storm, sixteenth century Japanese foot soldiers in simple dark lacquered armour and conical hats with long spears charging up a muddy wooded slope toward white camp curtains, steam rising, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
   "abandoned_palanquin": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, an ornate black lacquered palanquin abandoned in mud among fallen white camp curtains and dropped spears on a wooded hillside after rain, no people, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
   "nobunaga_spear": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a young samurai lord on foot holding a long spear among his soldiers in a chaotic melee on a muddy slope, seen from behind at a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
@@ -678,7 +677,7 @@
     "kb": "in",
     "q": "s004-photo",
     "tag": "오다 노부나가 · 1583년 초상",
-    "pos": "50% 6%",
+    "pos": "50% 50%",
     "marks": [
      {
       "text": "성에서 버텨라?",
@@ -882,8 +881,7 @@
       "at": 0
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -1101,7 +1099,7 @@
     "kb": "in",
     "q": "s012-photo",
     "tag": "이마가와 요시모토 · 후대 우키요에",
-    "pos": "50% 10%",
+    "pos": "50% 30%",
     "marks": [
      {
       "text": "이마가와 요시모토",
@@ -1468,7 +1466,7 @@
     "kb": "in",
     "q": "s018-photo",
     "tag": "오다 노부나가 · 1583년 초상",
-    "pos": "50% 6%",
+    "pos": "50% 50%",
     "marks": [
      {
       "text": "오다 노부나가 · 26살",
@@ -1539,8 +1537,7 @@
       "at": 0.1
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -1621,8 +1618,7 @@
       "op": 0.3
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -2204,8 +2200,7 @@
       "at": 0
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -2494,8 +2489,7 @@
       "at": 0.1
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -2528,7 +2522,7 @@
     "kb": "in",
     "q": "s036-photo",
     "tag": "도쿠가와 이에야스 · 17세기 초상",
-    "pos": "50% 8%",
+    "pos": "50% 55%",
     "marks": [
      {
       "text": "마쓰다이라 모토야스",
@@ -3029,7 +3023,6 @@
      }
     ],
     "tilt": 0,
-    "demSea": true,
     "tone": "night"
    },
    "legend": [
@@ -3102,7 +3095,6 @@
      }
     ],
     "tilt": 0,
-    "demSea": true,
     "tone": "night"
    },
    "legend": [
@@ -3191,7 +3183,6 @@
      }
     ],
     "tilt": 0,
-    "demSea": true,
     "tone": "night"
    },
    "legend": [
@@ -3475,7 +3466,6 @@
      }
     ],
     "tilt": 0,
-    "demSea": true,
     "counters": [
      {
       "from": 0,
@@ -3556,7 +3546,6 @@
      }
     ],
     "tilt": 0,
-    "demSea": true,
     "counters": [
      {
       "from": 0,
@@ -3663,7 +3652,6 @@
      }
     ],
     "tilt": 0,
-    "demSea": true,
     "counters": [
      {
       "from": 0,
@@ -4001,8 +3989,7 @@
       "on": "돌아가지"
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -4066,8 +4053,7 @@
       "on": "밀물이"
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -4813,8 +4799,7 @@
       "on": "남동쪽"
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -7252,14 +7237,141 @@
     "수가 적은 쪽에게는 오히려 고마운 비였던 셈입니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "wet_guns",
-    "kb": "in",
-    "lower": {
-     "title": "불붙지 않는 화승총"
-    }
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.979,
+        35.059
+       ],
+       [
+        136.985,
+        35.055
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "badge",
+      "p": "camp",
+      "text": "젖은 화승총은 불이 안 붙는다",
+      "color": "#111",
+      "dy": -75,
+      "on": "총이"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
    },
-   "label": "재연 일러스트"
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km"
   },
   {
    "id": "s094",
@@ -8287,7 +8399,7 @@
     "kb": "in",
     "q": "s107-photo",
     "tag": "이마가와 요시모토 · 후대 우키요에",
-    "pos": "50% 10%",
+    "pos": "50% 30%",
     "marks": [
      {
       "text": "바다 길의 제일 활잡이",
@@ -10300,8 +10412,7 @@
       "on": "말라"
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -10353,8 +10464,7 @@
       "on": "한 사람을"
      }
     ],
-    "tilt": 0,
-    "demSea": true
+    "tilt": 0
    },
    "legend": [
     {
@@ -10507,7 +10617,7 @@
     "kb": "in",
     "q": "s131-photo",
     "tag": "오다 노부나가 · 1583년 초상",
-    "pos": "50% 6%",
+    "pos": "50% 50%",
     "marks": [
      {
       "text": "다시는 하지 않은 도박",
@@ -10596,7 +10706,7 @@
     "kb": "in",
     "q": "s133-photo",
     "tag": "도쿠가와 이에야스 · 17세기 초상",
-    "pos": "50% 8%",
+    "pos": "50% 55%",
     "marks": [
      {
       "text": "훗날의 도쿠가와 이에야스",

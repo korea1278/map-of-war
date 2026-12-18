@@ -292,7 +292,7 @@ def mv(view, base, leg, scale, dem=False, tilt=0):
 
 JAPAN = mv("japan", lambda: [], LEG, "200 km")
 TOKAI = mv("tokai", lambda: [], LEG, "50 km")
-OWARI = mv("owari", lambda: [], LEG, "5 km", True)
+OWARI = mv("owari", lambda: [], LEG, "5 km")
 FRONT = mv("front", lambda: FORTS() + CASTLES(), LEG_F, "2 km", True, 6)
 FIELD = mv("field", lambda: CASTLES(), LEG_F, "1 km", True, 8)
 CAMP = mv("camp", lambda: [], LEG_F, "500 m", True, 8)
@@ -307,7 +307,7 @@ FIELD(2, ODA(on="언덕") + MAIN(0.6) + [CAMPZ(0.4)], flight=["japan", "owari", 
 A(1, "storm_hail", "하늘이 무너지다", "장대비와 우박", src=[2])
 FRONT(2, ODA([[136.9620, 35.0760], [136.9680, 35.0710]], on="빗속을") + MAIN(0) + [CAMPZ(0), unit([136.9650, 35.0735], "오다군 2천 미만", ODA_C, 0.3), badge("camp", "이마가와군 2만+", IMA_C, on="이만", dy=-70)], tone="night",
       hook={"hud": [HUD("2천 vs 2만+", "열 배 넘는 적", on="이만")]}, src=[1, 2])
-PHO(2, "nobunaga", "성에서 버텨라?", "틀어박혀", pos="50% 6%", my=0.74, src=[2])
+PHO(2, "nobunaga", "성에서 버텨라?", "틀어박혀", pos="50% 50%", my=0.74, src=[2])
 FRONT(1, [mark("washizu", "red", on="요새"), mark("marune", "red", on="요새"), badge([136.9420, 35.0592], "새벽에 함락", IMA_C, on="무너졌죠", dy=80)], tone="night", hook={"hud": [HUD("요새 둘 함락", "새벽", on="무너졌죠")]}, src=[2])
 sc(2, black("뒤로 돌아간 기습?", "쓰러진 건 대군의 대장"), hook={"neg": {"text": "적의 뒤로 돌아간 기습", "on": "몰래", "xOn": "쓰러진"}}, src=[2, 4])
 OWARI(1, [LOCK("kiyosu", 0), LOCK("camp", 0)], hook={"question": {"text": QUESTION, "at": 0.02}})
@@ -318,13 +318,13 @@ next_act()
 JAPAN(1, [], pauseBefore=0.5, chapter={"num": "제2막", "title": "바다 길의 제일 활잡이"}, date="16세기", clock="", sfx=SW(0))
 JAPAN(2, [badge([136.2, 36.6], "전국 시대", "#111", on="전국", dy=0), LOCK("kyoto", on="나라")], src=[3])
 TOKAI(2, [dict(zone(IMA_DOM, None, 0, "이마가와", IMA_C), op=0.35), LOCK("sunpu", on="이마가와")], src=[3])
-PHO(1, "yoshimoto", "이마가와 요시모토", "요시모토였는데요", pos="50% 10%", my=0.74, src=[3])
+PHO(1, "yoshimoto", "이마가와 요시모토", "요시모토였는데요", pos="50% 30%", my=0.74, src=[3])
 TOKAI(2, [dict(zone(IMA_DOM, None, 0, None, IMA_C), op=0.35), badge("suruga", "스루가", IMA_C, on="스루가와", dy=0), badge("totomi", "도토미", IMA_C, on="도토미", dy=0), badge("mikawa", "미카와", IMA_C, on="미카와까지", dy=0)], src=[2, 3])
 A(2, "yoshimoto_court", "바다 길의 제일 활잡이", "이마가와 요시모토")
 JAPAN(3, [LOCK("sunpu", 0), LOCK("kofu", on="다케다와"), LOCK("odawara", on="호조입니다"), dash_b([[138.40, 35.02], [138.55, 35.60]], on="다케다와"), dash_b([[138.45, 35.00], [139.10, 35.22]], on="호조입니다")], src=[3])
 JAPAN(2, [LOCK("sunpu", 0), red_a([[138.3, 35.0], [137.4, 35.0], [136.95, 35.15]], on="서쪽이죠", w=1.2)])
 TOKAI(2, [dict(zone(IMA_DOM, None, 0, None, IMA_C), op=0.3), LOCK("kiyosu", on="오와리라는"), badge("owari", "오와리", ODA_C, on="오와리라는", dy=-60)])
-PHO(2, "nobunaga", "오다 노부나가 · 26살", "스물여섯", pos="50% 6%", my=0.74, src=[2])
+PHO(2, "nobunaga", "오다 노부나가 · 26살", "스물여섯", pos="50% 50%", my=0.74, src=[2])
 A(1, "owari_market", "작지만 부유한 나라", "오와리의 항구와 시장")
 A(2, "young_lord", "바보 영주라 불린 젊은이", src=[2])
 OWARI(1, [LOCK("kiyosu", 0.1)], date="1559", src=[3])
@@ -345,7 +345,7 @@ sc(3, cmp("신장공기", "4만 5천", "메이지 육군 연구", "2만 5천", "
 TOKAI(3, [LOCK("sunpu", 0), badge("owari", "약 10배", "#111", on="열 배", dy=-70)], counters=[cnt(25000, "명", "이마가와군 · 흔히 드는 수", on="이만 오천도"), cnt(2000, "명", "오다군 · 약", on="열 배")], src=[2])
 TOKAI(2, [red_a(IMA_MARCH, on="바닷가", w=1.2)], counters=[cnt(120, "km", "슨푸~국경 · 직선 넘게", on="백이십")], src=[5])
 OWARI(1, [LOCK("kutsukake", on="구쓰카케성에"), red_a([[137.12, 35.00], [137.0275, 35.0625]], at=0.1)], date="1560. 5. 18", src=[2, 5])
-PHO(2, "ieyasu", "마쓰다이라 모토야스", "모토야스였죠", pos="50% 8%", my=0.74, src=[2])
+PHO(2, "ieyasu", "마쓰다이라 모토야스", "모토야스였죠", pos="50% 55%", my=0.74, src=[2])
 TOKAI(2, [LOCK("okazaki", 0.1, "미카와 · 오카자키"), badge("okazaki", "훗날 도쿠가와 이에야스", MAT_C, on="도쿠가와", dy=80)])
 A(3, "hostage_boy", "인질로 자란 소년", "마쓰다이라 모토야스")
 FRONT(3, [LOCK("odaka", on="오다카성에"), arr(MOTO, MAT_C, w=1.1, on="식량을")], src=[2])
@@ -410,7 +410,7 @@ FIELD(3, ODA([[136.9720, 35.0640], [136.9780, 35.0600]], 0) + MAIN(0) + [CAMPZ(0
 A(1, "camphor_tree", "쓰러진 녹나무", src=[2])
 A(3, "imagawa_shelter", "비를 피한 병사들")
 FIELD(2, ODA([[136.9790, 35.0590], [136.9850, 35.0550]], on="발소리도") + MAIN(0) + [CAMPZ(0)], tone="night")
-A(2, "wet_guns", "불붙지 않는 화승총")
+FIELD(2, ODA([[136.9790, 35.0590], [136.9850, 35.0550]], 0) + MAIN(0) + [CAMPZ(0), badge("camp", "젖은 화승총은 불이 안 붙는다", "#111", on="총이", dy=-75)], tone="night")
 FIELD(1, ODA([[136.9850, 35.0530], [136.9910, 35.0495]], on="다가갔죠") + MAIN(0) + [CAMPZ(0)], tone="night")
 next_act()
 
@@ -428,7 +428,7 @@ FRONT(4, [LOCK("toyoake", on="덴가쿠하자마라는"), LOCK("nagoya_ok", on="
 CAMP(3, [LOCK("toyoake", 0), LOCK("nagoya_ok", 0), line([P["toyoake"][:2], P["nagoya_ok"][:2]], 0, "#ffd400", on="걸어서")], counters=[cnt(20, "분", "걸어서 · 남짓", on="이십")])
 A(3, "final_clash", "마지막 순간", src=[2])
 PHO(3, "ukiyo2", "후대에 그린 마지막 싸움", "모리", pos="50% 40%", src=[2])
-PHO(3, "yoshimoto", "바다 길의 제일 활잡이", "마흔을", pos="50% 10%", my=0.74, date="1560. 5. 19", clock="오후 2시쯤", src=[2])
+PHO(3, "yoshimoto", "바다 길의 제일 활잡이", "마흔을", pos="50% 30%", my=0.74, date="1560. 5. 19", clock="오후 2시쯤", src=[2])
 FRONT(2, [dash_r(RETREAT + [[137.06, 35.07]], on="흩어져"), LOCK("kutsukake", 0.2)])
 FRONT(2, [LOCK("camp", 0)], counters=[cnt(3000, "명", "신장공기의 적 목 · 넘게", on="삼천이")], src=[2])
 FRONT(1, [arr([[136.9300, 35.0617], [136.990, 35.030], [137.10, 34.98]], MAT_C, w=1.0, on="버렸습니다")], src=[2])
@@ -455,9 +455,9 @@ OWARI(3, [LOCK("kiyosu", 0), badge("kiyosu", "농성하면 말라 죽는다", "#
 OWARI(2, [LOCK("kiyosu", 0), LOCK("camp", on="국경에"), ring("camp", 1.2, "목표는 한 사람", "#ffd400", on="한 사람을")])
 FRONT(2, [badge("zenshoji", "미끼였나?", "#111", on="미끼였다고", dy=-70)])
 A(2, "rain_hill", "비가 지나간 언덕")
-PHO(2, "nobunaga", "다시는 하지 않은 도박", "도박", pos="50% 6%", my=0.74)
+PHO(2, "nobunaga", "다시는 하지 않은 도박", "도박", pos="50% 50%", my=0.74)
 TOKAI(2, [LOCK("okazaki", 0.1), arr([[136.93, 35.06], [137.05, 35.00], [137.159, 34.956]], MAT_C, w=1.1, on="오카자키로")], src=[3])
-PHO(2, "ieyasu", "훗날의 도쿠가와 이에야스", "이에야스와", pos="50% 8%", my=0.74, counters=[cnt(20, "년", "두 사람의 동맹 · 넘게", on="이십")], date="1562", src=[3])
+PHO(2, "ieyasu", "훗날의 도쿠가와 이에야스", "이에야스와", pos="50% 55%", my=0.74, counters=[cnt(20, "년", "두 사람의 동맹 · 넘게", on="이십")], date="1562", src=[3])
 JAPAN(1, [LOCK("kiyosu", 0.1, "오와리"), LOCK("sunpu", 0.1)], date="")
 A(3, "storm_end", "폭우 속의 두 시간")
 sc(3, {"type": "endcard", "title": "폭우 속에 쓰러진 모든 이들을 기억하며", "q": pin("ukiyo")}, tail=1.0)
@@ -487,7 +487,6 @@ AI = {
     "hail_storm": RE + "extreme close view of heavy rain and white hailstones bouncing off a muddy path and armour plates, dark stormy light" + END,
     "camphor_tree": RE + "a huge old camphor tree being blown over by a violent storm wind on a hill pass, rain lashing, no people" + END,
     "imagawa_shelter": RE + "soldiers in armour crouching under trees and white camp curtains to escape a heavy downpour on a wooded hill, seen from a distance" + END,
-    "wet_guns": RE + "close view of an old matchlock gun lying on wet grass in heavy rain, the slow match soaked and dark, no people" + END,
     "charge_uphill": RE + "just after a storm, " + SAM + " with long spears charging up a muddy wooded slope toward white camp curtains, steam rising, seen from behind" + END,
     "abandoned_palanquin": RE + "an ornate black lacquered palanquin abandoned in mud among fallen white camp curtains and dropped spears on a wooded hillside after rain, no people" + END,
     "nobunaga_spear": RE + "a young samurai lord on foot holding a long spear among his soldiers in a chaotic melee on a muddy slope, seen from behind at a distance" + END,
