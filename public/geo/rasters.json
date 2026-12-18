@@ -1050,8 +1050,8 @@
   "h": 768
  },
  {
-  "name": "owari_sea",
-  "file": "geo/owari_sea.webp",
+  "name": "owari_land",
+  "file": "geo/owari_land.webp",
   "west": 136.40625,
   "east": 137.4609375,
   "north": 35.4606699514953,
@@ -1060,13 +1060,13 @@
   "h": 768
  },
  {
-  "name": "okehazama_zoom",
-  "file": "geo/okehazama_zoom.webp",
+  "name": "okehazama_z13",
+  "file": "geo/okehazama_z13.webp",
   "west": 136.8896484375,
   "east": 137.0654296875,
-  "north": 35.119908570996806,
+  "north": 35.13787911963419,
   "south": 34.99400375757575,
-  "w": 2048,
-  "h": 1792
+  "w": 1024,
+  "h": 1024
  }
 ]
