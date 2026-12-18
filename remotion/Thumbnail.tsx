@@ -1806,6 +1806,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep18-belgrade/ai/thumb_bg.jpg", bgPos: "50% 62%", tag: "1456년 여름", tagStyle: "cream", line1: "왕은 [달아났고]", line2: "농민이 {성을 지켰다}" }, // 인물·감정형
     ],
   }, // ALTS:ep18-belgrade n=3
+  // EP19 오케하자마 전투 (2026-12-18) — v5 'TV 우선' · 컬러 · 밝게
+  "ep19-okehazama": {
+    bg: "ep/ep19-okehazama/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.08)",
+    tv: true,
+    tag: "오케하자마 | 1560",
+    tagStyle: "red",
+    line1: "[2만 5천] 대군을",
+    line2: "{2천 명}이 무너뜨린 날",
+    why: { q: "2천 명이 어떻게 열 배가 넘는 대군의 대장을 쓰러뜨렸나?", e: "의아함 · 통쾌함" },
+    alts: [
+      { bg: "ep/ep19-okehazama/ai/thumb_bg3.jpg", bgPos: "50% 60%", tag: "폭우 속의 돌격", tagStyle: "black", line1: "성을 버리고", line2: "{폭풍 속으로} 달렸다", box2: true }, // 단정 반전형
+      { bg: "ep/ep19-okehazama/ai/thumb_bg2.jpg", bgPos: "50% 58%", tag: "오다 노부나가", tagStyle: "yellow", line1: "[열 배]의 적 앞에서", line2: "왜 {성을 나섰나}" }, // 질문형
+      { bg: "ep/ep19-okehazama/ai/thumb_bg.jpg", bgPos: "50% 62%", tag: "교과서의 기습", tagStyle: "cream", line1: "뒤로 돌아간 기습은", line2: "{없었다}?" }, // 미스터리형
+    ],
+  }, // ALTS:ep19-okehazama n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)

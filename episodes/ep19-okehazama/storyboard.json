@@ -1,0 +1,10707 @@
+{
+ "title": "폭우 속으로 달린 이천 명: 오케하자마 전투",
+ "subtitle": "열 배의 적 앞에서 노부나가가 성을 버리고 폭풍 속으로 달린 이유 · 1560년",
+ "lang": "ko",
+ "sub_max": 18,
+ "sub_ideal": 14,
+ "voice": "0mlAtfsvMzFpppUuNWkV",
+ "tts_model": "eleven_v3",
+ "tempo": 1.0,
+ "max_pause": 0.65,
+ "look": "archive",
+ "sub_style": "dark",
+ "map_tone": "day",
+ "card_max": 0.25,
+ "tts_mode": "act",
+ "style": 2,
+ "sfx_policy": "doc",
+ "bgm_rel_db": -24,
+ "sync_limit": 0.5,
+ "target_sec": 1150,
+ "midrolls": [
+  "s053",
+  "s072",
+  "s095"
+ ],
+ "land": {
+  "home": [
+   "392"
+  ],
+  "foreign": []
+ },
+ "places": {
+  "kiyosu": [
+   136.844,
+   35.215,
+   "기요스성"
+  ],
+  "atsuta": [
+   136.908,
+   35.128,
+   "아쓰타 신궁"
+  ],
+  "zenshoji": [
+   136.9578,
+   35.0866,
+   "젠쇼지 요새"
+  ],
+  "nakajima": [
+   136.9608,
+   35.0798,
+   "나카지마 요새"
+  ],
+  "narumi": [
+   136.9508,
+   35.0832,
+   "나루미성"
+  ],
+  "washizu": [
+   136.9385,
+   35.0598,
+   "와시즈 요새"
+  ],
+  "marune": [
+   136.946,
+   35.0587,
+   "마루네 요새"
+  ],
+  "odaka": [
+   136.93,
+   35.0617,
+   "오다카성"
+  ],
+  "kutsukake": [
+   137.0275,
+   35.0625,
+   "구쓰카케성"
+  ],
+  "camp": [
+   137.0,
+   35.041,
+   "오케하자마 산"
+  ],
+  "toyoake": [
+   137.0044,
+   35.0442,
+   "도요아케 옛 싸움터"
+  ],
+  "nagoya_ok": [
+   136.999,
+   35.0395,
+   "나고야 오케하자마"
+  ],
+  "sunpu": [
+   138.383,
+   34.977,
+   "슨푸"
+  ],
+  "okazaki": [
+   137.159,
+   34.956,
+   "오카자키"
+  ],
+  "kyoto": [
+   135.768,
+   35.011,
+   "교토"
+  ],
+  "kofu": [
+   138.568,
+   35.662,
+   "다케다 · 가이"
+  ],
+  "odawara": [
+   139.153,
+   35.25,
+   "호조 · 오다와라"
+  ],
+  "owari": [
+   136.88,
+   35.2,
+   "오와리"
+  ],
+  "mikawa": [
+   137.35,
+   34.92,
+   "미카와"
+  ],
+  "totomi": [
+   137.85,
+   34.8,
+   "도토미"
+  ],
+  "suruga": [
+   138.35,
+   35.1,
+   "스루가"
+  ]
+ },
+ "views": {
+  "japan": {
+   "center": [
+    137.0,
+    35.4
+   ],
+   "span": 8.0
+  },
+  "tokai": {
+   "center": [
+    137.6,
+    35.08
+   ],
+   "span": 3.4
+  },
+  "owari": {
+   "center": [
+    136.94,
+    35.13
+   ],
+   "span": 0.62
+  },
+  "front": {
+   "center": [
+    136.972,
+    35.064
+   ],
+   "span": 0.17
+  },
+  "field": {
+   "center": [
+    136.982,
+    35.055
+   ],
+   "span": 0.11
+  },
+  "camp": {
+   "center": [
+    136.998,
+    35.046
+   ],
+   "span": 0.06
+  }
+ },
+ "music": [
+  {
+   "id": "drone",
+   "from": "s001",
+   "to": "s008",
+   "volume": 0.2
+  },
+  {
+   "id": "theme",
+   "from": "s009",
+   "to": "s030",
+   "volume": 0.16
+  },
+  {
+   "id": "analysis",
+   "from": "s031",
+   "to": "s052",
+   "volume": 0.16
+  },
+  {
+   "id": "march",
+   "from": "s053",
+   "to": "s071",
+   "volume": 0.16
+  },
+  {
+   "id": "tension",
+   "from": "s072",
+   "to": "s094",
+   "volume": 0.17
+  },
+  {
+   "id": "theme",
+   "from": "s095",
+   "to": "s113",
+   "volume": 0.16
+  },
+  {
+   "id": "somber",
+   "from": "s114",
+   "to": "s136",
+   "volume": 0.16
+  }
+ ],
+ "ai_images": {
+  "storm_hail": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a sudden violent thunderstorm with heavy rain and white hailstones over low green wooded hills and rice paddies, dark sky, a long column of sixteenth century Japanese foot soldiers in simple dark lacquered armour and conical hats walking through the rain seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "yoshimoto_court": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a powerful middle-aged Japanese lord in rich court robes and a tall black cap seated in a wooden hall with sliding doors, retainers kneeling in rows, seen from the back of the hall, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "owari_market": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a busy riverside port town with wooden warehouses, small cargo boats and a crowded market street, bright morning, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "young_lord": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a young Japanese warlord in a loose untied kimono with a straw rope belt and messy topknot riding a horse along a dirt road, villagers watching, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "yoshimoto_resolve": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a middle-aged Japanese lord in fine armour standing on a castle veranda looking west over a wide plain at dusk, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "hostage_boy": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a small Japanese boy in a plain kimono sitting alone on the veranda of a large wooden mansion garden, guards standing far away, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "council": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, night, a group of worried samurai retainers sitting on a wooden floor in a dim castle hall lit by oil lamps, one young lord at the far end, seen from the back, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "small_talk": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, night, a relaxed young Japanese lord leaning on an armrest chatting casually while serious retainers sit stiffly, oil lamp light, seen from the side at a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "atsumori_dance": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, pre-dawn, a young Japanese lord performing a slow traditional dance with a folding fan in a dim wooden hall lit by a single lamp, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "armor_up": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, dawn, a young samurai lord eating rice standing up while attendants tie his armour in a castle courtyard, horses waiting, seen from the side at a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "atsuta_shore": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, morning, a large wooden Shinto shrine in a forest of tall camphor trees right beside a muddy tidal shore and the sea, a small group of mounted samurai arriving, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "shrine_prayer": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, morning, a samurai lord in armour standing in front of a wooden shrine gate among tall trees, a few hundred soldiers waiting behind him, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "sasa_charge": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, noon, a small band of sixteenth century Japanese foot soldiers in simple dark lacquered armour and conical hats running forward across rice paddy dikes toward low wooded hills, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "yoshimoto_camp": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a large military camp on a low wooded hill with curtains of plain white cloth stretched between poles, soldiers resting and eating, an older lord seated on a camp stool in the centre, seen from a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "retainers_bridle": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, retainers in armour grabbing the bridle of a young lord's horse on a narrow raised path between flooded rice paddies, seen from the side at a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "speech": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a young samurai lord on horseback raising a spear in front of a column of sixteenth century Japanese foot soldiers in simple dark lacquered armour and conical hats on a narrow path at the foot of a wooded hill, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "hail_storm": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, extreme close view of heavy rain and white hailstones bouncing off a muddy path and armour plates, dark stormy light, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "camphor_tree": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a huge old camphor tree being blown over by a violent storm wind on a hill pass, rain lashing, no people, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "imagawa_shelter": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, soldiers in armour crouching under trees and white camp curtains to escape a heavy downpour on a wooded hill, seen from a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "wet_guns": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, close view of an old matchlock gun lying on wet grass in heavy rain, the slow match soaked and dark, no people, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "charge_uphill": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, just after a storm, sixteenth century Japanese foot soldiers in simple dark lacquered armour and conical hats with long spears charging up a muddy wooded slope toward white camp curtains, steam rising, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "abandoned_palanquin": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, an ornate black lacquered palanquin abandoned in mud among fallen white camp curtains and dropped spears on a wooded hillside after rain, no people, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "nobunaga_spear": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a young samurai lord on foot holding a long spear among his soldiers in a chaotic melee on a muddy slope, seen from behind at a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "final_clash": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a few armoured samurai fighting with spears and swords in a narrow muddy hollow among trees, motion blur, seen from a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "okabe_gate": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, a closed heavy wooden castle gate on a small hill castle with earthen walls, a few defenders on top, grey afternoon, seen from outside at a distance, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "sword": "Cinematic photorealistic still, an old Japanese sword with a plain blade lying on dark silk on a wooden table in a quiet shrine room, soft window light, clean image without any writing or symbols.",
+  "rain_hill": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, late afternoon, sunlight breaking through clouds over a quiet low wooded hill with wet grass and puddles, an empty peaceful scene, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "storm_end": "Cinematic photorealistic historical reenactment, early summer 1560 in Owari province in central Japan, natural film color, 35mm documentary still, evening, a long line of tired sixteenth century Japanese foot soldiers in simple dark lacquered armour and conical hats walking home along a road between rice paddies under a clearing sky after rain, seen from behind, people seen from behind or at a distance, calm restrained scene, bare poles without banners, plain unmarked cloth, clean image without any writing or symbols.",
+  "thumb_bg": "Epic historical war illustration, bright dramatic light breaking through storm clouds, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: Battle of Okehazama 1560. High aerial angle: a small army of Japanese samurai with long spears charging up a green wooded hill through heavy rain toward a huge camp of white curtains and thousands of soldiers. Bare poles, plain unmarked cloth, no writing.",
+  "thumb_bg2": "Epic historical war illustration, bright daylight after rain, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a young Japanese samurai lord in black armour on a black horse raising a long spear at the front of his charging soldiers on a muddy green hillside, white camp curtains and fleeing enemy soldiers ahead, seen from behind. Bare poles, plain unmarked cloth, no writing.",
+  "thumb_bg3": "Epic historical war illustration, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a violent thunderstorm with lightning and white hail over a green wooded hill, a long column of Japanese samurai with spears advancing in the rain at the foot of the hill, a large enemy camp of white curtains on top, blue sky breaking at the edge. Bare poles, plain unmarked cloth, no writing."
+ },
+ "scenes": [
+  {
+   "id": "s001",
+   "act": 1,
+   "lines": [
+    {
+     "t": "1560년 음력 5월 19일 오후 1시입니다.",
+     "say": "천오백육십년 음력 오월 십구일 오후 한 시입니다."
+    },
+    "일본 오와리 땅의 낮은 언덕 위로 갑자기 하늘이 무너집니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.965,
+        35.07
+       ],
+       [
+        136.972,
+        35.064
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "on": "언덕"
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0.6
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0.4,
+      "op": 0.45
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night",
+    "hud": true,
+    "flightDur": 5.0,
+    "flight": [
+     "japan",
+     "owari",
+     "front",
+     "field"
+    ]
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "date": "1560. 5. 19 (음력)",
+   "clock": "오후 1시",
+   "hook": {
+    "hud": [
+     {
+      "big": "1560년 음력 5월 19일",
+      "count": false,
+      "sub": "오와리 · 오케하자마",
+      "sub2": "오후 1시",
+      "on": "오와리"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    },
+    {
+     "id": "ping",
+     "at": 2.6
+    }
+   ],
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s002",
+   "act": 1,
+   "lines": [
+    "장대비에 우박까지 섞여 쏟아지죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "storm_hail",
+    "kb": "in",
+    "lower": {
+     "title": "하늘이 무너지다",
+     "sub": "장대비와 우박"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s003",
+   "act": 1,
+   "lines": [
+    {
+     "t": "그 빗속을 2천 명이 안 되는 군대가 걷고 있습니다.",
+     "say": "그 빗속을 이천 명이 안 되는 군대가 걷고 있습니다."
+    },
+    {
+     "t": "맞은편 언덕에는 2만 명이 넘는 대군이 진을 쳤거든요.",
+     "say": "맞은편 언덕에는 이만 명이 넘는 대군이 진을 쳤거든요."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.962,
+        35.076
+       ],
+       [
+        136.968,
+        35.071
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "on": "빗속을"
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.965,
+       35.0735
+      ],
+      "text": "오다군 2천 미만",
+      "color": "#1f5fbf",
+      "at": 0.3
+     },
+     {
+      "k": "badge",
+      "p": "camp",
+      "text": "이마가와군 2만+",
+      "color": "#c9242c",
+      "dy": -70,
+      "on": "이만"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "hook": {
+    "hud": [
+     {
+      "big": "2천 vs 2만+",
+      "count": false,
+      "sub": "열 배 넘는 적",
+      "on": "이만"
+     }
+    ]
+   },
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s004",
+   "act": 1,
+   "lines": [
+    "그런데 이상한 일이 한둘이 아닙니다.",
+    "이 작은 군대의 주인은 아침까지 성에 틀어박혀 있으라는 말을 들었습니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s004-photo",
+    "tag": "오다 노부나가 · 1583년 초상",
+    "pos": "50% 6%",
+    "marks": [
+     {
+      "text": "성에서 버텨라?",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "틀어박혀"
+     }
+    ]
+   },
+   "label": "오다 노부나가 · 가노 소슈 그림 · 1583년 · 조코지",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s005",
+   "act": 1,
+   "lines": [
+    "국경의 요새 두 곳은 이미 새벽에 무너졌죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "marker",
+      "p": "washizu",
+      "color": "red",
+      "on": "요새"
+     },
+     {
+      "k": "marker",
+      "p": "marune",
+      "color": "red",
+      "on": "요새"
+     },
+     {
+      "k": "badge",
+      "p": [
+       136.942,
+       35.0592
+      ],
+      "text": "새벽에 함락",
+      "color": "#c9242c",
+      "dy": 80,
+      "on": "무너졌죠"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "hook": {
+    "hud": [
+     {
+      "big": "요새 둘 함락",
+      "count": false,
+      "sub": "새벽",
+      "on": "무너졌죠"
+     }
+    ]
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s006",
+   "act": 1,
+   "lines": [
+    "게다가 그가 적의 뒤로 몰래 돌아가 덮쳤다는 유명한 이야기도 정작 당시 기록과는 맞지 않습니다.",
+    "그런데도 해가 지기 전 쓰러진 쪽은 대군의 대장이었죠."
+   ],
+   "visual": {
+    "type": "black",
+    "text": "뒤로 돌아간 기습?",
+    "accent": "쓰러진 건 대군의 대장",
+    "accentAt": 0.5
+   },
+   "hook": {
+    "neg": {
+     "text": "적의 뒤로 돌아간 기습",
+     "on": "몰래",
+     "xOn": "쓰러진"
+    }
+   },
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s007",
+   "act": 1,
+   "lines": [
+    {
+     "t": "그렇다면 10배의 적 앞에서 오다 노부나가는 왜 성을 버리고 폭풍 속으로 말을 달렸을까요?",
+     "say": "그렇다면 열 배의 적 앞에서 오다 노부나가는 왜 성을 버리고 폭풍 속으로 말을 달렸을까요?"
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "at": 0
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "hook": {
+    "question": {
+     "text": "열 배의 적 앞에서\n노부나가는 왜 성을 버리고\n폭풍 속으로 달렸을까",
+     "at": 0.02
+    }
+   }
+  },
+  {
+   "id": "s008",
+   "act": 1,
+   "lines": [
+    "이야기는 바다 길의 가장 강한 활잡이라 불린 한 사내에게서 시작합니다."
+   ],
+   "visual": {
+    "type": "titlecard",
+    "title": "폭우 속으로 달린 이천 명",
+    "sub": "오케하자마 전투 · 1560년",
+    "at": 0,
+    "q": "s008-photo"
+   },
+   "flash": true
+  },
+  {
+   "id": "s009",
+   "act": 2,
+   "lines": [
+    {
+     "t": "먼저 16세기 일본 지도를 펼쳐 보겠습니다.",
+     "say": "먼저 십육세기 일본 지도를 펼쳐 보겠습니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "japan",
+    "items": [],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km",
+   "pauseBefore": 0.5,
+   "chapter": {
+    "num": "제2막",
+    "title": "바다 길의 제일 활잡이"
+   },
+   "date": "16세기",
+   "clock": "",
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s010",
+   "act": 2,
+   "lines": [
+    "이 무렵 일본에는 나라 전체를 다스리는 힘이 사실상 없었습니다.",
+    "각 지방의 영주들이 서로 땅을 빼앗던 이른바 전국 시대였죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "japan",
+    "items": [
+     {
+      "k": "badge",
+      "p": [
+       136.2,
+       36.6
+      ],
+      "text": "전국 시대",
+      "color": "#111",
+      "dy": 0,
+      "on": "전국"
+     },
+     {
+      "k": "lock",
+      "p": "kyoto",
+      "text": "교토",
+      "on": "나라"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s011",
+   "act": 2,
+   "lines": [
+    "그 가운데 동쪽 바닷가를 따라 큰 세력을 쌓은 집안이 있었습니다.",
+    "바로 이마가와 가문입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "zone",
+      "path": [
+       [
+        137.0,
+        35.15
+       ],
+       [
+        137.45,
+        35.25
+       ],
+       [
+        138.0,
+        35.4
+       ],
+       [
+        138.75,
+        35.45
+       ],
+       [
+        138.95,
+        35.05
+       ],
+       [
+        138.45,
+        34.65
+       ],
+       [
+        137.6,
+        34.62
+       ],
+       [
+        137.0,
+        34.7
+       ]
+      ],
+      "color": "#c9242c",
+      "on": "이마가와",
+      "op": 0.35
+     },
+     {
+      "k": "lock",
+      "p": "sunpu",
+      "text": "슨푸",
+      "on": "이마가와"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s012",
+   "act": 2,
+   "lines": [
+    "가문의 주인은 이마가와 요시모토였는데요."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s012-photo",
+    "tag": "이마가와 요시모토 · 후대 우키요에",
+    "pos": "50% 10%",
+    "marks": [
+     {
+      "text": "이마가와 요시모토",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "요시모토였는데요"
+     }
+    ]
+   },
+   "label": "이마가와 요시모토 · 후대 우키요에",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s013",
+   "act": 2,
+   "lines": [
+    "스루가와 도토미 그리고 미카와까지 세 나라를 손에 넣은 인물이었죠.",
+    "사람들은 그를 바다 길의 제일 활잡이라고 불렀습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "zone",
+      "path": [
+       [
+        137.0,
+        35.15
+       ],
+       [
+        137.45,
+        35.25
+       ],
+       [
+        138.0,
+        35.4
+       ],
+       [
+        138.75,
+        35.45
+       ],
+       [
+        138.95,
+        35.05
+       ],
+       [
+        138.45,
+        34.65
+       ],
+       [
+        137.6,
+        34.62
+       ],
+       [
+        137.0,
+        34.7
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.35
+     },
+     {
+      "k": "badge",
+      "p": "suruga",
+      "text": "스루가",
+      "color": "#c9242c",
+      "dy": 0,
+      "on": "스루가와"
+     },
+     {
+      "k": "badge",
+      "p": "totomi",
+      "text": "도토미",
+      "color": "#c9242c",
+      "dy": 0,
+      "on": "도토미"
+     },
+     {
+      "k": "badge",
+      "p": "mikawa",
+      "text": "미카와",
+      "color": "#c9242c",
+      "dy": 0,
+      "on": "미카와까지"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s014",
+   "act": 2,
+   "lines": [
+    "동쪽 바닷길에서 가장 강한 무사라는 뜻이죠.",
+    "게다가 그는 싸움만 잘한 장수가 아니었습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "yoshimoto_court",
+    "kb": "in",
+    "lower": {
+     "title": "바다 길의 제일 활잡이",
+     "sub": "이마가와 요시모토"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s015",
+   "act": 2,
+   "lines": [
+    "나라를 다스릴 법을 손보고 이웃 큰 세력들과는 혼인으로 동맹을 맺었거든요.",
+    "북쪽의 다케다와 동쪽의 호조입니다.",
+    "즉 뒤를 걱정할 필요가 없는 사람이었던 거죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "japan",
+    "items": [
+     {
+      "k": "lock",
+      "p": "sunpu",
+      "text": "슨푸",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "kofu",
+      "text": "다케다 · 가이",
+      "on": "다케다와"
+     },
+     {
+      "k": "lock",
+      "p": "odawara",
+      "text": "호조 · 오다와라",
+      "on": "호조입니다"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        138.4,
+        35.02
+       ],
+       [
+        138.55,
+        35.6
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "on": "다케다와"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        138.45,
+        35.0
+       ],
+       [
+        139.1,
+        35.22
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "on": "호조입니다"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s016",
+   "act": 2,
+   "lines": [
+    "그렇다면 남은 방향은 하나입니다.",
+    "서쪽이죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "japan",
+    "items": [
+     {
+      "k": "lock",
+      "p": "sunpu",
+      "text": "슨푸",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        138.3,
+        35.0
+       ],
+       [
+        137.4,
+        35.0
+       ],
+       [
+        136.95,
+        35.15
+       ]
+      ],
+      "color": "red",
+      "width": 1.2,
+      "on": "서쪽이죠"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km"
+  },
+  {
+   "id": "s017",
+   "act": 2,
+   "lines": [
+    "그 서쪽 길목에 누가 있었을까요?",
+    "오와리라는 작은 나라가 있었습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "zone",
+      "path": [
+       [
+        137.0,
+        35.15
+       ],
+       [
+        137.45,
+        35.25
+       ],
+       [
+        138.0,
+        35.4
+       ],
+       [
+        138.75,
+        35.45
+       ],
+       [
+        138.95,
+        35.05
+       ],
+       [
+        138.45,
+        34.65
+       ],
+       [
+        137.6,
+        34.62
+       ],
+       [
+        137.0,
+        34.7
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.3
+     },
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "on": "오와리라는"
+     },
+     {
+      "k": "badge",
+      "p": "owari",
+      "text": "오와리",
+      "color": "#1f5fbf",
+      "dy": -60,
+      "on": "오와리라는"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km"
+  },
+  {
+   "id": "s018",
+   "act": 2,
+   "lines": [
+    {
+     "t": "오와리의 주인은 26살의 오다 노부나가였습니다.",
+     "say": "오와리의 주인은 스물여섯 살의 오다 노부나가였습니다."
+    },
+    "오와리는 땅이 기름지고 큰 항구와 시장을 낀 부유한 나라였죠."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s018-photo",
+    "tag": "오다 노부나가 · 1583년 초상",
+    "pos": "50% 6%",
+    "marks": [
+     {
+      "text": "오다 노부나가 · 26살",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "스물여섯"
+     }
+    ]
+   },
+   "label": "오다 노부나가 · 가노 소슈 그림 · 1583년 · 조코지",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s019",
+   "act": 2,
+   "lines": [
+    "다만 나라는 작았고 노부나가의 군대도 크지 않았습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "owari_market",
+    "kb": "in",
+    "lower": {
+     "title": "작지만 부유한 나라",
+     "sub": "오와리의 항구와 시장"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s020",
+   "act": 2,
+   "lines": [
+    "젊은 시절 그는 이상한 옷차림으로 거리를 쏘다녀 바보 영주라는 소리까지 들었죠.",
+    "아버지의 장례식에서 향을 집어 던졌다는 이야기도 전해집니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "young_lord",
+    "kb": "in",
+    "lower": {
+     "title": "바보 영주라 불린 젊은이"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s021",
+   "act": 2,
+   "lines": [
+    "그런 그가 친족들과 싸워 오와리를 겨우 하나로 묶은 것이 바로 한 해 전이었습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0.1
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "date": "1559",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s022",
+   "act": 2,
+   "lines": [
+    "그런데 문제는 국경이었습니다.",
+    "몇 해 전 오와리 동쪽 끝의 나루미성과 오다카성이 이마가와 쪽으로 넘어갔거든요.",
+    "성을 지키던 오다 쪽 장수가 등을 돌린 겁니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "narumi",
+      "text": "나루미성",
+      "on": "나루미성과"
+     },
+     {
+      "k": "lock",
+      "p": "odaka",
+      "text": "오다카성",
+      "on": "오다카성이"
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.92,
+        35.07
+       ],
+       [
+        136.96,
+        35.095
+       ],
+       [
+        137.04,
+        35.075
+       ],
+       [
+        137.03,
+        35.05
+       ],
+       [
+        136.93,
+        35.05
+       ]
+      ],
+      "color": "#c9242c",
+      "text": "이마가와 쪽",
+      "on": "넘어갔거든요",
+      "op": 0.3
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s023",
+   "act": 2,
+   "lines": [
+    "집으로 치면 안방 문 바로 앞에 남의 집 창고가 들어선 셈이죠."
+   ],
+   "visual": {
+    "type": "punch",
+    "text": "안방 문 앞의 남의 창고"
+   }
+  },
+  {
+   "id": "s024",
+   "act": 2,
+   "lines": [
+    "노부나가는 가만있지 않았습니다.",
+    "두 성을 둘러싸고 작은 요새를 여럿 쌓았거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s025",
+   "act": 2,
+   "lines": [
+    "나루미성 앞에는 젠쇼지와 나카지마 요새를 세웠습니다.",
+    "오다카성 옆에는 와시즈와 마루네 요새를 세웠죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "zenshoji",
+      "text": "젠쇼지",
+      "color": "#1f5fbf",
+      "dy": -60,
+      "on": "젠쇼지와"
+     },
+     {
+      "k": "badge",
+      "p": "nakajima",
+      "text": "나카지마",
+      "color": "#1f5fbf",
+      "dy": 60,
+      "on": "나카지마"
+     },
+     {
+      "k": "badge",
+      "p": "washizu",
+      "text": "와시즈",
+      "color": "#1f5fbf",
+      "dy": 60,
+      "on": "와시즈와"
+     },
+     {
+      "k": "badge",
+      "p": "marune",
+      "text": "마루네",
+      "color": "#1f5fbf",
+      "dy": -60,
+      "on": "마루네"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s026",
+   "act": 2,
+   "lines": [
+    "두 성으로 가는 식량 길을 끊어 말려 죽이려는 계산이었습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "ring",
+      "p": "narumi",
+      "km": 0.9,
+      "color": "#1f5fbf",
+      "on": "식량"
+     },
+     {
+      "k": "ring",
+      "p": "odaka",
+      "km": 0.9,
+      "color": "#1f5fbf",
+      "on": "식량"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s027",
+   "act": 2,
+   "lines": [
+    "이번에는 요시모토 쪽이 가만있을 수 없게 됐죠.",
+    "국경의 두 성을 잃으면 미카와까지 흔들리니까요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "zone",
+      "path": [
+       [
+        137.0,
+        35.15
+       ],
+       [
+        137.45,
+        35.25
+       ],
+       [
+        138.0,
+        35.4
+       ],
+       [
+        138.75,
+        35.45
+       ],
+       [
+        138.95,
+        35.05
+       ],
+       [
+        138.45,
+        34.65
+       ],
+       [
+        137.6,
+        34.62
+       ],
+       [
+        137.0,
+        34.7
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.3
+     },
+     {
+      "k": "lock",
+      "p": "mikawa",
+      "text": "미카와",
+      "on": "미카와까지"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km"
+  },
+  {
+   "id": "s028",
+   "act": 2,
+   "lines": [
+    "좋아 이참에 오와리의 버릇을 고쳐 주마.",
+    "요시모토는 그렇게 마음먹었던 거죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "yoshimoto_resolve",
+    "kb": "in",
+    "lower": {
+     "title": "요시모토의 결심",
+     "sub": "오와리를 누르자"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s029",
+   "act": 2,
+   "lines": [
+    "이 원정을 두고 그가 교토로 올라가 천하를 쥐려 했다는 이야기가 오래 퍼져 있었습니다.",
+    "하지만 요즘 학자들은 대개 국경의 두 성을 구하고 오와리를 누르려던 원정으로 봅니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "japan",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kyoto",
+      "text": "교토",
+      "on": "교토로"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.95,
+        35.1
+       ],
+       [
+        136.4,
+        35.05
+       ],
+       [
+        135.8,
+        35.01
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "on": "교토로"
+     },
+     {
+      "k": "badge",
+      "p": "kyoto",
+      "text": "상경설?",
+      "color": "#111",
+      "dy": -70,
+      "on": "퍼져"
+     },
+     {
+      "k": "badge",
+      "p": [
+       137.2,
+       35.0
+      ],
+      "text": "국경 정리설",
+      "color": "#c9242c",
+      "dy": 80,
+      "on": "학자들은"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s030",
+   "act": 2,
+   "lines": [
+    "어느 쪽이든 오와리에게는 나라가 걸린 싸움이었죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "narumi",
+      "text": "나루미성",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "odaka",
+      "text": "오다카성",
+      "at": 0
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s031",
+   "act": 3,
+   "lines": [
+    {
+     "t": "1560년 음력 5월 12일 요시모토가 본거지 슨푸를 떠납니다.",
+     "say": "천오백육십년 음력 오월 십이일 요시모토가 본거지 슨푸를 떠납니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "lock",
+      "p": "sunpu",
+      "text": "슨푸",
+      "at": 0.1
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km",
+   "pauseBefore": 0.5,
+   "chapter": {
+    "num": "제3막",
+    "title": "아무 말 없는 밤"
+   },
+   "date": "1560. 5. 12",
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    }
+   ],
+   "src": [
+    5
+   ]
+  },
+  {
+   "id": "s032",
+   "act": 3,
+   "lines": [
+    "병력은 기록마다 크게 다릅니다.",
+    {
+     "t": "노부나가의 가신이 남긴 기록인 신장공기는 4만 5천이라고 적었죠.",
+     "say": "노부나가의 가신이 남긴 기록인 신장공기는 사만 오천이라고 적었죠."
+    },
+    {
+     "t": "메이지 시대 일본 육군의 연구는 2만 5천으로 잡았고요.",
+     "say": "메이지 시대 일본 육군의 연구는 이만 오천으로 잡았고요."
+    }
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "신장공기",
+     "big": "4만 5천",
+     "icon": "none",
+     "color": "red"
+    },
+    "right": {
+     "title": "메이지 육군 연구",
+     "big": "2만 5천",
+     "icon": "none",
+     "color": "red",
+     "at": 0.6
+    }
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s033",
+   "act": 3,
+   "lines": [
+    {
+     "t": "요즘은 2만 5천도 많다고 보는 학자들이 있습니다.",
+     "say": "요즘은 이만 오천도 많다고 보는 학자들이 있습니다."
+    },
+    "분명한 것은 하나입니다.",
+    {
+     "t": "노부나가가 모을 수 있는 군대보다 10배 안팎은 많았다는 거죠.",
+     "say": "노부나가가 모을 수 있는 군대보다 열 배 안팎은 많았다는 거죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "lock",
+      "p": "sunpu",
+      "text": "슨푸",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "owari",
+      "text": "약 10배",
+      "color": "#111",
+      "dy": -70,
+      "on": "열 배"
+     }
+    ],
+    "tilt": 0,
+    "counters": [
+     {
+      "from": 0,
+      "to": 25000,
+      "unit": "명",
+      "label": "이마가와군 · 흔히 드는 수",
+      "dur": 1.6,
+      "on": "이만 오천도"
+     },
+     {
+      "from": 0,
+      "to": 2000,
+      "unit": "명",
+      "label": "오다군 · 약",
+      "dur": 1.6,
+      "on": "열 배"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s034",
+   "act": 3,
+   "lines": [
+    "대군은 바닷가 길을 따라 서쪽으로 천천히 나아갑니다.",
+    {
+     "t": "슨푸에서 국경까지 곧게 재도 120km가 넘는 길이었죠.",
+     "say": "슨푸에서 국경까지 곧게 재도 백이십 킬로미터가 넘는 길이었죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "arrow",
+      "path": [
+       [
+        138.383,
+        34.977
+       ],
+       [
+        138.1,
+        34.8
+       ],
+       [
+        137.75,
+        34.7
+       ],
+       [
+        137.4,
+        34.76
+       ],
+       [
+        137.159,
+        34.956
+       ],
+       [
+        137.03,
+        35.06
+       ]
+      ],
+      "color": "red",
+      "width": 1.2,
+      "on": "바닷가"
+     }
+    ],
+    "tilt": 0,
+    "counters": [
+     {
+      "from": 0,
+      "to": 120,
+      "unit": "km",
+      "label": "슨푸~국경 · 직선 넘게",
+      "dur": 1.6,
+      "on": "백이십"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km",
+   "src": [
+    5
+   ]
+  },
+  {
+   "id": "s035",
+   "act": 3,
+   "lines": [
+    {
+     "t": "그리고 5월 18일 국경의 구쓰카케성에 들어갑니다.",
+     "say": "그리고 오월 십팔일 국경의 구쓰카케성에 들어갑니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kutsukake",
+      "text": "구쓰카케성",
+      "on": "구쓰카케성에"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        137.12,
+        35.0
+       ],
+       [
+        137.0275,
+        35.0625
+       ]
+      ],
+      "color": "red",
+      "width": 1.0,
+      "at": 0.1
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "date": "1560. 5. 18",
+   "src": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "s036",
+   "act": 3,
+   "lines": [
+    "같은 날 밤 한 젊은 장수가 움직였는데요.",
+    "이마가와 밑에 있던 미카와의 마쓰다이라 모토야스였죠."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s036-photo",
+    "tag": "도쿠가와 이에야스 · 17세기 초상",
+    "pos": "50% 8%",
+    "marks": [
+     {
+      "text": "마쓰다이라 모토야스",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "모토야스였죠"
+     }
+    ]
+   },
+   "label": "도쿠가와 이에야스 · 가노 단유 그림 · 17세기",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s037",
+   "act": 3,
+   "lines": [
+    "이 이름은 꼭 기억해 두셔야 하는데요.",
+    "훗날 도쿠가와 이에야스로 불리게 될 사람이거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "lock",
+      "p": "okazaki",
+      "text": "미카와 · 오카자키",
+      "at": 0.1
+     },
+     {
+      "k": "badge",
+      "p": "okazaki",
+      "text": "훗날 도쿠가와 이에야스",
+      "color": "#e07b1a",
+      "dy": 80,
+      "on": "도쿠가와"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km"
+  },
+  {
+   "id": "s038",
+   "act": 3,
+   "lines": [
+    "모토야스는 어린 시절을 거의 인질로 보낸 사람입니다.",
+    {
+     "t": "6살 때는 오다 집안에 붙잡혀 지냈고 그 뒤로는 이마가와의 슨푸에서 컸거든요.",
+     "say": "여섯 살 때는 오다 집안에 붙잡혀 지냈고 그 뒤로는 이마가와의 슨푸에서 컸거든요."
+    },
+    "어린 노부나가와 얼굴을 마주쳤을 것이라는 이야기도 있지만 확실한 기록은 없습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "hostage_boy",
+    "kb": "in",
+    "lower": {
+     "title": "인질로 자란 소년",
+     "sub": "마쓰다이라 모토야스"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s039",
+   "act": 3,
+   "lines": [
+    {
+     "t": "그런 그가 이제 19살 장수가 되어 이마가와의 선봉에 섰죠.",
+     "say": "그런 그가 이제 열아홉 살 장수가 되어 이마가와의 선봉에 섰죠."
+    },
+    "모토야스는 포위된 오다카성에 식량을 실어 날랐습니다.",
+    "노부나가의 요새들 사이를 뚫고 말이죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "odaka",
+      "text": "오다카성",
+      "on": "오다카성에"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        137.005,
+        35.05
+       ],
+       [
+        136.968,
+        35.054
+       ],
+       [
+        136.933,
+        35.061
+       ]
+      ],
+      "color": "#e07b1a",
+      "width": 1.1,
+      "on": "식량을"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s040",
+   "act": 3,
+   "lines": [
+    "이걸 해내면 나도 인질 신세에서 벗어날 수 있다.",
+    "그런 마음이 없었다고 하기는 어렵겠죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        137.005,
+        35.05
+       ],
+       [
+        136.968,
+        35.054
+       ],
+       [
+        136.933,
+        35.061
+       ]
+      ],
+      "color": "#e07b1a",
+      "width": 1.1,
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "odaka",
+      "text": "인질 신세를 벗을 기회?",
+      "color": "#e07b1a",
+      "dy": -80,
+      "on": "인질"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s041",
+   "act": 3,
+   "lines": [
+    "이제 칼끝은 와시즈와 마루네 요새로 향합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.93,
+        35.0617
+       ],
+       [
+        136.9375,
+        35.0598
+       ]
+      ],
+      "color": "red",
+      "width": 0.9,
+      "on": "칼끝은"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.96,
+        35.052
+       ],
+       [
+        136.9475,
+        35.058
+       ]
+      ],
+      "color": "red",
+      "width": 0.9,
+      "on": "칼끝은"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s042",
+   "act": 3,
+   "lines": [
+    "그 무렵 노부나가의 기요스성에 소식이 이어서 들어옵니다.",
+    "내일 새벽 적이 요새를 친다는 소식이었죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "on": "기요스성에"
+     },
+     {
+      "k": "badge",
+      "p": "kiyosu",
+      "text": "내일 새벽 공격",
+      "color": "#c9242c",
+      "dy": -75,
+      "on": "내일"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "clock": "밤"
+  },
+  {
+   "id": "s043",
+   "act": 3,
+   "lines": [
+    "가신들이 모였습니다.",
+    "성에 들어앉아 버티자.",
+    "대부분 그렇게 생각했던 거죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "council",
+    "kb": "left",
+    "lower": {
+     "title": "기요스성의 밤",
+     "sub": "성에서 버티자"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s044",
+   "act": 3,
+   "lines": [
+    {
+     "t": "10배의 적과 들판에서 맞붙는 건 미친 짓이었으니까요.",
+     "say": "열 배의 적과 들판에서 맞붙는 건 미친 짓이었으니까요."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "kutsukake",
+      "text": "구쓰카케성",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "kutsukake",
+      "text": "열 배의 적",
+      "color": "#c9242c",
+      "dy": -70,
+      "on": "열 배의"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s045",
+   "act": 3,
+   "lines": [
+    "그런데 노부나가는 싸움 이야기를 한마디도 하지 않습니다.",
+    "신장공기에는 그가 세상 사는 잡담만 늘어놓았다고 적혀 있습니다.",
+    "그러고는 밤이 깊었으니 다들 돌아가라고 했죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "small_talk",
+    "kb": "in",
+    "lower": {
+     "title": "싸움 이야기는 없었다",
+     "sub": "잡담만 늘어놓은 밤"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s046",
+   "act": 3,
+   "lines": [
+    "가신들은 혀를 찼습니다.",
+    "운이 다하면 지혜의 거울도 흐려진다더니.",
+    "기록에 남은 가신들의 탄식입니다."
+   ],
+   "visual": {
+    "type": "document",
+    "org": "『신장공기』 요지 · 재구성",
+    "head": "가신들의 탄식",
+    "rows": [
+     "운이 다하면",
+     "지혜의 거울도 흐려진다"
+    ],
+    "stamp": "탄식",
+    "note": "요지"
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s047",
+   "act": 3,
+   "lines": [
+    "즉 다들 주인이 겁을 먹었거나 넋이 나갔다고 본 거죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "kiyosu",
+      "text": "겁을 먹었나?",
+      "color": "#111",
+      "dy": -75,
+      "on": "겁을"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s048",
+   "act": 3,
+   "lines": [
+    "새벽이 오자 요새에서 급한 전갈이 날아듭니다.",
+    "적이 와시즈와 마루네를 치기 시작했다는 소식이었죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.93,
+        35.0617
+       ],
+       [
+        136.9375,
+        35.0598
+       ]
+      ],
+      "color": "red",
+      "width": 0.9,
+      "at": 0.1
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.96,
+        35.052
+       ],
+       [
+        136.9475,
+        35.058
+       ]
+      ],
+      "color": "red",
+      "width": 0.9,
+      "at": 0.1
+     },
+     {
+      "k": "clash",
+      "p": "washizu",
+      "period": 0.9,
+      "size": 0.8,
+      "on": "와시즈와"
+     },
+     {
+      "k": "clash",
+      "p": "marune",
+      "period": 0.9,
+      "size": 0.8,
+      "on": "와시즈와"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "date": "1560. 5. 19",
+   "clock": "새벽",
+   "sfx": [
+    {
+     "id": "artillery_far",
+     "at": 0.3,
+     "db": -32
+    }
+   ],
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s049",
+   "act": 3,
+   "lines": [
+    "그 순간 노부나가가 일어나 춤을 춥니다.",
+    "아쓰모리라는 옛 노래에 맞춘 춤이었습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "atsumori_dance",
+    "kb": "in",
+    "lower": {
+     "title": "새벽의 춤",
+     "sub": "아쓰모리"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s050",
+   "act": 3,
+   "lines": [
+    {
+     "t": "인간 50년 하늘 아래와 견주면 꿈이요 허깨비로다.",
+     "say": "인간 오십 년 하늘 아래와 견주면 꿈이요 허깨비로다."
+    },
+    "한 번 태어나 죽지 않을 자가 어디 있으랴."
+   ],
+   "visual": {
+    "type": "text",
+    "big": "인간 오십 년",
+    "style": "yellow",
+    "sub": "꿈이요 허깨비로다",
+    "subAt": 0.4
+   },
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "s051",
+   "act": 3,
+   "lines": [
+    "노래를 마친 그는 고둥을 불게 하고 갑옷을 가져오게 했습니다.",
+    "서서 밥을 먹고 투구를 쓰고는 그대로 말에 올랐죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "armor_up",
+    "kb": "in",
+    "lower": {
+     "title": "서서 먹은 아침",
+     "sub": "출진"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s052",
+   "act": 3,
+   "lines": [
+    {
+     "t": "뒤따른 사람은 고작 5명이었습니다.",
+     "say": "뒤따른 사람은 고작 다섯 명이었습니다."
+    },
+    "주인까지 합쳐 말 탄 사람 여섯이 새벽길을 달려 나간 거죠.",
+    "어젯밤 잡담만 하던 그 영주가 말입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.844,
+        35.215
+       ],
+       [
+        136.872,
+        35.172
+       ],
+       [
+        136.908,
+        35.128
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "on": "달려"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 6,
+      "unit": "기",
+      "label": "기요스를 나선 말 탄 사람",
+      "dur": 1.6,
+      "on": "여섯이"
+     }
+    ],
+    "tone": "night",
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "clock": "새벽 4시쯤",
+   "src": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "s053",
+   "act": 4,
+   "lines": [
+    {
+     "t": "기요스에서 남쪽으로 약 12km를 달리면 아쓰타 신궁이 나옵니다.",
+     "say": "기요스에서 남쪽으로 약 십이 킬로미터를 달리면 아쓰타 신궁이 나옵니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.844,
+        35.215
+       ],
+       [
+        136.872,
+        35.172
+       ],
+       [
+        136.908,
+        35.128
+       ]
+      ],
+      "color": "blue",
+      "width": 1.1,
+      "at": 0.2
+     },
+     {
+      "k": "lock",
+      "p": "atsuta",
+      "text": "아쓰타 신궁",
+      "on": "아쓰타"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 12,
+      "unit": "km",
+      "label": "기요스~아쓰타 · 약",
+      "dur": 1.6,
+      "on": "십이"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "pauseBefore": 0.5,
+   "chapter": {
+    "num": "제4막",
+    "title": "연기가 오르는 아침"
+   },
+   "clock": "아침",
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    }
+   ],
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s054",
+   "act": 4,
+   "lines": [
+    "그 시절 아쓰타는 바다에 바로 닿은 항구 마을이었습니다.",
+    "오늘날 나고야 시내 한복판이지만 당시엔 신궁 앞까지 바닷물이 들어왔거든요."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "atsuta_shore",
+    "kb": "in",
+    "lower": {
+     "title": "바다에 닿은 신궁",
+     "sub": "그 시절의 아쓰타"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s055",
+   "act": 4,
+   "lines": [
+    {
+     "t": "노부나가가 이곳에 닿은 것은 아침 8시쯤이었습니다.",
+     "say": "노부나가가 이곳에 닿은 것은 아침 여덟 시쯤이었습니다."
+    },
+    "뒤늦게 소식을 들은 병사들이 하나둘 따라붙었죠.",
+    {
+     "t": "그래도 아직 200명 남짓이었습니다.",
+     "say": "그래도 아직 이백 명 남짓이었습니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.844,
+        35.215
+       ],
+       [
+        136.872,
+        35.172
+       ],
+       [
+        136.908,
+        35.128
+       ]
+      ],
+      "color": "blue",
+      "width": 1.1,
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "atsuta",
+      "text": "아쓰타 신궁",
+      "at": 0
+     }
+    ],
+    "tilt": 0,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 200,
+      "unit": "명",
+      "label": "따라붙은 병사 · 남짓",
+      "dur": 1.6,
+      "on": "이백"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "clock": "아침 8시쯤",
+   "src": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "s056",
+   "act": 4,
+   "lines": [
+    "노부나가는 신궁에 승리를 빌었다고 전해집니다.",
+    "그리고 동쪽 하늘을 봤죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "shrine_prayer",
+    "kb": "in",
+    "lower": {
+     "title": "승리를 빌다",
+     "sub": "아쓰타 신궁"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s057",
+   "act": 4,
+   "lines": [
+    "와시즈와 마루네 쪽에서 검은 연기가 오르고 있었습니다.",
+    "두 요새가 이미 무너졌다는 뜻이었죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "clash",
+      "p": "washizu",
+      "period": 0.9,
+      "size": 1.0,
+      "at": 0.1
+     },
+     {
+      "k": "clash",
+      "p": "marune",
+      "period": 0.9,
+      "size": 1.0,
+      "at": 0.1
+     },
+     {
+      "k": "badge",
+      "p": [
+       136.942,
+       35.0592
+      ],
+      "text": "검은 연기",
+      "color": "#111",
+      "dy": 80,
+      "on": "연기가"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s058",
+   "act": 4,
+   "lines": [
+    "마루네 요새를 지키던 사쿠마 모리시게는 싸우다 죽었습니다.",
+    "마루네를 친 것은 바로 그 마쓰다이라 모토야스의 부대였죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "marune",
+      "text": "사쿠마 모리시게 전사",
+      "color": "#1f5fbf",
+      "dy": -70,
+      "on": "사쿠마"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.96,
+        35.053
+       ],
+       [
+        136.948,
+        35.0585
+       ]
+      ],
+      "color": "#e07b1a",
+      "width": 1.0,
+      "on": "모토야스의"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s059",
+   "act": 4,
+   "lines": [
+    "그렇다면 노부나가는 여기서 무엇을 했을까요?",
+    "성으로 돌아가지 않았습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "atsuta",
+      "text": "아쓰타 신궁",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "atsuta",
+      "text": "돌아가지 않는다",
+      "color": "#1f5fbf",
+      "dy": -75,
+      "on": "돌아가지"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s060",
+   "act": 4,
+   "lines": [
+    "노부나가는 바닷가 길 대신 안쪽 길로 말을 몰았습니다.",
+    "밀물이 들면 바닷가 길이 잠겼거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.908,
+        35.128
+       ],
+       [
+        136.928,
+        35.112
+       ],
+       [
+        136.945,
+        35.098
+       ],
+       [
+        136.9578,
+        35.0866
+       ]
+      ],
+      "color": "blue",
+      "width": 1.1,
+      "on": "안쪽"
+     },
+     {
+      "k": "badge",
+      "p": [
+       136.915,
+       35.085
+      ],
+      "text": "밀물에 잠기는 길",
+      "color": "#2f7ab8",
+      "dy": 0,
+      "on": "밀물이"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s061",
+   "act": 4,
+   "lines": [
+    {
+     "t": "오전 10시쯤 그는 나루미성 앞의 젠쇼지 요새에 들어갑니다.",
+     "say": "오전 열 시쯤 그는 나루미성 앞의 젠쇼지 요새에 들어갑니다."
+    },
+    "여기서 흩어져 있던 병력이 모였습니다.",
+    {
+     "t": "모두 합쳐 2천에서 3천.",
+     "say": "모두 합쳐 이천에서 삼천."
+    },
+    {
+     "t": "10배 넘는 적과 맞서기에는 턱없이 적은 수였죠.",
+     "say": "열 배 넘는 적과 맞서기에는 턱없이 적은 수였죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "zenshoji",
+      "text": "젠쇼지 요새",
+      "on": "젠쇼지"
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.955,
+        35.0885
+       ],
+       [
+        136.961,
+        35.088
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "on": "병력이"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 2000,
+      "unit": "명",
+      "label": "오다군 · 적게 보면",
+      "dur": 1.6,
+      "on": "이천에서"
+     },
+     {
+      "from": 0,
+      "to": 3000,
+      "unit": "명",
+      "label": "오다군 · 많게 보면",
+      "dur": 1.6,
+      "on": "삼천"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "clock": "오전 10시쯤",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s062",
+   "act": 4,
+   "lines": [
+    "그런데 정오 무렵 일이 터집니다.",
+    "앞쪽 나카지마 요새 근처에 있던 두 장수가 먼저 적에게 달려든 거죠.",
+    "사사 마사쓰구와 센슈 스에타다였습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9608,
+        35.0798
+       ],
+       [
+        136.968,
+        35.073
+       ],
+       [
+        136.973,
+        35.069
+       ]
+      ],
+      "color": "blue",
+      "width": 0.9,
+      "on": "달려든"
+     },
+     {
+      "k": "badge",
+      "p": "nakajima",
+      "text": "사사 · 센슈",
+      "color": "#1f5fbf",
+      "dy": 70,
+      "on": "사사"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "clock": "정오쯤",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s063",
+   "act": 4,
+   "lines": [
+    "주인이 왔다는 소식에 공을 세우려 했던 것으로 보이는데요.",
+    "결과는 참혹했습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "sasa_charge",
+    "kb": "in",
+    "lower": {
+     "title": "먼저 달려든 두 장수"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s064",
+   "act": 4,
+   "lines": [
+    {
+     "t": "두 장수를 비롯해 50명 가까이가 그 자리에서 목숨을 잃었습니다.",
+     "say": "두 장수를 비롯해 오십 명 가까이가 그 자리에서 목숨을 잃었습니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "marker",
+      "p": [
+       136.97,
+       35.0715
+      ],
+      "color": "red",
+      "on": "목숨을"
+     },
+     {
+      "k": "marker",
+      "p": [
+       136.972,
+       35.0695
+      ],
+      "color": "red",
+      "on": "목숨을"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 50,
+      "unit": "명",
+      "label": "전사 · 가까이",
+      "dur": 1.6,
+      "on": "오십"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s065",
+   "act": 4,
+   "lines": [
+    "그 목은 곧 요시모토에게 전해졌죠.",
+    "요시모토는 몹시 기뻐했다고 합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.972,
+        35.07
+       ],
+       [
+        136.985,
+        35.055
+       ],
+       [
+        136.997,
+        35.044
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "on": "요시모토에게"
+     },
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "on": "요시모토에게"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s066",
+   "act": 4,
+   "lines": [
+    "내 창끝에는 하늘의 마귀도 당하지 못한다.",
+    "신장공기에 적힌 요시모토의 말입니다.",
+    "그는 군사들에게 노래까지 부르게 하며 쉬었다고 하죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "at": 0
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "clip": {
+    "source": "요시모토의 말 · 『신장공기』 · 재구성",
+    "text": "내 창끝에는\n[[하늘의 마귀]]도 당하지 못한다",
+    "recreated": true,
+    "on": "하늘의",
+    "pos": "right"
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s067",
+   "act": 4,
+   "lines": [
+    "요시모토가 진을 친 곳은 오케하자마 산이라 불린 낮은 언덕이었습니다.",
+    "오늘날의 나고야 남동쪽 끝입니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "on": "오케하자마"
+     },
+     {
+      "k": "badge",
+      "p": "camp",
+      "text": "오늘날 나고야 남동쪽 끝",
+      "color": "#111",
+      "dy": 80,
+      "on": "남동쪽"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s068",
+   "act": 4,
+   "lines": [
+    "아침에 요새 둘을 무너뜨렸고 이제 막 덤벼든 적도 꺾었습니다.",
+    "오다의 군대는 이 정도구나.",
+    "요시모토가 그렇게 여겼을 법도 하죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "yoshimoto_camp",
+    "kb": "in",
+    "lower": {
+     "title": "언덕 위 본진",
+     "sub": "이마가와 요시모토"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s069",
+   "act": 4,
+   "lines": [
+    "여기서 잠깐 지도를 보시죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "sfx": [
+    {
+     "id": "ping",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "act": 4,
+   "lines": [
+    {
+     "t": "요시모토의 2만 5천은 한곳에 모여 있지 않았습니다.",
+     "say": "요시모토의 이만 오천은 한곳에 모여 있지 않았습니다."
+    },
+    "오다카성과 나루미성에도 군대를 남겼고 요새를 친 부대들도 따로 있었거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.93,
+       35.056
+      ],
+      "text": "오다카 수비",
+      "color": "#c9242c",
+      "on": "오다카성과"
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.9508,
+       35.078
+      ],
+      "text": "나루미 수비",
+      "color": "#c9242c",
+      "on": "나루미성에도"
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.944,
+       35.052
+      ],
+      "text": "요새 공격 부대",
+      "color": "#e07b1a",
+      "on": "요새를"
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0.1,
+      "op": 0.45
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s071",
+   "act": 4,
+   "lines": [
+    {
+     "t": "언덕 위 본진에 있던 군대는 5천에서 6천쯤이었다고 보는 연구가 많습니다.",
+     "say": "언덕 위 본진에 있던 군대는 오천에서 육천쯤이었다고 보는 연구가 많습니다."
+    },
+    {
+     "t": "물론 그것도 노부나가보다 2배는 많은 수였죠.",
+     "say": "물론 그것도 노부나가보다 두 배는 많은 수였죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "ring",
+      "p": "camp",
+      "km": 0.9,
+      "color": "#c9242c",
+      "text": "본진",
+      "on": "본진에"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 5000,
+      "unit": "명",
+      "label": "본진 · 적게 보면",
+      "dur": 1.6,
+      "on": "오천에서"
+     },
+     {
+      "from": 0,
+      "to": 6000,
+      "unit": "명",
+      "label": "본진 · 많게 보면",
+      "dur": 1.6,
+      "on": "육천쯤"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s072",
+   "act": 5,
+   "lines": [
+    "노부나가가 젠쇼지에서 앞쪽 나카지마 요새로 옮기려 하자 가신들이 말고삐를 붙잡았습니다.",
+    "그 길은 논 사이로 난 좁은 둑길이었거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.9595,
+        35.0832
+       ],
+       [
+        136.9608,
+        35.0798
+       ]
+      ],
+      "color": "blue",
+      "width": 0.9,
+      "on": "나카지마"
+     },
+     {
+      "k": "badge",
+      "p": [
+       136.964,
+       35.0835
+      ],
+      "text": "논 사이 둑길",
+      "color": "#8a5a2b",
+      "dy": 0,
+      "on": "둑길이었거든요"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "pauseBefore": 0.5,
+   "chapter": {
+    "num": "제5막",
+    "title": "한 줄로 걸은 길"
+   },
+   "clock": "정오 넘어",
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    }
+   ],
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s073",
+   "act": 5,
+   "lines": [
+    "신장공기는 말 한 필씩밖에 지나갈 수 없는 길이었다고 적었습니다.",
+    "게다가 언덕 위의 적에게 이쪽 움직임이 훤히 보이는 길이었죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "line",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.9595,
+        35.0832
+       ],
+       [
+        136.9608,
+        35.0798
+       ]
+      ],
+      "color": "#ffd400",
+      "glow": true,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.996,
+        35.0445
+       ],
+       [
+        136.9608,
+        35.0798
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "on": "훤히"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "clip": {
+    "source": "『신장공기』 · 재구성",
+    "text": "말 [[한 필씩]]밖에\n지나갈 수 없는 길",
+    "recreated": true,
+    "on": "한 필씩",
+    "pos": "right"
+   },
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s074",
+   "act": 5,
+   "lines": [
+    "나가면 다 보입니다.",
+    "수가 적은 것까지 다 들킵니다.",
+    "가신들은 그렇게 말렸던 거죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "retainers_bridle",
+    "kb": "in",
+    "lower": {
+     "title": "말고삐를 붙잡은 가신들"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s075",
+   "act": 5,
+   "lines": [
+    "노부나가는 고삐를 뿌리치고 나카지마로 갑니다.",
+    {
+     "t": "그때 데려간 군대는 2천 명이 채 안 됐다고 신장공기는 적었습니다.",
+     "say": "그때 데려간 군대는 이천 명이 채 안 됐다고 신장공기는 적었습니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.9595,
+        35.0832
+       ],
+       [
+        136.9608,
+        35.0798
+       ]
+      ],
+      "color": "blue",
+      "width": 1.0,
+      "on": "뿌리치고"
+     },
+     {
+      "k": "lock",
+      "p": "nakajima",
+      "text": "나카지마 요새",
+      "on": "나카지마로"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 2000,
+      "unit": "명",
+      "label": "나카지마의 오다군 · 미만",
+      "dur": 1.6,
+      "on": "이천 명이"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s076",
+   "act": 5,
+   "lines": [
+    "그리고 나카지마에서도 다시 앞으로 나가려 합니다.",
+    "가신들이 또 매달렸지만 이번에도 소용없었죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "nakajima",
+      "text": "나카지마 요새",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9608,
+        35.0798
+       ],
+       [
+        136.972,
+        35.07
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "on": "앞으로"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s077",
+   "act": 5,
+   "lines": [
+    "이때 노부나가가 병사들 앞에서 한 말이 기록에 남아 있습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "speech",
+    "kb": "in",
+    "lower": {
+     "title": "병사들 앞에 선 노부나가"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s078",
+   "act": 5,
+   "lines": [
+    "저 적은 어젯밤 내내 걸었고 새벽부터 요새를 치느라 지쳤다.",
+    "우리는 새 힘이다.",
+    "적은 수라고 많은 적을 두려워하지 마라.",
+    "운은 하늘에 달렸다."
+   ],
+   "visual": {
+    "type": "document",
+    "org": "『신장공기』 요지 · 재구성",
+    "head": "노부나가의 말",
+    "rows": [
+     "저 적은 밤새 걷고 지쳤다",
+     "우리는 새 힘이다",
+     "운은 하늘에 달렸다"
+    ],
+    "stamp": "출진",
+    "note": "요지"
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s079",
+   "act": 5,
+   "lines": [
+    "그리고 이렇게 덧붙였습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "nakajima",
+      "text": "나카지마 요새",
+      "at": 0
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s080",
+   "act": 5,
+   "lines": [
+    "적의 목을 베지 말고 버려 두어라.",
+    "이기기만 하면 여기 있는 자들의 이름은 오래 남을 것이다."
+   ],
+   "visual": {
+    "type": "punch",
+    "text": "목을 베지 마라",
+    "sub": "이기기만 하면 된다"
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s081",
+   "act": 5,
+   "lines": [
+    "목을 베지 말라는 말은 당시로서는 아주 이상한 명령이었습니다.",
+    "왜 이상했을까요?",
+    "그 시절 무사의 공은 벤 목의 수로 셈했거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "nakajima",
+      "text": "나카지마 요새",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "nakajima",
+      "text": "공 = 벤 목의 수",
+      "color": "#111",
+      "dy": -70,
+      "on": "셈했거든요"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s082",
+   "act": 5,
+   "lines": [
+    "그런데 목을 베느라 멈추면 돌격도 멈춥니다.",
+    "즉 노부나가는 처음부터 딱 하나만 노리고 있었던 거죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9608,
+        35.0798
+       ],
+       [
+        136.972,
+        35.07
+       ],
+       [
+        136.985,
+        35.0575
+       ],
+       [
+        136.996,
+        35.0445
+       ]
+      ],
+      "color": "blue",
+      "width": 1.2,
+      "on": "멈춥니다"
+     },
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "목표 · 요시모토",
+      "on": "하나만"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s083",
+   "act": 5,
+   "lines": [
+    "그런데 여기에 재미있는 점이 있습니다.",
+    "이 연설은 사실 틀렸습니다."
+   ],
+   "visual": {
+    "type": "black",
+    "text": "이 연설은 틀렸다",
+    "accent": "눈앞의 적은 쉬고 있었다",
+    "accentAt": 0.5
+   }
+  },
+  {
+   "id": "s084",
+   "act": 5,
+   "lines": [
+    "밤새 걷고 요새를 친 것은 모토야스 같은 앞쪽 부대였죠.",
+    "노부나가의 눈앞 언덕에 있던 것은 오히려 푹 쉰 요시모토의 본진이었습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.946,
+       35.056
+      ],
+      "text": "밤새 싸운 부대",
+      "color": "#e07b1a",
+      "on": "모토야스"
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "ring",
+      "p": "camp",
+      "km": 0.9,
+      "color": "#c9242c",
+      "text": "푹 쉰 본진",
+      "on": "푹"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s085",
+   "act": 5,
+   "lines": [
+    "그러니까 노부나가는 잘못 알고 있었거나 병사들을 다독이려 일부러 그렇게 말한 셈입니다.",
+    "어느 쪽이든 그 말을 들은 병사들은 앞으로 나아갔죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.964,
+        35.076
+       ],
+       [
+        136.97,
+        35.071
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "on": "나아갔죠"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.972,
+        35.07
+       ],
+       [
+        136.985,
+        35.0575
+       ],
+       [
+        136.996,
+        35.0445
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "on": "나아갔죠"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s086",
+   "act": 5,
+   "lines": [
+    "군대가 언덕 아래에 다가갔을 무렵이었습니다.",
+    "하늘이 갑자기 시커메지죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.972,
+        35.064
+       ],
+       [
+        136.978,
+        35.06
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "clock": "오후 1시쯤",
+   "sfx": [
+    {
+     "id": "wind",
+     "at": 0.3,
+     "db": -30
+    }
+   ],
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s087",
+   "act": 5,
+   "lines": [
+    {
+     "t": "오후 1시쯤 엄청난 소나기가 쏟아지기 시작합니다.",
+     "say": "오후 한 시쯤 엄청난 소나기가 쏟아지기 시작합니다."
+    },
+    "신장공기는 돌과 얼음을 던지는 듯한 비라고 적었습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "hail_storm",
+    "kb": "in",
+    "lower": {
+     "title": "돌과 얼음을 던지는 듯한 비"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s088",
+   "act": 5,
+   "lines": [
+    "즉 우박이 섞인 비였다고 보는 거죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.972,
+        35.064
+       ],
+       [
+        136.978,
+        35.06
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km"
+  },
+  {
+   "id": "s089",
+   "act": 5,
+   "lines": [
+    "바람은 서쪽에서 동쪽으로 불었습니다.",
+    "노부나가의 병사들에게는 등 뒤에서 치는 비였죠.",
+    "반대로 언덕 위 이마가와 군에게는 얼굴을 때리는 비였습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.972,
+        35.064
+       ],
+       [
+        136.978,
+        35.06
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "line",
+      "path": [
+       [
+        136.955,
+        35.062
+       ],
+       [
+        136.972,
+        35.056
+       ],
+       [
+        136.99,
+        35.05
+       ]
+      ],
+      "color": "#9fd0ff",
+      "glow": true,
+      "on": "바람은"
+     },
+     {
+      "k": "badge",
+      "p": [
+       136.96,
+       35.06
+      ],
+      "text": "서풍 →",
+      "color": "#2f7ab8",
+      "dy": 0,
+      "on": "바람은"
+     },
+     {
+      "k": "badge",
+      "p": "camp",
+      "text": "얼굴을 때리는 비",
+      "color": "#c9242c",
+      "dy": -70,
+      "on": "얼굴을"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s090",
+   "act": 5,
+   "lines": [
+    "구쓰카케 고개의 큰 녹나무가 바람에 동쪽으로 쓰러졌다고 합니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "camphor_tree",
+    "kb": "in",
+    "lower": {
+     "title": "쓰러진 녹나무"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s091",
+   "act": 5,
+   "lines": [
+    "이마가와의 병사들은 비를 피해 나무 밑으로 웅크렸겠죠.",
+    "아니 이 비에 누가 쳐들어오겠어.",
+    "그렇게 생각하는 게 오히려 당연했을 겁니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "imagawa_shelter",
+    "kb": "in",
+    "lower": {
+     "title": "비를 피한 병사들"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s092",
+   "act": 5,
+   "lines": [
+    "빗소리에 발소리도 묻혔습니다.",
+    "화승총도 마찬가지였죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.979,
+        35.059
+       ],
+       [
+        136.985,
+        35.055
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "on": "발소리도"
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km"
+  },
+  {
+   "id": "s093",
+   "act": 5,
+   "lines": [
+    "그 무렵 일본에는 이미 총이 들어와 있었지만 비에 젖은 화승총은 불이 붙지 않았거든요.",
+    "수가 적은 쪽에게는 오히려 고마운 비였던 셈입니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "wet_guns",
+    "kb": "in",
+    "lower": {
+     "title": "불붙지 않는 화승총"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s094",
+   "act": 5,
+   "lines": [
+    "비가 퍼붓는 동안 노부나가의 군대는 언덕 아래까지 바짝 다가갔죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.985,
+        35.053
+       ],
+       [
+        136.991,
+        35.0495
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "on": "다가갔죠"
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km"
+  },
+  {
+   "id": "s095",
+   "act": 6,
+   "lines": [
+    "얼마 뒤 비가 거짓말처럼 그칩니다.",
+    "노부나가가 창을 움켜쥐고 큰 소리로 외쳤습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.985,
+        35.053
+       ],
+       [
+        136.991,
+        35.0495
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "pauseBefore": 0.5,
+   "chapter": {
+    "num": "제6막",
+    "title": "걸려라"
+   },
+   "clock": "오후 2시 전",
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    }
+   ],
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s096",
+   "act": 6,
+   "lines": [
+    "걸려라.",
+    "신장공기에 남은 그날의 돌격 명령입니다."
+   ],
+   "visual": {
+    "type": "punch",
+    "text": "걸려라!",
+    "sub": "그날의 돌격 명령"
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s097",
+   "act": 6,
+   "lines": [
+    {
+     "t": "2천 명이 안 되는 군대가 언덕을 향해 한꺼번에 내달립니다.",
+     "say": "이천 명이 안 되는 군대가 언덕을 향해 한꺼번에 내달립니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.985,
+        35.053
+       ],
+       [
+        136.991,
+        35.0495
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0,
+      "run": 110,
+      "runOn": "내달립니다"
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "swarm",
+      "path": [
+       [
+        136.988,
+        35.052
+       ],
+       [
+        136.994,
+        35.047
+       ],
+       [
+        136.999,
+        35.043
+       ]
+      ],
+      "color": "#1f5fbf",
+      "n": 120,
+      "dur": 1.6,
+      "on": "내달립니다"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "sfx": [
+    {
+     "id": "artillery_far",
+     "at": 0.3,
+     "db": -32
+    }
+   ]
+  },
+  {
+   "id": "s098",
+   "act": 6,
+   "lines": [
+    "이마가와 군은 갑옷을 풀고 쉬던 병사가 많았습니다.",
+    "젖은 활시위는 제대로 당겨지지도 않았죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "charge_uphill",
+    "kb": "in",
+    "lower": {
+     "title": "언덕을 향한 돌격"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s099",
+   "act": 6,
+   "lines": [
+    "기록에는 이마가와 군이 물을 쏟듯 뒤로 무너졌다고 나옵니다.",
+    "창도 활도 깃발도 다 내던지고 달아났다는 거죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.998,
+        35.043
+       ],
+       [
+        137.014,
+        35.047
+       ],
+       [
+        137.03,
+        35.06
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "on": "무너졌다고"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.995,
+        35.042
+       ],
+       [
+        137.01,
+        35.036
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "on": "무너졌다고"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s100",
+   "act": 6,
+   "lines": [
+    "그 한가운데 요시모토의 가마가 버려져 있었습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "abandoned_palanquin",
+    "kb": "in",
+    "lower": {
+     "title": "버려진 가마"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s101",
+   "act": 6,
+   "lines": [
+    "요시모토는 가마를 버리고 말에 올랐죠.",
+    {
+     "t": "주변을 지킨 무사는 처음엔 300기쯤이었습니다.",
+     "say": "주변을 지킨 무사는 처음엔 삼백 기쯤이었습니다."
+    },
+    {
+     "t": "그런데 노부나가 군이 4~5번 들이치는 사이 50기로 줄어들고 말죠.",
+     "say": "그런데 노부나가 군이 네다섯 번 들이치는 사이 오십 기로 줄어들고 말죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "camp",
+    "to": "camp",
+    "items": [
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "at": 0
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 300,
+      "unit": "기",
+      "label": "요시모토 곁 · 처음",
+      "dur": 1.6,
+      "on": "삼백"
+     },
+     {
+      "from": 0,
+      "to": 50,
+      "unit": "기",
+      "label": "남은 호위",
+      "dur": 1.6,
+      "on": "오십"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "500 m",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s102",
+   "act": 6,
+   "lines": [
+    "노부나가 자신도 말에서 내려 젊은 무사들과 함께 창을 휘둘렀다고 하죠.",
+    "대장이 직접 창을 든다는 건 그만큼 모든 것을 걸었다는 뜻입니다.",
+    "여기서 지면 오다 가문도 끝이었으니까요."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "nobunaga_spear",
+    "kb": "in",
+    "lower": {
+     "title": "말에서 내린 대장",
+     "sub": "오다 노부나가"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s103",
+   "act": 6,
+   "lines": [
+    "이 싸움터의 이름은 지금도 논란입니다.",
+    "신장공기는 오케하자마 산이라고만 적었거든요.",
+    "후대의 책은 덴가쿠하자마라는 좁은 골짜기를 말합니다.",
+    "오늘날 도요아케시와 나고야시 두 곳이 각자 이곳이 바로 그 싸움터라고 내세우고 있죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "toyoake",
+      "text": "도요아케 옛 싸움터",
+      "on": "덴가쿠하자마라는"
+     },
+     {
+      "k": "lock",
+      "p": "nagoya_ok",
+      "text": "나고야 오케하자마",
+      "on": "나고야시"
+     },
+     {
+      "k": "badge",
+      "p": "camp",
+      "text": "오케하자마 산은 어디?",
+      "color": "#111",
+      "dy": -80,
+      "on": "오케하자마 산이라고만"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s104",
+   "act": 6,
+   "lines": [
+    {
+     "t": "두 곳은 걸어서 20분 남짓 떨어져 있을 뿐입니다.",
+     "say": "두 곳은 걸어서 이십 분 남짓 떨어져 있을 뿐입니다."
+    },
+    "어느 쪽이 맞을까요?",
+    "솔직히 지금의 기록만으로는 딱 잘라 말하기 어렵습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "camp",
+    "to": "camp",
+    "items": [
+     {
+      "k": "lock",
+      "p": "toyoake",
+      "text": "도요아케 옛 싸움터",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "nagoya_ok",
+      "text": "나고야 오케하자마",
+      "at": 0
+     },
+     {
+      "k": "line",
+      "path": [
+       [
+        137.0044,
+        35.0442
+       ],
+       [
+        136.999,
+        35.0395
+       ]
+      ],
+      "color": "#ffd400",
+      "glow": true,
+      "on": "걸어서"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 20,
+      "unit": "분",
+      "label": "걸어서 · 남짓",
+      "dur": 1.6,
+      "on": "이십"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "500 m"
+  },
+  {
+   "id": "s105",
+   "act": 6,
+   "lines": [
+    "아무튼 그 언덕과 골짜기 어딘가에서 마지막 순간이 왔습니다.",
+    "핫토리 고헤이타라는 무사가 가장 먼저 창으로 요시모토를 찔렀습니다.",
+    "요시모토는 칼을 뽑아 맞섰고 핫토리의 무릎을 베어 쓰러뜨렸죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "final_clash",
+    "kb": "in",
+    "lower": {
+     "title": "마지막 순간"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s106",
+   "act": 6,
+   "lines": [
+    "바로 그때 모리 신스케가 달려들어 요시모토를 덮칩니다.",
+    "요시모토가 목을 내주면서 모리의 손가락을 물어뜯었다는 이야기도 전해지죠.",
+    "바다 길의 제일 활잡이는 그렇게 쓰러졌습니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s106-photo",
+    "tag": "오케하자마 대합전도 · 메이지 시대 우키요에",
+    "pos": "50% 40%",
+    "marks": [
+     {
+      "text": "후대에 그린 마지막 싸움",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "yellow",
+      "on": "모리"
+     }
+    ]
+   },
+   "label": "미기타 도시히데 「이마가와 요시모토 오케하자마 대합전도」 · 메이지 시대",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s107",
+   "act": 6,
+   "lines": [
+    "나이 마흔을 갓 넘긴 때였습니다.",
+    {
+     "t": "오후 2시쯤이었다고 하죠.",
+     "say": "오후 두 시쯤이었다고 하죠."
+    },
+    {
+     "t": "폭우가 쏟아진 지 겨우 1시간 남짓 지났을 때였습니다.",
+     "say": "폭우가 쏟아진 지 겨우 한 시간 남짓 지났을 때였습니다."
+    }
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s107-photo",
+    "tag": "이마가와 요시모토 · 후대 우키요에",
+    "pos": "50% 10%",
+    "marks": [
+     {
+      "text": "바다 길의 제일 활잡이",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "마흔을"
+     }
+    ]
+   },
+   "label": "이마가와 요시모토 · 후대 우키요에",
+   "date": "1560. 5. 19",
+   "clock": "오후 2시쯤",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s108",
+   "act": 6,
+   "lines": [
+    "대장을 잃은 대군은 더 이상 군대가 아니었죠.",
+    "이마가와 군은 동쪽으로 흩어져 달아납니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.998,
+        35.043
+       ],
+       [
+        137.014,
+        35.047
+       ],
+       [
+        137.03,
+        35.06
+       ],
+       [
+        137.06,
+        35.07
+       ]
+      ],
+      "color": "red",
+      "dash": true,
+      "on": "흩어져"
+     },
+     {
+      "k": "lock",
+      "p": "kutsukake",
+      "text": "구쓰카케성",
+      "at": 0.2
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s109",
+   "act": 6,
+   "lines": [
+    {
+     "t": "신장공기는 이날 거둔 적의 목이 3천이 넘었다고 적었습니다.",
+     "say": "신장공기는 이날 거둔 적의 목이 삼천이 넘었다고 적었습니다."
+    },
+    "목을 베지 말라던 명령은 싸움이 끝난 뒤에야 풀렸던 거죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "at": 0
+     }
+    ],
+    "tilt": 6,
+    "demSea": true,
+    "counters": [
+     {
+      "from": 0,
+      "to": 3000,
+      "unit": "명",
+      "label": "신장공기의 적 목 · 넘게",
+      "dur": 1.6,
+      "on": "삼천이"
+     }
+    ],
+    "counterTop": 340
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s110",
+   "act": 6,
+   "lines": [
+    "오다카성의 모토야스도 소식을 듣고 성을 버렸습니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.93,
+        35.0617
+       ],
+       [
+        136.99,
+        35.03
+       ],
+       [
+        137.1,
+        34.98
+       ]
+      ],
+      "color": "#e07b1a",
+      "width": 1.0,
+      "on": "버렸습니다"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s111",
+   "act": 6,
+   "lines": [
+    "하지만 나루미성만은 버텼는데요.",
+    "성을 지키던 오카베 모토노부는 끝까지 문을 열지 않았거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "narumi",
+      "text": "나루미성 · 오카베 모토노부",
+      "on": "나루미성만은"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s112",
+   "act": 6,
+   "lines": [
+    "그는 요시모토의 목을 돌려받는 조건으로 성을 넘겼습니다.",
+    "노부나가는 그 청을 들어줬죠."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "okabe_gate",
+    "kb": "in",
+    "lower": {
+     "title": "열리지 않은 성문",
+     "sub": "나루미성"
+    }
+   },
+   "label": "재연 일러스트",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s113",
+   "act": 6,
+   "lines": [
+    "그리고 요시모토가 차고 있던 칼을 거둡니다.",
+    "그는 칼에 이날의 날짜와 요시모토를 쳐서 얻었다는 글을 새겨 넣었습니다.",
+    "그 칼은 지금도 교토의 한 신사에 남아 있습니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "sword",
+    "kb": "in",
+    "lower": {
+     "title": "요시모토의 칼"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s114",
+   "act": 7,
+   "lines": [
+    "다시 처음 질문으로 돌아가 보죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "pauseBefore": 0.5,
+   "chapter": {
+    "num": "제7막",
+    "title": "뒤로 돌아간 기습은 없었다"
+   },
+   "date": "",
+   "clock": "",
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s115",
+   "act": 7,
+   "lines": [
+    "오랫동안 일본에서는 이렇게 가르쳤습니다.",
+    "노부나가는 적의 눈을 속이고 산길로 크게 돌아 요시모토의 뒤를 덮쳤다.",
+    "작은 군대가 큰 군대를 이긴 우회 기습의 본보기였죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.976,
+        35.0955
+       ],
+       [
+        137.004,
+        35.089
+       ],
+       [
+        137.019,
+        35.069
+       ],
+       [
+        137.004,
+        35.046
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "on": "크게"
+     },
+     {
+      "k": "badge",
+      "p": [
+       137.012,
+       35.094
+      ],
+      "text": "옛 정설 · 우회 기습",
+      "color": "#111",
+      "dy": 0,
+      "on": "본보기였죠"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s116",
+   "act": 7,
+   "lines": [
+    "그런데 이 이야기는 어디서 나왔을까요?"
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s116-photo",
+    "tag": "오케하자마 합전 · 1883년 우키요에",
+    "pos": "50% 40%",
+    "marks": [
+     {
+      "text": "후대의 오케하자마",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "yellow",
+      "on": "어디서"
+     }
+    ]
+   },
+   "label": "우타가와 도요노부 『비슈 오케하자마 합전』 · 1883년",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "s117",
+   "act": 7,
+   "lines": [
+    "에도 시대 초 오제 호안이라는 학자가 쓴 책입니다.",
+    "노부나가를 영웅으로 그린 이 책은 신장공기를 바탕으로 이야기를 크게 부풀렸습니다."
+   ],
+   "visual": {
+    "type": "document",
+    "org": "연구 요지",
+    "head": "오제 호안의 신장기",
+    "rows": [
+     "에도 시대 초에 나온 책",
+     "노부나가를 영웅으로 그림",
+     "신장공기를 크게 부풀림"
+    ],
+    "stamp": "각색",
+    "note": "요지"
+   },
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s118",
+   "act": 7,
+   "lines": [
+    {
+     "t": "그리고 1899년 일본 육군 참모본부가 이 우회 기습을 전쟁사 연구에 그대로 실었죠.",
+     "say": "그리고 천팔백구십구년 일본 육군 참모본부가 이 우회 기습을 전쟁사 연구에 그대로 실었죠."
+    },
+    "군대가 공식으로 인정한 작전이 된 겁니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.976,
+        35.0955
+       ],
+       [
+        137.004,
+        35.089
+       ],
+       [
+        137.019,
+        35.069
+       ],
+       [
+        137.004,
+        35.046
+       ]
+      ],
+      "color": "blue",
+      "dash": true,
+      "at": 0.1
+     },
+     {
+      "k": "badge",
+      "p": [
+       137.012,
+       35.094
+      ],
+      "text": "참모본부 공인",
+      "color": "#111",
+      "dy": 0,
+      "on": "공식으로"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "date": "1899",
+   "src": [
+    4
+   ]
+  },
+  {
+   "id": "s119",
+   "act": 7,
+   "lines": [
+    "문제는 정작 신장공기에는 그런 우회가 없다는 겁니다.",
+    "신장공기의 노부나가는 젠쇼지에서 나카지마로 그리고 거기서 곧장 앞으로 나아갑니다.",
+    "적에게 훤히 보이는 길로 말이죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.9595,
+        35.0832
+       ],
+       [
+        136.9608,
+        35.0798
+       ]
+      ],
+      "color": "blue",
+      "width": 1.0,
+      "on": "나카지마로"
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9608,
+        35.0798
+       ],
+       [
+        136.972,
+        35.07
+       ],
+       [
+        136.985,
+        35.0575
+       ],
+       [
+        136.996,
+        35.0445
+       ]
+      ],
+      "color": "blue",
+      "width": 1.2,
+      "on": "곧장"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "date": "",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s120",
+   "act": 7,
+   "lines": [
+    {
+     "t": "1980년대 역사가 후지모토 마사유키가 바로 이 점을 짚었습니다.",
+     "say": "천구백팔십년대 역사가 후지모토 마사유키가 바로 이 점을 짚었습니다."
+    },
+    "그 뒤로는 정면으로 밀고 나갔다고 보는 학자가 많아졌죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9578,
+        35.0866
+       ],
+       [
+        136.9595,
+        35.0832
+       ],
+       [
+        136.9608,
+        35.0798
+       ]
+      ],
+      "color": "blue",
+      "width": 1.0,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9608,
+        35.0798
+       ],
+       [
+        136.972,
+        35.07
+       ],
+       [
+        136.985,
+        35.0575
+       ],
+       [
+        136.996,
+        35.0445
+       ]
+      ],
+      "color": "blue",
+      "width": 1.2,
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "nakajima",
+      "text": "정면 공격설",
+      "color": "#1f5fbf",
+      "dy": 70,
+      "on": "정면으로"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "date": "1980년대",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s121",
+   "act": 7,
+   "lines": [
+    "물론 지금도 논쟁은 끝나지 않았습니다.",
+    "따로 돌아간 부대가 있었다고 보는 학자도 있거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.9608,
+        35.0798
+       ],
+       [
+        136.972,
+        35.07
+       ],
+       [
+        136.985,
+        35.0575
+       ],
+       [
+        136.996,
+        35.0445
+       ]
+      ],
+      "color": "blue",
+      "width": 1.2,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.964,
+        35.079
+       ],
+       [
+        136.985,
+        35.08
+       ],
+       [
+        137.006,
+        35.064
+       ],
+       [
+        137.002,
+        35.047
+       ]
+      ],
+      "color": "#e07b1a",
+      "width": 0.8,
+      "on": "따로"
+     },
+     {
+      "k": "badge",
+      "p": [
+       137.008,
+       35.078
+      ],
+      "text": "별동대설?",
+      "color": "#e07b1a",
+      "dy": 0,
+      "on": "따로"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "date": "",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s122",
+   "act": 7,
+   "lines": [
+    {
+     "t": "그렇다면 정면으로 부딪친 2천 명은 어떻게 이길 수 있었을까요?",
+     "say": "그렇다면 정면으로 부딪친 이천 명은 어떻게 이길 수 있었을까요?"
+    },
+    {
+     "t": "답은 3가지로 모입니다.",
+     "say": "답은 세 가지로 모입니다."
+    }
+   ],
+   "visual": {
+    "type": "text",
+    "big": "어떻게 이겼을까?",
+    "style": "yellow",
+    "sub": "답은 세 가지",
+    "subAt": 0.4
+   }
+  },
+  {
+   "id": "s123",
+   "act": 7,
+   "lines": [
+    "첫째는 적의 군대가 흩어져 있었다는 겁니다.",
+    {
+     "t": "2만 5천 가운데 노부나가가 실제로 부딪친 것은 언덕 위의 본진이었죠.",
+     "say": "이만 오천 가운데 노부나가가 실제로 부딪친 것은 언덕 위의 본진이었죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.93,
+       35.056
+      ],
+      "text": "오다카",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "unit",
+      "p": [
+       136.9508,
+       35.078
+      ],
+      "text": "나루미",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "badge",
+      "p": "camp",
+      "text": "① 흩어진 적",
+      "color": "#c9242c",
+      "dy": -75,
+      "on": "흩어져"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s124",
+   "act": 7,
+   "lines": [
+    "둘째는 하늘이었습니다.",
+    "등 뒤에서 몰아친 비가 발소리를 지우고 적의 얼굴을 때렸으니까요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.972,
+        35.064
+       ],
+       [
+        136.978,
+        35.06
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "line",
+      "path": [
+       [
+        136.955,
+        35.062
+       ],
+       [
+        136.972,
+        35.056
+       ],
+       [
+        136.99,
+        35.05
+       ]
+      ],
+      "color": "#9fd0ff",
+      "glow": true,
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": [
+       136.96,
+       35.06
+      ],
+      "text": "② 하늘",
+      "color": "#2f7ab8",
+      "dy": 0,
+      "on": "하늘이었습니다"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true,
+    "tone": "night"
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "s125",
+   "act": 7,
+   "lines": [
+    "셋째는 단 한 가지 목표였습니다.",
+    "목을 베지 마라."
+   ],
+   "visual": {
+    "type": "punch",
+    "text": "③ 목을 베지 마라",
+    "sub": "단 한 가지 목표"
+   }
+  },
+  {
+   "id": "s126",
+   "act": 7,
+   "lines": [
+    "노부나가의 병사들은 오직 앞으로만 달렸죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "field",
+    "to": "field",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.985,
+        35.053
+       ],
+       [
+        136.991,
+        35.0495
+       ]
+      ],
+      "depth": [
+       3,
+       3
+      ],
+      "face": 1,
+      "px": 6,
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "phalanx",
+      "path": [
+       [
+        136.993,
+        35.0425
+       ],
+       [
+        137.004,
+        35.045
+       ]
+      ],
+      "depth": [
+       4,
+       4,
+       4
+      ],
+      "face": -1,
+      "px": 6,
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "zone",
+      "path": [
+       [
+        136.9935,
+        35.0375
+       ],
+       [
+        136.999,
+        35.036
+       ],
+       [
+        137.0055,
+        35.039
+       ],
+       [
+        137.006,
+        35.0445
+       ],
+       [
+        137.001,
+        35.0465
+       ],
+       [
+        136.995,
+        35.044
+       ]
+      ],
+      "color": "#c9242c",
+      "at": 0,
+      "op": 0.45
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.985,
+        35.0575
+       ],
+       [
+        136.996,
+        35.0445
+       ]
+      ],
+      "color": "blue",
+      "width": 1.2,
+      "on": "앞으로만"
+     }
+    ],
+    "tilt": 8,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "1 km"
+  },
+  {
+   "id": "s127",
+   "act": 7,
+   "lines": [
+    "다시 그 아무 말 없던 밤을 떠올려 보시죠.",
+    "노부나가가 성에서 버티자는 말을 끝내 하지 않은 이유가 여기 있습니다.",
+    "성에 틀어박히면 요새들이 하나씩 무너지고 결국 오와리가 말라 죽거든요."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "kiyosu",
+      "text": "농성하면 말라 죽는다",
+      "color": "#111",
+      "dy": -75,
+      "on": "말라"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s128",
+   "act": 7,
+   "lines": [
+    "그가 기다린 것은 요시모토가 직접 국경에 나오는 순간이었습니다.",
+    {
+     "t": "즉 10배의 적 전체가 아니라 그 대장 한 사람을 노린 거죠.",
+     "say": "즉 열 배의 적 전체가 아니라 그 대장 한 사람을 노린 거죠."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "owari",
+    "to": "owari",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "기요스성",
+      "at": 0
+     },
+     {
+      "k": "lock",
+      "p": "camp",
+      "text": "오케하자마 산",
+      "on": "국경에"
+     },
+     {
+      "k": "ring",
+      "p": "camp",
+      "km": 1.2,
+      "color": "#ffd400",
+      "text": "목표는 한 사람",
+      "on": "한 사람을"
+     }
+    ],
+    "tilt": 0,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "5 km"
+  },
+  {
+   "id": "s129",
+   "act": 7,
+   "lines": [
+    "참고로 노부나가는 이 싸움 뒤 젠쇼지와 나카지마 같은 요새를 쌓은 이유를 굳이 설명하지 않았습니다.",
+    "하지만 그 요새들이 요시모토를 국경까지 끌어낸 미끼였다고 보는 학자도 있죠."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "front",
+    "to": "front",
+    "items": [
+     {
+      "k": "obj",
+      "p": [
+       136.9578,
+       35.0866
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9608,
+       35.0798
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9385,
+       35.0598
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.946,
+       35.0587
+      ],
+      "text": "",
+      "color": "#1f5fbf",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.9508,
+       35.0832
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "obj",
+      "p": [
+       136.93,
+       35.0617
+      ],
+      "text": "",
+      "color": "#c9242c",
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": "zenshoji",
+      "text": "미끼였나?",
+      "color": "#111",
+      "dy": -70,
+      "on": "미끼였다고"
+     }
+    ],
+    "tilt": 6,
+    "demSea": true
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    },
+    {
+     "icon": "line",
+     "text": "마쓰다이라 모토야스",
+     "color": "#e07b1a"
+    },
+    {
+     "icon": "line",
+     "text": "요새 · 본진 위치는 개략",
+     "color": "#4a4038"
+    }
+   ],
+   "scale": "2 km"
+  },
+  {
+   "id": "s130",
+   "act": 7,
+   "lines": [
+    "물론 운도 컸습니다.",
+    "요시모토가 그 언덕에 머물지 않았다면 그 비가 내리지 않았다면 이야기는 달랐을 겁니다."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "rain_hill",
+    "kb": "in",
+    "lower": {
+     "title": "비가 지나간 언덕"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s131",
+   "act": 7,
+   "lines": [
+    "노부나가 자신도 그것을 알았던 것 같습니다.",
+    "그 뒤 그는 다시는 이런 도박 같은 싸움을 하지 않았거든요."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s131-photo",
+    "tag": "오다 노부나가 · 1583년 초상",
+    "pos": "50% 6%",
+    "marks": [
+     {
+      "text": "다시는 하지 않은 도박",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "도박"
+     }
+    ]
+   },
+   "label": "오다 노부나가 · 가노 소슈 그림 · 1583년 · 조코지"
+  },
+  {
+   "id": "s132",
+   "act": 7,
+   "lines": [
+    "오케하자마 이후 이마가와 가문은 빠르게 무너졌습니다.",
+    "그리고 오다카성을 버렸던 모토야스는 고향 오카자키로 돌아가 이마가와에서 벗어납니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "tokai",
+    "to": "tokai",
+    "items": [
+     {
+      "k": "lock",
+      "p": "okazaki",
+      "text": "오카자키",
+      "at": 0.1
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        136.93,
+        35.06
+       ],
+       [
+        137.05,
+        35.0
+       ],
+       [
+        137.159,
+        34.956
+       ]
+      ],
+      "color": "#e07b1a",
+      "width": 1.1,
+      "on": "오카자키로"
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "50 km",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s133",
+   "act": 7,
+   "lines": [
+    {
+     "t": "2년 뒤 그는 노부나가와 손을 잡습니다.",
+     "say": "이 년 뒤 그는 노부나가와 손을 잡습니다."
+    },
+    {
+     "t": "훗날의 도쿠가와 이에야스와 노부나가의 동맹은 20년 넘게 이어지죠.",
+     "say": "훗날의 도쿠가와 이에야스와 노부나가의 동맹은 이십 년 넘게 이어지죠."
+    }
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s133-photo",
+    "tag": "도쿠가와 이에야스 · 17세기 초상",
+    "pos": "50% 8%",
+    "marks": [
+     {
+      "text": "훗날의 도쿠가와 이에야스",
+      "x": 0.5,
+      "y": 0.74,
+      "color": "yellow",
+      "on": "이에야스와"
+     }
+    ]
+   },
+   "label": "도쿠가와 이에야스 · 가노 단유 그림 · 17세기",
+   "counters": [
+    {
+     "from": 0,
+     "to": 20,
+     "unit": "년",
+     "label": "두 사람의 동맹 · 넘게",
+     "dur": 1.6,
+     "on": "이십"
+    }
+   ],
+   "date": "1562",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "s134",
+   "act": 7,
+   "lines": [
+    {
+     "t": "폭우 속의 2시간이 일본 역사의 방향을 바꿔 버린 겁니다.",
+     "say": "폭우 속의 두 시간이 일본 역사의 방향을 바꿔 버린 겁니다."
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "from": "japan",
+    "to": "japan",
+    "items": [
+     {
+      "k": "lock",
+      "p": "kiyosu",
+      "text": "오와리",
+      "at": 0.1
+     },
+     {
+      "k": "lock",
+      "p": "sunpu",
+      "text": "슨푸",
+      "at": 0.1
+     }
+    ],
+    "tilt": 0
+   },
+   "legend": [
+    {
+     "icon": "ally",
+     "text": "오다군",
+     "color": "#1f5fbf"
+    },
+    {
+     "icon": "enemy",
+     "text": "이마가와군",
+     "color": "#c9242c"
+    }
+   ],
+   "scale": "200 km",
+   "date": ""
+  },
+  {
+   "id": "s135",
+   "act": 7,
+   "lines": [
+    "여러분은 어떻게 보시나요?",
+    "노부나가의 돌격은 계산이었을까요 아니면 하늘이 도운 도박이었을까요?",
+    "댓글로 여러분의 생각을 들려주세요."
+   ],
+   "visual": {
+    "type": "ai",
+    "img": "storm_end",
+    "kb": "in",
+    "lower": {
+     "title": "폭우 속의 두 시간"
+    }
+   },
+   "label": "재연 일러스트"
+  },
+  {
+   "id": "s136",
+   "act": 7,
+   "lines": [
+    "영상이 도움이 되셨다면 구독과 좋아요 그리고 공유도 부탁드립니다.",
+    "다음 이야기는 우리 바다로 갑니다.",
+    {
+     "t": "13척의 배로 100척이 넘는 함대를 막아선 명량의 물길이죠.",
+     "say": "열세 척의 배로 백 척이 넘는 함대를 막아선 명량의 물길이죠."
+    }
+   ],
+   "visual": {
+    "type": "endcard",
+    "title": "폭우 속에 쓰러진 모든 이들을 기억하며",
+    "q": "s136-photo"
+   },
+   "tail": 1.0
+  }
+ ]
+}
