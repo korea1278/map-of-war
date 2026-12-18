@@ -1,9 +1,9 @@
 # ep19-okehazama 완성됐습니다 (2026-12-18)
 
 ## 받기
-- [영상 받기 (MP4)](https://github.com/korea1278/map-of-war/releases/download/ep19-okehazama-20261218-1321/ep19-okehazama.mp4)
-- [자막 받기 (SRT)](https://github.com/korea1278/map-of-war/releases/download/ep19-okehazama-20261218-1321/ep19-okehazama.srt)
-- [릴리스 페이지](https://github.com/korea1278/map-of-war/releases/tag/ep19-okehazama-20261218-1321)
+- [영상 받기 (MP4)](https://github.com/korea1278/map-of-war/releases/download/ep19-okehazama-20261218-1543/ep19-okehazama.mp4)
+- [자막 받기 (SRT)](https://github.com/korea1278/map-of-war/releases/download/ep19-okehazama-20261218-1543/ep19-okehazama.srt)
+- [릴리스 페이지](https://github.com/korea1278/map-of-war/releases/tag/ep19-okehazama-20261218-1543)
 
 영상 길이 19:10
 
