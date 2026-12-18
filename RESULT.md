@@ -7,7 +7,16 @@
 
 영상 길이 19:10
 
-썸네일은 만드는 중입니다. 다 되면 이 페이지에 자동으로 붙습니다.
+## 썸네일
+그림을 오른쪽 클릭해 저장하시면 됩니다.
+
+![썸네일 1](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep19-okehazama_ko_A.jpg)
+
+![썸네일 2](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep19-okehazama_ko_A2.jpg)
+
+![썸네일 3](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep19-okehazama_ko_A3.jpg)
+
+![썸네일 4](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep19-okehazama_ko_A4.jpg)
 
 # 19편 유튜브 업로드 글 (2026-12-18)
 
