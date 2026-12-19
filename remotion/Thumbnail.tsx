@@ -1825,8 +1825,8 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
   }, // ALTS:ep19-okehazama n=3
   // EP20 명량해전 (2026-12-19) — v5 'TV 우선' · 컬러 · 밝게 · 맞서는 숫자 빨강(133척)/노랑(13척)
   "ep20-myeongnyang": {
-    bg: "ep/ep20-myeongnyang/ai/thumb_bg.jpg",
-    bgPos: "50% 60%",
+    bg: "ep/ep20-myeongnyang/ai/thumb_bg3.jpg",
+    bgPos: "50% 62%",
     bgFilter: "saturate(1.12) contrast(1.06) brightness(1.08)",
     tv: true,
     tag: "울돌목 | 1597",
@@ -1836,8 +1836,8 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     why: { q: "배 13척이 어떻게 10배가 넘는 함대를 막았나?", e: "의아함 · 통쾌함" },
     alts: [
       { bg: "ep/ep20-myeongnyang/ai/thumb_bg2.jpg", bgPos: "50% 58%", tag: "명량의 대장선", tagStyle: "black", line1: "모두 물러난 바다", line2: "{홀로 남은} 한 척", box2: true }, // 단정 반전형
-      { bg: "ep/ep20-myeongnyang/ai/thumb_bg3.jpg", bgPos: "50% 60%", tag: "이순신", tagStyle: "yellow", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" }, // 질문형
-      { bg: "ep/ep20-myeongnyang/ai/thumb_bg.jpg", bgPos: "50% 60%", tag: "명량의 전설", tagStyle: "cream", line1: "울돌목의 쇠사슬은", line2: "{없었다}?" }, // 미스터리형
+      { bg: "ep/ep20-myeongnyang/ai/thumb_bg2.jpg", bgPos: "50% 72%", tag: "이순신", tagStyle: "yellow", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" }, // 질문형
+      { bg: "ep/ep20-myeongnyang/ai/thumb_bg3.jpg", bgPos: "50% 45%", tag: "명량의 전설", tagStyle: "cream", line1: "울돌목의 쇠사슬은", line2: "{없었다}?" }, // 미스터리형
     ],
   }, // ALTS:ep20-myeongnyang n=3
 };
