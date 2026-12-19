@@ -154,3 +154,5 @@
 2026-12-17 09:01:09 ep18-belgrade: 러닝타임 19분 27초 — 목표 19분 16초와 10초 이상 차이 (대본 분량 조정 필요)
 2026-12-18 11:43:47 ep19-okehazama: 새 그림 31장 (cloudflare) · 약 1798뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-12-18 11:59:37 ep19-okehazama: 목소리↔대본 대조 — 빠짐·덧붙음 8곳 (logs/asr_check_ep19-okehazama.txt 확인)
+2026-12-19 05:58:04 ep20-myeongnyang: 새 그림 29장 (cloudflare) · 약 1682뉴런 사용 (하루 무료 1만, 두 저장소 공용)
+2026-12-19 06:10:11 ep20-myeongnyang: 목소리↔대본 대조 — 빠짐·덧붙음 9곳 (logs/asr_check_ep20-myeongnyang.txt 확인)
