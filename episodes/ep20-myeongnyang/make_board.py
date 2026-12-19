@@ -233,8 +233,8 @@ P = {
     "tsushima": [129.32, 34.40, "쓰시마"], "jindo_i": [126.25, 34.45, "진도"], "haenam": [126.55, 34.58, "해남"],
 }
 V = {
-    "korea": {"center": [127.6, 36.05], "span": 8.0}, "south": {"center": [127.7, 34.9], "span": 4.0}, "geoje": {"center": [128.55, 34.95], "span": 0.62},
-    "sw": {"center": [126.62, 34.52], "span": 1.05}, "jindo": {"center": [126.40, 34.49], "span": 0.6}, "strait": {"center": [126.322, 34.5695], "span": 0.11},
+    "korea": {"center": [127.6, 36.1], "span": 9.0}, "south": {"center": [127.7, 34.9], "span": 4.0}, "geoje": {"center": [128.55, 34.95], "span": 0.62},
+    "sw": {"center": [126.65, 34.48], "span": 1.05}, "jindo": {"center": [126.40, 34.515], "span": 0.6}, "strait": {"center": [126.316, 34.5745], "span": 0.135},
 }
 LAND = {"home": ["410", "408"], "foreign": ["392", "156"]}
 
@@ -326,11 +326,11 @@ next_act()
 # ===== 제2막 · 하룻밤에 사라진 함대 =====
 KOREA(1, [], pauseBefore=0.5, chapter={"num": "제2막", "title": "하룻밤에 사라진 함대"}, date="1597", clock="", sfx=SW(0))
 KOREA(2, [dash_r(JP_INVADE, on="바다를"), LOCK("busan", on="바다를")], src=[3])
-KOREA(1, [LOCK("busan", 0), badge("busan", "정유재란", JP_C, on="정유재란", dy=-70)], src=[3])
+KOREA(1, [LOCK("busan", 0), badge("busan", "정유재란", JP_C, on="정유재란", dy=70)], src=[3])
 A(2, "admiral_back", "그 자리에 없던 이름", "조선 수군", src=[3])
 SOUTH(3, [LOCK("okpo", on="옥포와"), LOCK("hansan", on="한산도"), dash_r(SEA_WEST[:4], on="바닷길로"), badge([127.6, 34.45], "막힌 바닷길", KR_C, on="나르지", dy=60)], src=[3])
 KOREA(2, [LOCK("hanyang", on="한양으로"), dash_b(ARREST, on="한양으로"), badge("hanyang", "체포 · 한양으로", "#111", on="붙잡혀", dy=-70)], date="1597. 2", src=[3])
-SOUTH(1, [LOCK("busan", 0), badge("busan", "흘러온 정보 · 덫?", "#111", on="정보가", dy=-70)], src=[3])
+SOUTH(1, [LOCK("busan", 0), badge("busan", "흘러온 정보 · 덫?", "#111", on="정보가", dy=70)], src=[3])
 SOUTH(2, [LOCK("busan", 0), ring("busan", 30, "덫?", JP_C, on="함대를")])
 A(1, "court", "조정의 눈", "겁을 먹었다?")
 KOREA(2, [LOCK("hanyang", 0), dash_b(RELEASE, on="풀려납니다"), badge("chogye", "백의종군", "#111", on="백의종군", dy=70)], date="1597. 4. 1", src=[3])
@@ -341,7 +341,7 @@ GEOJE(2, [LOCK("chilcheon", on="칠천량에서")] + [red_a(p, on="사방에서"
 A(2, "chilcheon_fire", "칠천량의 새벽", "사라진 함대", src=[3])
 GEOJE(2, [LOCK("chilcheon", 0), dash_b(BAESEOL, on="빠져나간"), badge([128.45, 34.85], "경상우수사 배설", KR_C, on="배설입니다", dy=-60)], tone="night", src=[1])
 GEOJE(3, [SHIPS([[128.58, 34.96], [128.565, 34.955], [128.55, 34.95], [128.535, 34.945], [128.52, 34.94], [128.505, 34.935]], KR_C, on="달아났죠", rot=200, size=0.6, sailOn="달아났죠", dx=-0.25, dy=-0.1),
-          badge([128.35, 34.82], "살아남은 판옥선", KR_C, on="살아남았습니다", dy=-60)], src=[1])
+          badge([128.45, 34.93], "살아남은 판옥선", KR_C, on="살아남았습니다", dy=-60)], src=[1])
 next_act()
 
 # ===== 제3막 · 신에게는 아직 열두 척이 =====
@@ -364,12 +364,12 @@ KOREA(2, [red_a(WEST_UP, on="한강", w=1.1), LOCK("hangang", on="한강")], src
 KOREA(1, [dict(zone(WEST_COAST, "전라 · 충청 바닷가", 0, "무방비", JP_C), op=0.3)])
 SWV(2, [LOCK("hoeryeong", 0), dash_b(HR_ROUTE, on="이진과"), LOCK("ijin", on="이진과"), LOCK("eoran", on="어란을"), LOCK("byeokpa", on="벽파진에")], date="1597. 8. 말", src=[3])
 A(2, "deserter", "사라진 장수", "배설", src=[3])
-JINDO(1, [LOCK("byeokpa", 0, "벽파진 · 12척"), badge("byeokpa", "칠천량의 공포", "#111", on="공포를", dy=-70)])
+JINDO(1, [LOCK("byeokpa", 0, "벽파진 · 12척"), badge("byeokpa", "칠천량의 공포", "#111", on="공포를", dy=80)])
 SOUTH(1, [red_a(JP_COAST, on="서쪽으로", w=1.1)], src=[3])
 JINDO(2, [LOCK("byeokpa", 0), red_a(RAID, on="기습했습니다", w=1.0), clash("byeokpa", on="물리쳤지만", size=0.9)], tone="night", date="1597. 9. 7", clock="밤", sfx=FAR(0.3), src=[1, 3])
 JINDO(2, [LOCK("byeokpa", 0), SHIPS([[126.36, 34.53], [126.365, 34.527], [126.37, 34.524], [126.355, 34.524], [126.36, 34.52], [126.365, 34.517], [126.35, 34.52],
                                      [126.355, 34.516], [126.37, 34.53], [126.375, 34.522], [126.345, 34.517], [126.35, 34.512], [126.36, 34.513]], KR_C, on="열세", rot=-100, size=0.5),
-          badge([126.42, 34.56], "피난선 100여 척? · 후대 기록", "#111", on="피난민들의", dy=0)], counters=[cnt(13, "척", "조선 수군", on="열세")], clock="", src=[1, 2])
+          badge([126.47, 34.50], "피난선 100여 척? · 후대 기록", "#111", on="피난민들의", dy=0)], counters=[cnt(13, "척", "조선 수군", on="열세")], clock="", src=[1, 2])
 SWV(2, [LOCK("eoran", on="어란포에"), SHIPS([[126.52, 34.37], [126.525, 34.365], [126.515, 34.362], [126.53, 34.372], [126.51, 34.37], [126.535, 34.365], [126.52, 34.358]], JP_C, on="쉰다섯", rot=120, size=0.45)],
       counters=[cnt(200, "척", "몰려오는 적선 · 여", on="이백여"), cnt(55, "척", "어란포에 든 적선", on="쉰다섯")], date="1597. 9. 14", src=[1, 3])
 A(2, "watch_night", "올 것이 왔다", "벽파진의 밤", vis={"tone": "night"})
@@ -380,7 +380,7 @@ MID.append(nid())
 JINDO(2, [LOCK("byeokpa", 0), LOCK("uldol", 0.2)], pauseBefore=0.5, chapter={"num": "제4막", "title": "바다가 우는 목"}, date="1597. 9. 14~15", sfx=SW(0))
 STRAIT(2, [LOCK("uldol", on="울돌목이었습니다"), badge("jindo_i", "진도", "#111", on="진도와", dy=0), badge("haenam", "해남", "#111", on="해남", dy=0)], flight=["jindo", "strait"], src=[1, 2])
 STRAIT(3, [line(WIDTH, 0, "#ffd400", on="폭은"), badge(NARROW, "가장 좁은 곳 · 약 300m", "#111", on="폭은", dy=-70)], counters=[cnt(300, "m", "가장 좁은 폭 · 남짓", on="삼백")], src=[5])
-STRAIT(3, [badge(SE_IN, "남동쪽 바다", "#2f7ab8", on="양쪽", dy=60), badge([126.290, 34.585], "북서쪽 바다", "#2f7ab8", on="양쪽", dy=-60), FLOW(on="높이가")],
+STRAIT(3, [badge([126.350, 34.5590], "남동쪽 바다", "#2f7ab8", on="양쪽", dy=-40), badge([126.290, 34.585], "북서쪽 바다", "#2f7ab8", on="양쪽", dy=-60), FLOW(on="높이가")],
        counters=[cnt(90, "cm", "양 끝 물 높이 차 · 최대 가까이", on="구십")], src=[6])
 STRAIT(1, [FLOW(0), FLOW(on="방향을", rev=True)], src=[6])
 STRAIT(2, [FLOW(0), JPQ(on="백삼십삼")], src=[3])
@@ -452,7 +452,7 @@ STRAIT(2, [FLOW(0, rev=True), FLAGS(0), KRF(0), JPF(on="물러나기", sailOn="�
 sc(2, doc("난중일기 · 9월 16일", ["이것은 참으로", "하늘이 도운 일이다"], "천행", "『난중일기』 요지"), src=[3])
 STRAIT(1, [FLAGS(0), KRF(0), badge(FLAG[0], "잃은 배 0척", KR_C, on="한 척의", dy=-70)], src=[3])
 A(2, "fallen_calm", "숨진 이들", "조용한 저녁 바다", src=[3])
-STRAIT(2, [FLAGS(0), KRF(0), badge(SE_IN, "도도 다카토라 부상 · 일본 기록", JP_C, on="도도", dy=-60)], src=[4])
+STRAIT(2, [FLAGS(0), KRF(0), badge([126.345, 34.5600], "도도 다카토라 부상 · 일본 기록", JP_C, on="도도", dy=-50)], src=[4])
 next_act()
 
 # ===== 제7막 · 쇠사슬은 없었다 =====
@@ -479,6 +479,20 @@ STRAIT(2, [FLOW(0), LOCK("uldol", 0.1, "울돌목")], date="")
 A(2, "sunset_strait", "울돌목의 저녁")
 sc(2, {"type": "endcard", "title": "울돌목의 바다에 잠든 모든 이들을 기억하며", "q": pin("bridge")}, tail=1.0)
 assert CUR["i"] == len(ACTS[CUR["act"]]) and CUR["act"] == len(ACTS) - 1, CUR
+
+
+# 무기 화면 제목이 왼쪽 위 날짜 판과 겹치지 않게: 그 장면만 날짜를 비우고 다음 장면에서 복원 (EP16 교훈)
+_cur = {"date": None, "clock": None}
+for _i, _s in enumerate(S):
+    for _k in ("date", "clock"):
+        if _k in _s and _s[_k]:
+            _cur[_k] = _s[_k]
+    if _s["visual"]["type"] == "weapon":
+        _s["date"], _s["clock"] = "", ""
+        if _i + 1 < len(S):
+            for _k in ("date", "clock"):
+                if _cur[_k] and _k not in S[_i + 1]:
+                    S[_i + 1][_k] = _cur[_k]
 
 # ===== 그림 프롬프트 =====
 RE = "Cinematic photorealistic historical reenactment, autumn 1597 on the rocky southwest coast of Korea, natural film color, 35mm documentary still, "
