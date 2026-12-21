@@ -213,8 +213,8 @@ P = {
     "camp": [16.348, 48.204, "대재상 막사"], "stephan": [16.3731, 48.2085, "성 슈테판 대성당"], "burg": [16.3645, 48.2062, "부르크 보루"], "loebel": [16.3608, 48.2108, "뢰벨 보루"],
 }
 V = {
-    "europe": {"center": [21.6, 45.5], "span": 24.0}, "north": {"center": [16.8, 48.75], "span": 11.0}, "area": {"center": [16.21, 48.235], "span": 0.8},
-    "field": {"center": [16.333, 48.238], "span": 0.27}, "slope": {"center": [16.338, 48.250], "span": 0.15}, "camp": {"center": [16.350, 48.212], "span": 0.11},
+    "europe": {"center": [21.4, 45.4], "span": 34.0}, "north": {"center": [16.6, 48.9], "span": 16.0}, "area": {"center": [16.22, 48.268], "span": 1.0},
+    "field": {"center": [16.335, 48.243], "span": 0.40}, "slope": {"center": [16.346, 48.257], "span": 0.17}, "camp": {"center": [16.350, 48.212], "span": 0.11},
     "city": {"center": [16.366, 48.2085], "span": 0.05},
 }
 LAND = {"home": ["040", "348", "703", "203", "616", "276", "705", "191", "688", "070", "642", "100", "807", "499", "008", "300", "792", "380", "756", "498", "804", "undefined"], "foreign": []}
@@ -242,7 +242,7 @@ HUNGARY_LOST = [[16.2, 46.6], [17.2, 47.6], [18.4, 47.9], [20.5, 48.3], [22.5, 4
 TULLN_N = [[16.045, 48.365], [16.055, 48.331]]
 WOODS_ROUTE = [[16.055, 48.331], [16.12, 48.31], [16.20, 48.295], [16.26, 48.288], [16.31, 48.28], [16.333, 48.2765]]
 WOODS_S = [[16.06, 48.32], [16.10, 48.25], [16.20, 48.20], [16.30, 48.19]]   # 남쪽으로 돌아가는 평지 길 (모식)
-KULC = [[16.373, 48.208], [16.39, 48.24], [16.41, 48.28], [16.40, 48.33]]
+KULC = [[16.373, 48.208], [16.39, 48.235], [16.41, 48.265], [16.43, 48.29]]
 THOK = [[16.48, 48.37], [16.40, 48.34]]
 LOR_N = [[16.40, 48.25], [16.45, 48.32]]
 
@@ -346,9 +346,9 @@ EUROPE(2, [dict(zone(OTT_ZONE, "오스만 제국 · 개략", 0, "오스만", OTT
 EUROPE(1, [dict(zone(OTT_ZONE, None, 0, None, OTT_C), op=0.3), LOCK("vienna", on="빈이")])
 EUROPE(1, [dict(zone(OTT_ZONE, None, 0, None, OTT_C), op=0.3), LOCK("vienna", 0), badge("vienna", "1529 · 첫 포위", OTT_C, on="술레이만", dy=-70)], src=[1])
 A(2, "grand_vizier", "대재상 카라 무스타파", "술탄을 대신한 사람", src=[1])
-EUROPE(2, [LOCK("belgrade", on="베오그라드에서"), ring("belgrade", 60, "열병", OTT_C, on="열병했습니다")], date="1683. 5", src=[6])
+EUROPE(2, [LOCK("belgrade", on="베오그라드에서"), ring("belgrade", 60, None, OTT_C, on="열병했습니다")], date="1683. 5", src=[6])
 EUROPE(2, [LOCK("belgrade", 0), LOCK("edirne", 0)], counters=[cnt(10, "만 명", "오스만 대군 · 이상", on="십만이"), cnt(17, "만 명", "출정 때 · 막사 문서", on="십칠만")], src=[1, 6])
-EUROPE(2, [red_a(OTT_MARCH, on="지나쳐", w=1.1), LOCK("gyor", on="요새들을", text="죄르 · 지나침"), LOCK("komarom", on="요새들을", text="코마롬 · 지나침"), LOCK("vienna", on="빈으로")], src=[3])
+EUROPE(2, [red_a(OTT_MARCH, on="지나쳐", w=1.1), LOCK("komarom", on="요새들을", text="죄르·코마롬 요새 · 지나침"), LOCK("vienna", on="빈으로")], src=[3])
 A(2, "ottoman_march", "곧장 빈으로", "오스만 대군의 행군", src=[3])
 NORTH(1, [LOCK("vienna", 0.1), ring("vienna", 25, None, "#ffd400", on="난리가")])
 NORTH(2, [LOCK("vienna", 0), dash_b(LEOP_FLIGHT, on="떠납니다"), LOCK("linz", on="린츠를"), LOCK("passau", on="파사우까지")], date="1683. 7 초", src=[1])
@@ -359,7 +359,7 @@ CITY(2, [LOCK("stephan", 0.1, "빈")], counters=[cnt(11000, "명", "남은 병�
 CITY(1, [ring(CC, 0.9, "별 모양 보루", "#ffd400", on="성벽을")])
 CITY(2, [LOCK("burg", on="보루들로", text="보루"), dict(zone(RAVELIN, "반달 요새", 0, "반달", "#9a8462"), op=0.8)], src=[4])
 CITY(1, [line(p, 0.1, "#ffd400", on="옆에서") for p in FLANK])
-CAMP(1, [CAMP_Z(on="도착합니다", t="오스만 진영")], date="1683. 7. 14", src=[1, 2])
+CAMP(1, [CAMP_Z(on="도착합니다"), badge([16.333, 48.209], "오스만 진영", OTT_C, on="도착합니다", dy=0)], date="1683. 7. 14", src=[1, 2])
 A(1, "tents_crescent", "초승달처럼", "성탑에서 본 천막", src=[3])
 sc(2, doc("카라 무스타파의 항복 요구", ["도시를 넘기면", "목숨과 재산을 지켜 준다"], "항복 요구", "1683년 7월 14일 · 관례적 요구 요지"), src=[1])
 CITY(1, [LOCK("stephan", 0, "빈")], clip=CLIP("슈타렘베르크의 대답 · 전해지는 말", "올 테면 와라\n[[마지막 피 한 방울]]까지 싸우겠다", on="올", pos="right"), src=[3])
@@ -383,11 +383,11 @@ CITY(2, TRENCH(0) + [clash(BREACH, on="틈이", size=1.1), badge(BREACH, "성벽
 CITY(1, TRENCH(0) + [badge(CC, "싸울 수 있는 병사 · 3분의 1", HRE_C, on="삼분의", dy=-70)], src=[3, 4])
 CITY(2, TRENCH(0) + [dict(zone(RAVELIN, "빼앗긴 반달 요새", 0, "반달", OTT_C), op=0.85), line(WALLS + [WALLS[0]], 0.3, "#ffd400", on="마지막")], date="1683. 9. 8", src=[1])
 sc(2, punch("왜 총공격을 하지 않았을까?"))
-CAMP(3, [CAMP_Z(0), LOCK("camp", 0.1), badge("camp", "약탈 = 병사의 몫", "#111", on="약탈하는", dy=-70), badge(CC, "항복 = 대재상의 몫", OTT_C, on="항복을", dy=-70)], src=[1])
+CAMP(3, [CAMP_Z(0), LOCK("camp", 0.1), badge("camp", "약탈 = 병사의 몫", "#111", on="약탈하는", dy=75), badge(CC, "항복 = 대재상의 몫", OTT_C, on="항복을", dy=-70)], src=[1])
 A(2, "vizier_waiting", "조금만 더 기다리면", "대재상의 막사")
 CITY(1, TRENCH(0) + [badge(CC, "시간은 빈의 편", HRE_C, on="시간이", dy=-70)])
 A(2, "messenger", "적진을 뚫은 사내", "쿨치츠키", vis={"tone": "night"}, src=[18])
-AREA(1, [LOCK("vienna", 0), dash_b(KULC, on="뚫고"), badge([16.41, 48.30], "로렌 공작에게", HRE_C, on="로렌", dy=-60)], tone="night", src=[1, 18])
+AREA(1, [LOCK("vienna", 0), dash_b(KULC, on="뚫고"), badge([16.43, 48.29], "로렌 공작에게", HRE_C, on="로렌", dy=60)], tone="night", src=[1, 18])
 A(3, "cathedral_tower", "탑 위의 파수꾼", "성 슈테판 대성당", src=[4])
 next_act()
 
@@ -405,8 +405,8 @@ AREA(2, [LOCK("tulln", 0), LOCK("vienna", 0), line([[16.055, 48.331], [16.37, 48
 AREA(3, [LOCK("tulln", 0), arr(WOODS_S, "#6b6b6b", on="평지로", w=0.8), blue_a(WOODS_ROUTE, on="가로지르자고", w=1.1), LOCK("kahlen", on="칼렌베르크")], src=[3])
 FIELD(1, [LOCK("kahlen", 0, "칼렌베르크"), CAMP_Z(0.2), LOCK("vienna", 0.3), line([[16.333, 48.2765], [16.36, 48.215]], 0.4, "#ffd400")])
 A(3, "forest_cannon", "험한 숲길", "대포를 끌고", src=[3])
-AREA(1, [LOCK("vienna", 0), CAMP_Z(0), badge("vienna", "오스만군은?", OTT_C, on="무엇을", dy=-70)])
-AREA(2, [LOCK("tulln", 0), arr(TULLN_N, POL_C, on="건넙니다", w=1.0), badge([16.05, 48.36], "배다리", POL_C, on="배다리를", dy=-60)], date="1683. 9. 6", src=[1])
+AREA(1, [LOCK("vienna", 0), CAMP_Z(0), badge("vienna", "오스만군은?", OTT_C, on="무엇을", dy=75)])
+AREA(2, [LOCK("tulln", 0), arr(TULLN_N, POL_C, on="건넙니다", w=1.0), badge([16.05, 48.36], "배다리", POL_C, on="배다리를", dy=70)], date="1683. 9. 6", src=[1])
 A(1, "pontoon_bridge", "강을 건너는 군대", "툴른의 배다리", src=[1])
 AREA(3, [LOCK("tulln", 0), badge([16.12, 48.27], "크림 타타르 기병", OTT_C, on="타타르", dy=0), mark([16.055, 48.331], "red", text="공격 없음", on="공격하지")], src=[1])
 AREA(2, [LOCK("vienna", 0), blue_a(WOODS_ROUTE, 0.1, 1.0), badge([16.22, 48.30], "지키지 않은 숲길", "#111", on="길목들을", dy=-60), ring("vienna", 3, "성벽만", OTT_C, on="성벽만")], src=[6])
@@ -459,7 +459,7 @@ FIELD(2, [LEFTF(0), CENTF(0), POLF(0, run=60, runOn="내려가기")] + OTTF(0) +
 FIELD(2, OTTF(0) + [swarm(CHARGE1, POL_C, 140, 1.6, at=0), swarm(CHARGE2, HRE_C, 110, 1.6, at=0), clash([16.312, 48.228], on="꽂힙니다", size=1.2), clash([16.335, 48.242], on="꽂힙니다", size=1.0), clash([16.322, 48.235], on="버티지", size=1.1)], src=[1, 3])
 A(2, "charge_downhill", "언덕을 내려오는 기병", "1683년 9월 12일 저녁", src=[1, 5])
 CAMP(1, [CAMP_Z(0), swarm(CHARGE1[1:], POL_C, 150, 1.8, on="쏟아져"), swarm(CHARGE3, HRE_C, 110, 1.8, on="쏟아져")], src=[3])
-CAMP(2, [CAMP_Z(0), LOCK("camp", on="깃발을"), dash_r(VIZ_RUN, on="달아났죠"), badge("camp", "깃발과 금고만 챙겨", OTT_C, on="금고만", dy=-70)], src=[1, 3])
+CAMP(2, [CAMP_Z(0), LOCK("camp", on="깃발을"), dash_r(VIZ_RUN, on="달아났죠"), badge("camp", "깃발과 금고만 챙겨", OTT_C, on="금고만", dy=75)], src=[1, 3])
 CITY(3, TRENCH(0) + [blue_a(SORTIE, on="성문을", w=1.0), dict(zone([[16.3480, 48.2010], [16.3530, 48.2015], [16.3540, 48.2100], [16.3485, 48.2130]], "갇힌 참호", 0, "갇혀", OTT_C), op=0.55), badge([16.3505, 48.2070], "덫이 된 참호", "#111", on="덫이", dy=-70)], src=[3])
 PHO(2, "geffels", "돌격이 끝난 전장", "세 시간도", pos="50% 50%", my=0.12, src=[1, 3])
 CAMP(1, [dict(zone(CAMPZ, "남겨진 진영", 0, "천막과", "#8a7a5a"), op=0.45)], src=[1])
@@ -473,8 +473,8 @@ next_act()
 EUROPE(1, [LOCK("vienna", 0), dash_r(VIZ_FLIGHT, on="쓸쓸했습니다")], pauseBefore=0.5, chapter={"num": "제7막", "title": "날개는 울었을까"}, date="1683. 9~12", clock="", sfx=SW(0), src=[1, 3])
 A(1, "lonely_fortress", "쓸쓸한 끝", "겨울의 베오그라드", src=[3])
 EUROPE(2, [LOCK("belgrade", on="베오그라드에서"), dash_r(HEAD_ROUTE, on="이스탄불로"), LOCK("istanbul", on="이스탄불로")], date="1683. 12. 25", src=[1, 3])
-CITY(1, [LOCK("stephan", 0, "빈"), badge(CC, "슈타렘베르크 · 원수로", HRE_C, on="원수", dy=-70)], src=[3])
-EUROPE(3, [dict(zone(OTT_ZONE, None, 0, None, OTT_C), op=0.25), dict(zone(HUNGARY_LOST, "헝가리 대부분을 내주다", 0, "헝가리", HRE_C), op=0.4), LOCK("karlowitz", on="카를로비츠")], date="1699", src=[1])
+CITY(1, [LOCK("stephan", 0, "빈"), badge(CC, "슈타렘베르크 · 원수로", HRE_C, on="원수", dy=75)], src=[3])
+EUROPE(3, [dict(zone(OTT_ZONE, None, 0, None, OTT_C), op=0.25), dict(zone(HUNGARY_LOST, None, 0, "헝가리", HRE_C), op=0.4), badge([21.6, 47.6], "헝가리 대부분을 내주다", HRE_C, on="헝가리", dy=0), LOCK("karlowitz", on="카를로비츠")], date="1699", src=[1])
 sc(1, punch("팽창이 멈춘 곳", "빈 · 1683"))
 FIELD(2, [LOCK("kahlen", 0.1, "칼렌베르크"), LOCK("vienna", 0.1)], hook={"question": {"text": QUESTION, "at": 0.3}}, date="1683. 9. 12", src=[1])
 FIELD(2, [CAMP_Z(0), ring(CC, 0.8, "눈앞의 성벽", OTT_C, on="성벽만")], src=[6])
@@ -498,7 +498,7 @@ assert CUR["i"] == len(ACTS[CUR["act"]]) and CUR["act"] == len(ACTS) - 1, CUR
 _cur = {"date": None, "clock": None}
 for _i, _s in enumerate(S):
     for _k in ("date", "clock"):
-        if _k in _s and _s[_k]:
+        if _k in _s and _s["visual"]["type"] != "weapon":
             _cur[_k] = _s[_k]
     if _s["visual"]["type"] == "weapon":
         _s["date"], _s["clock"] = "", ""

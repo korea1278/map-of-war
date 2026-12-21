@@ -1845,6 +1845,23 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep20-myeongnyang/ai/thumb_yi4.jpg", bgPos: "50% 0%", tag: "13척의 장수", tagStyle: "cream", size: 150, line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
     ],
   }, // ALTS:ep20-myeongnyang n=7
+  // EP21 빈 전투 (2026-12-21) — v5 'TV 우선' · 컬러 · 밝게 · 맞서는 말 빨강(10만 대군)/노랑(날개)
+  "ep21-vienna": {
+    bg: "ep/ep21-vienna/ai/thumb_bg.jpg",
+    bgPos: "50% 62%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.08)",
+    tv: true,
+    tag: "빈 | 1683",
+    tagStyle: "red",
+    line1: "[10만] 대군의 등 뒤로",
+    line2: "{날개}가 내려왔다",
+    why: { q: "포위된 빈을 구한 건 왜 성벽이 아니라 등 뒤의 기병이었나?", e: "통쾌함 · 놀람" },
+    alts: [
+      { bg: "ep/ep21-vienna/ai/thumb_bg3.jpg", bgPos: "50% 55%", tag: "칼렌베르크의 저녁", tagStyle: "black", line1: "황제가 버린 도시", line2: "{언덕}이 구했다", box2: true }, // 단정 반전형
+      { bg: "ep/ep21-vienna/ai/thumb_bg2.jpg", bgPos: "50% 60%", tag: "빈 전투", tagStyle: "yellow", line1: "왜 [성벽]이 아니라", line2: "{언덕}이 빈을 구했나" }, // 질문형
+      { bg: "ep/ep21-vienna/ai/thumb_bg2.jpg", bgPos: "50% 45%", tag: "날개 기병의 전설", tagStyle: "cream", line1: "그 날개는 정말", line2: "{울었을까}?" }, // 미스터리형
+    ],
+  }, // ALTS:ep21-vienna n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
