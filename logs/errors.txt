@@ -156,3 +156,4 @@
 2026-12-18 11:59:37 ep19-okehazama: 목소리↔대본 대조 — 빠짐·덧붙음 8곳 (logs/asr_check_ep19-okehazama.txt 확인)
 2026-12-19 05:58:04 ep20-myeongnyang: 새 그림 29장 (cloudflare) · 약 1682뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-12-19 06:10:11 ep20-myeongnyang: 목소리↔대본 대조 — 빠짐·덧붙음 9곳 (logs/asr_check_ep20-myeongnyang.txt 확인)
+2026-12-21 00:20:20 하천 데이터(vienna) 실패(기존 유지): 504 Server Error: Gateway Time-out for url: https://maps.mail.ru/osm/tools/overpass/api/interpreter
