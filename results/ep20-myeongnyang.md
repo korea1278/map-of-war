@@ -18,6 +18,14 @@
 
 ![썸네일 4](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep20-myeongnyang_ko_A4.jpg)
 
+![썸네일 5](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep20-myeongnyang_ko_A5.jpg)
+
+![썸네일 6](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep20-myeongnyang_ko_A6.jpg)
+
+![썸네일 7](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep20-myeongnyang_ko_A7.jpg)
+
+![썸네일 8](https://raw.githubusercontent.com/korea1278/map-of-war/main/thumbnails/ep20-myeongnyang_ko_A8.jpg)
+
 # 20편 유튜브 업로드 글 (2026-12-19)
 
 ## 제목 후보 (하나 고르기)
