@@ -1840,9 +1840,9 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep20-myeongnyang/ai/thumb_bg3.jpg", bgPos: "50% 45%", tag: "명량의 전설", tagStyle: "cream", line1: "울돌목의 쇠사슬은", line2: "{없었다}?" }, // 미스터리형
       // 2026-12-21 사용자 요청: 3번(질문형) 문구 + 조선 수군 장수 재연 그림 4장 (A5~A8)
       { bg: "ep/ep20-myeongnyang/ai/thumb_yi1.jpg", bgPos: "50% 60%", tag: "이순신", tagStyle: "yellow", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
-      { bg: "ep/ep20-myeongnyang/ai/thumb_yi2.jpg", bgPos: "50% 62%", tag: "명량 | 1597", tagStyle: "red", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
-      { bg: "ep/ep20-myeongnyang/ai/thumb_yi3.jpg", bgPos: "50% 60%", tag: "이순신의 선택", tagStyle: "black", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
-      { bg: "ep/ep20-myeongnyang/ai/thumb_yi4.jpg", bgPos: "50% 62%", tag: "13척의 장수", tagStyle: "cream", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi2.jpg", bgPos: "50% 0%", tag: "명량 | 1597", tagStyle: "red", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi3.jpg", bgPos: "50% 60%", bgFilter: "brightness(1.25) saturate(1.12) contrast(1.05)", tag: "이순신의 선택", tagStyle: "black", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi4.jpg", bgPos: "50% 0%", tag: "13척의 장수", tagStyle: "cream", size: 150, line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
     ],
   }, // ALTS:ep20-myeongnyang n=7
 };
