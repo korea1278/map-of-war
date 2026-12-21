@@ -1838,8 +1838,13 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep20-myeongnyang/ai/thumb_bg2.jpg", bgPos: "50% 58%", tag: "명량의 대장선", tagStyle: "black", line1: "모두 물러난 바다", line2: "{홀로 남은} 한 척", box2: true }, // 단정 반전형
       { bg: "ep/ep20-myeongnyang/ai/thumb_bg2.jpg", bgPos: "50% 72%", tag: "이순신", tagStyle: "yellow", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" }, // 질문형
       { bg: "ep/ep20-myeongnyang/ai/thumb_bg3.jpg", bgPos: "50% 45%", tag: "명량의 전설", tagStyle: "cream", line1: "울돌목의 쇠사슬은", line2: "{없었다}?" }, // 미스터리형
+      // 2026-12-21 사용자 요청: 3번(질문형) 문구 + 조선 수군 장수 재연 그림 4장 (A5~A8)
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi1.jpg", bgPos: "50% 60%", tag: "이순신", tagStyle: "yellow", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi2.jpg", bgPos: "50% 62%", tag: "명량 | 1597", tagStyle: "red", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi3.jpg", bgPos: "50% 60%", tag: "이순신의 선택", tagStyle: "black", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
+      { bg: "ep/ep20-myeongnyang/ai/thumb_yi4.jpg", bgPos: "50% 62%", tag: "13척의 장수", tagStyle: "cream", line1: "왜 하필 가장 [좁고 거친]", line2: "바다를 {골랐을까}" },
     ],
-  }, // ALTS:ep20-myeongnyang n=3
+  }, // ALTS:ep20-myeongnyang n=7
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
