@@ -4,6 +4,7 @@ import { atSec, S, setLang, setLook, Timeline } from "./theme";
 import { HookOverlays } from "./Hook";
 import { Callouts, ChapterOverlay, ContextOverlay, GlobalSubtitleOverlay, Grain, HudCta, ClipCard, LabelBox, LowerThird, SceneCtx, Vignette, Z } from "./ui";
 import { Visual } from "./Visuals";
+import { SnowOverlay } from "./Snow";
 
 const SceneAudio: React.FC<{ tl: Timeline; i: number }> = ({ tl, i }) => {
   const sc = tl.scenes[i];
@@ -91,6 +92,7 @@ export const Documentary: React.FC<{ ep: string; tl: Timeline | null }> = ({ tl 
               {/* 화면 레이어: isolation으로 가둬서 지도 3D 틸트 등이 바깥(콜아웃·자막)을 덮지 못하게 */}
               <AbsoluteFill style={{ isolation: "isolate", zIndex: Z.visual }}>
               <Visual tl={tl} />
+              {(v as any).snow && <SnowOverlay snow={(v as any).snow} />}
               {((sc as any).visuals || []).map((v2: any, k: number) => {
                 const off = Math.max(0, Math.round(v2.start * fps));
                 const shifted = {

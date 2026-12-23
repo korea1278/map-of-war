@@ -1862,6 +1862,22 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep21-vienna/ai/thumb_bg2.jpg", bgPos: "50% 55%", bgFilter: "saturate(1.2) contrast(1.08) brightness(1.3)", tag: "날개 기병의 전설", tagStyle: "cream", line1: "그 날개는 정말", line2: "{울었을까}?" }, // 미스터리형
     ],
   }, // ALTS:ep21-vienna n=3
+  "ep22-narva": {
+    bg: "ep/ep22-narva/ai/thumb_bg3.jpg",
+    bgPos: "50% 70%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)",
+    tv: true,
+    tag: "나르바 | 1700",
+    tagStyle: "red",
+    line1: "[3만 5천] 대군 앞에",
+    line2: "{18살} 왕이 섰다",
+    why: { q: "18살 왕은 세 배의 적을 어떻게 상대했나?", e: "놀람 · 긴장" },
+    alts: [
+      { bg: "ep/ep22-narva/ai/thumb_bg.jpg", bgPos: "50% 65%", bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)", tag: "18살 왕의 선택", tagStyle: "black", line1: "눈보라를 등지고", line2: "돌격했다", box2: true }, // 단정 반전형
+      { bg: "ep/ep22-narva/ai/thumb_bg.jpg", bgPos: "50% 80%", bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)", tag: "나르바 전투", tagStyle: "yellow", line1: "왜 [눈]이", line2: "{그치기 전에} 쳤을까" }, // 질문형
+      { bg: "ep/ep22-narva/ai/thumb_bg2.jpg", bgPos: "50% 60%", bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)", tag: "나르바의 함정", tagStyle: "cream", line1: "[7km] 방어선이", line2: "{30분} 만에 뚫렸다" }, // 숫자·미스터리형
+    ],
+  }, // ALTS:ep22-narva n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)

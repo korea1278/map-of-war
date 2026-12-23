@@ -160,3 +160,4 @@
 2026-12-21 00:44:41 하천 데이터(vienna) 실패(기존 유지): 504 Server Error: Gateway Timeout for url: https://maps.mail.ru/osm/tools/overpass/api/interpreter
 2026-12-21 00:45:49 ep21-vienna: 새 그림 38장 (cloudflare) · 약 2204뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-12-21 00:55:38 ep21-vienna: 목소리↔대본 대조 — 빠짐·덧붙음 6곳 (logs/asr_check_ep21-vienna.txt 확인)
+2026-12-24 03:02:44 ep22-narva: 말투 검사 기준 미달 1개 — ~니다 비율 60% (기준 60% 이하) (logs/style_check_ep22-narva.txt)
