@@ -29,7 +29,7 @@ raw = (HERE / "script.md").read_text(encoding="utf-8")
 ACTS = []
 for a in raw.split("\n## ")[1:]:
     body = [l for l in a.split("\n")[1:] if l and not l.startswith((">", "#"))]
-    ACTS.append([s for l in body for s in re.split(r"(?<=[.?])\s+", l.strip()) if s])
+    ACTS.append([s for l in body for s in re.split(r"(?<=[.?])(?<!^어\?)\s+", l.strip()) if s])  # "어?"는 뒤 문장과 한 줄
 
 SUBS = SUBS_EP
 
@@ -417,7 +417,7 @@ MID.append(nid())
 BREACH(1, [COLN(0), COLS(0), badge(off(HB, -0.010), "신호 로켓 2발", SWE_C, on="로켓", dy=0)] + RUS3(), pauseBefore=0.5, snow=SNOW, chapter={"num": "제5막", "title": "눈 속에서 나타난 군대"}, sfx=SW(0) + WIND(0.6), src=[3])
 BREACH(2, [COLN(0, None, 150, "걸어"), COLS(0, None, 150, "걸어")] + RUS3(), snow=SNOW, src=[3])
 A(2, "white_blind", "하얗기만 한 눈앞", "러시아군 참호", vis=SN, src=[6])
-A(2, "shapes_in_snow", "저기 뭔가 움직인다", "눈 속의 그림자", vis=SN)
+A(1, "shapes_in_snow", "저기 뭔가 움직인다", "눈 속의 그림자", vis=SN)
 BREACH(3, RUS3() + [swarm(SWN, SWE_C, 130, 1.6, on="장막을"), swarm(SWS, SWE_C, 130, 1.6, on="장막을"), clash(BN, on="나타난", size=1.0), clash(BS, on="나타난", size=1.0)], snow=SNOW, src=[1])
 A(2, "fascines", "도랑을 메우는 척탄병", "나뭇가지 묶음", vis=SN, src=[2, 3])
 A(2, "bayonet_charge", "한 번 쏘고 곧장", "흙벽 위의 싸움", vis=SN, src=[2, 4])
@@ -513,50 +513,53 @@ RUS = "Russian soldiers in long plain dark green and brown wool coats and fur-tr
 KNG = "a tall slim very young clean-shaven king in a simple plain dark blue wool coat, tall black boots and a black tricorne hat"
 TSR = "a very tall man with short dark curly hair and a small moustache in a dark green coat"
 END = ", people seen from behind or at a distance, calm restrained scene, bare wooden poles, plain empty sky, clean image without any writing or symbols."
+ERA = "Cinematic photorealistic historical reenactment, year 1700, baroque era northern Europe, natural film color, 35mm documentary still, "
+SWE2 = "soldiers in long dark blue wool coats and black three-cornered hats with long flintlock muskets"
+END2 = ", authentic early 18th century clothing, calm restrained scene, clean simple background, clean image without any writing or symbols."
 AI = {
     "snow_faces": RE + RUS + " crouching behind a high earthen rampart, driving snow blowing straight at them, one soldier shielding his eyes with his arm, almost total whiteout beyond the rampart" + END,
     "hungry_soldiers": RE + "a small group of exhausted hungry " + SWE + " resting on frozen muddy ground, hollow cheeks, wet coats dusted with snow, an empty bread sack" + END,
-    "armed_night": RE + "night after a battle, " + SWE + " sitting around tiny campfires in the snow with muskets still in their hands, tired and watchful" + END,
-    "three_kings": RE + "three richly dressed 17th century monarchs in long curled wigs leaning over a large plain map table in a dark candlelit room, seen from behind" + END,
-    "boy_king": RE + "a slender fourteen year old prince in a simple dark blue coat standing alone in a vast grand palace hall before an empty throne, winter light from tall windows, seen from behind" + END,
+    "armed_night": ERA + "dark winter night, exhausted "+SWE2+" sitting close around a small campfire in deep snow, muskets across their knees, watchful faces lit by firelight, black night behind them" + END2,
+    "three_kings": ERA + "dark candlelit palace chamber with heavy curtains, three baroque noblemen in long curled periwigs and embroidered velvet coats leaning together over a large blank map on a table, seen from behind" + END2,
+    "boy_king": ERA + "a slender teenage prince in a simple dark blue coat standing alone in front of an ornate empty golden throne in a vast baroque palace hall, soft winter light from tall windows, seen from behind" + END2,
     "crown_snow": RE + "close view of a golden royal crown lying in fresh white snow beside horse hooves, soft falling snow" + END,
     "gift_cannons": RE + "a long row of new iron cannons on wooden carriages standing on a stone harbour quay beside sailing ships, grey northern light" + END,
     "storm_fleet": RE + "a fleet of 17th century wooden sailing ships scattered by a violent autumn storm on a dark grey sea, huge waves, torn plain sails" + END,
-    "council_rain": RE + "several older officers in dark blue coats and tricorne hats standing in a farmhouse doorway, looking doubtfully at heavy rain and a flooded muddy road, seen from behind" + END,
-    "moldy_bread": RE + "close view of dirty cold hands holding a small piece of hard mouldy dark rye bread, rain-soaked wool sleeves" + END,
+    "council_rain": ERA + "heavy autumn rain, three older officers in dark blue coats and black three-cornered hats standing under the eaves of a rough log farmhouse, looking doubtfully at a flooded muddy country track through a forest, seen from behind" + END2,
+    "moldy_bread": ERA + "close view of two dirty cold hands holding a broken piece of hard dark rye bread with patches of green mould, worn dark blue wool sleeves, blurred snowy ground" + END2,
     "mud_march": RE + "a long column of " + SWE + " trudging knee-deep through a flooded muddy forest road, sleet falling, seen from behind" + END,
     "king_sleeping": RE + KNG + " asleep on bare frozen ground wrapped in a cloak beside a dying campfire, light snow on the cloak, sleeping soldiers around, seen from a distance" + END,
     "narrow_pass": RE + "a single narrow muddy road crossing a deep wooded ravine between wide frozen marshes, bare birch trees, grey sky, no people" + END,
     "signal_gun": RE + "dusk, two bronze field cannons firing into the dark sky from a snowy field, bright muzzle flash and white smoke, gunners in dark blue coats seen from behind" + END,
     "tsar_leaving": RE + "night, " + TSR + " climbing into a horse-drawn sleigh carriage at the edge of a huge military camp with many campfires, a few attendants with lanterns, seen from behind" + END,
-    "croy_alone": RE + "night, an elderly nobleman in a red velvet coat and long grey curled wig standing alone before a huge snowy camp of tents and huts, looking lost, soldiers in long green coats passing by, seen from behind" + END,
-    "croy_wine": RE + "inside a candlelit field tent, an elderly worried nobleman in a red velvet coat and long grey curled wig holding a glass of red wine, " + TSR + " standing beside him" + END,
+    "croy_alone": ERA + "dusk, an elderly clean-shaven nobleman wearing a long grey curled periwig, a white lace cravat and a red velvet justaucorps coat, standing alone and worried in a snowy military camp of canvas tents" + END2,
+    "croy_wine": ERA + "candlelit canvas tent interior, an elderly clean-shaven nobleman wearing a long grey curled periwig and a red velvet coat holding a small glass of red wine with a worried look, a tall man with dark curly hair in a dark green coat standing beside him" + END2,
     "earthworks": RE + "a high long earthen rampart with a deep ditch in front and rows of sharpened wooden stakes crossing a snowy plain, a few sentries on top, low grey light" + END,
     "thin_line": RE + "a very long earthen trench line curving away into the distance across a snowy plain, only a few widely spaced lonely sentries in long coats" + END,
     "storm_coming": RE + "a gigantic dark snow cloud wall rolling over a snowy plain toward rows of tiny soldiers, dramatic sky" + END,
-    "king_snow": RE + KNG + " standing in front of a line of soldiers with his back to a howling snowstorm, cloak whipping forward in the wind, pointing ahead, seen from behind" + END,
+    "king_snow": ERA + "snowstorm, a tall slim young officer in a plain dark blue coat and black three-cornered hat pointing forward with his arm, cloak blown forward by the wind, rows of "+SWE2+" waiting behind him in driving snow, seen from the side" + END2,
     "white_blind": RE + "view from inside a trench over an earthen rampart into a complete white wall of driving snow, silhouettes of two soldiers in fur caps leaning on the rampart" + END,
     "shapes_in_snow": RE + "dark ghostly silhouettes of a wide line of soldiers with tricorne hats and muskets just emerging from a thick white snowstorm" + END,
     "fascines": RE + SWE + " throwing large bundles of brushwood into a deep ditch in front of an earthen rampart, heavy snowstorm, seen from behind" + END,
     "bayonet_charge": RE + SWE + " climbing over an earthen rampart with bayonets in a heavy snowstorm, musket smoke, chaotic motion, seen from behind at a distance" + END,
     "mutiny": RE + "a panicked crowd of " + RUS + " running between wooden huts and tents in a snowy camp, overturned carts, smoke" + END,
     "croy_surrender": RE + "an elderly nobleman in a red velvet coat and grey curled wig on horseback raising his hat toward a group of officers in dark blue coats in the falling snow, seen from a distance" + END,
-    "bridge_collapse": RE + "a crowded wooden bridge breaking in the middle over a wide icy grey river, crowds of soldiers on both ends, winter mist, seen from far away on the riverbank" + END,
+    "bridge_collapse": ERA + "a long low wooden bridge over a wide icy grey river with its middle section broken and fallen into the water, splintered beams and planks drifting, crowds of soldiers in long coats stopped at the broken edge, winter mist, wide view from the riverbank" + END2,
     "king_ditch": RE + KNG + " without his hat climbing out of a deep muddy ditch, covered with mud, one foot in only a stocking, two soldiers reaching down to help him, falling snow" + END,
-    "king_horse": RE + KNG + " mounting a brown horse in the falling snow, muddy coat, a groom holding the reins, smoke in the background, seen from behind" + END,
-    "wagon_fort": RE + "a circle of heavy wooden supply wagons chained together as a barricade in the snow, " + RUS + " firing muskets over the wagons, thick smoke at dusk" + END,
+    "king_horse": ERA + "falling snow, a slim young officer in a mud-stained dark blue coat and black three-cornered hat climbing onto a brown horse held by a soldier in a dark blue coat and three-cornered hat, gun smoke behind, seen from behind" + END2,
+    "wagon_fort": ERA + "winter dusk, a tight barricade of heavy wooden supply wagons pushed together side by side in the snow, soldiers in dark green coats and fur-trimmed caps firing long flintlock muskets from behind the wagons, thick white gun smoke, orange muzzle flashes" + END2,
     "night_guard": RE + "dark snowy night, " + SWE + " standing in a row in the cold with muskets ready, a cavalryman still sitting on his horse, faint fires far away" + END,
-    "envoy": RE + "night, a single Russian officer in a long dark green coat walking alone through the snow with a lantern toward a group of soldiers in dark blue coats, a wagon barricade behind him, seen from a distance" + END,
-    "empty_bread": RE + "an open empty wooden supply wagon in the snow with a few crumbs and an empty flour sack, morning light" + END,
+    "envoy": ERA + "snowy night, a lone officer in a long dark green coat and black three-cornered hat walking through the snow holding a lantern, dark wagons far behind him, two "+SWE2+" waiting in the foreground seen from behind" + END2,
+    "empty_bread": ERA + "close view of an open empty old wooden supply cart standing in the snow, one flat empty burlap sack and a few crumbs on the boards, cold morning light, no people" + END2,
     "bridge_repair": RE + "night, soldiers in dark blue coats and soldiers in long dark green coats working side by side with hammers and planks on a broken wooden bridge over an icy river, torches and lanterns" + END,
-    "snow_road": RE + "a long thin line of exhausted men in long coats walking away on a white snowy road through an endless empty winter plain, seen from behind far away" + END,
-    "hungry_camp": RE + "an empty iron cooking pot hanging over a cold dead campfire in the snow, tired soldiers in dark blue coats sitting behind it" + END,
-    "bell_melting": RE + "a huge bronze church bell being lowered by ropes toward a glowing foundry furnace, sparks, workers in leather aprons, a new cannon barrel in the foreground" + END,
+    "snow_road": ERA + "a long thin line of exhausted men in long coats walking away on a white snowy track across an endless empty plain, very wide view from far behind, light snowfall" + END2,
+    "hungry_camp": ERA + "an empty black iron cooking pot lying on its side in the snow beside cold grey ashes, two tired "+SWE2+" sitting on a log behind it, grey winter morning" + END2,
+    "bell_melting": ERA + "inside a dark old brick foundry, a huge bronze church bell hanging on thick ropes above a glowing furnace, craftsmen in leather aprons and linen shirts, sparks, a bronze cannon barrel in the foreground" + END2,
     "melting_snow": RE + "early spring, melting snow on an empty plain with an old earthen rampart, a rusty cannonball in the wet grass, soft sunrise, no people" + END,
     "two_castles": "Cinematic photo, two old medieval stone fortresses facing each other on opposite high banks of a wide calm river, one with a tall white square tower, late afternoon light, clean image without any writing or symbols.",
     "narva_winter": "Cinematic photo, winter evening over a wide river between snowy banks, a tall stone castle tower, soft falling snow, calm, clean image without any writing or symbols.",
     # 썸네일 배경: 밝은 낮·선명한 색·무슨 장면인지 한눈에 · 후보 3장
-    "thumb_bg": "Epic historical battle illustration, bright daylight, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a young king in a bright blue coat on a rearing white horse in the center leading rows of soldiers in bright blue and yellow coats with bayonets charging across white snow toward a long earthen rampart full of soldiers in green coats, sparkling snowflakes blowing. Bare poles, no writing.",
+    "thumb_bg": "Epic historical battle illustration, year 1700, bright daylight, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a young king in a bright blue coat and black three-cornered hat on a galloping white horse in the center, leading a charge of hundreds of running soldiers in bright blue coats with yellow cuffs and black three-cornered hats holding long muskets with bayonets, across white snow toward the viewer, a swirling white snowstorm behind them. Clean image, no writing.",
     "thumb_bg2": "Epic historical battle illustration, bright snowy day, pale blue sky, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide high aerial shot. Scene: two compact columns of soldiers in bright blue coats piercing a very long curved red-brown earthen trench line on a white snow plain, a stone fortress town and a wide blue river behind. Bare poles, no writing.",
     "thumb_bg3": "Epic historical illustration, bright cold daylight, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 shot. Scene: seen from behind, a slim young king in a bright blue coat and black tricorne hat standing on a snowy hill, facing an enormous army camp with a long earthen rampart, a stone castle and a wide river in the distance. Bare poles, no writing.",
 }
