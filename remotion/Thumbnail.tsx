@@ -1878,6 +1878,22 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep22-narva/ai/thumb_bg2.jpg", bgPos: "50% 60%", bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)", tag: "나르바의 함정", tagStyle: "cream", line1: "[7km] 방어선이", line2: "{30분} 만에 뚫렸다" }, // 숫자·미스터리형
     ],
   }, // ALTS:ep22-narva n=3
+  "ep23-leuthen": {
+    bg: "ep/ep23-leuthen/ai/thumb_bg.jpg",
+    bgPos: "50% 70%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)",
+    tv: true,
+    tag: "로이텐 | 1757",
+    tagStyle: "red",
+    line1: "[3만 대군]이",
+    line2: "들판에서 사라졌다",
+    why: { q: "적이 보는 앞에서 3만 명이 어디로 사라졌나?", e: "의문 · 놀람" },
+    alts: [
+      { bg: "ep/ep23-leuthen/ai/thumb_bg3.jpg", bgPos: "50% 70%", tag: "우리 친구들이 떠나는군", tagStyle: "black", line1: "적이 도망쳤다고", line2: "믿은 순간", box2: true }, // 단정 반전형
+      { bg: "ep/ep23-leuthen/ai/thumb_bg.jpg", bgPos: "50% 85%", tag: "로이텐 전투", tagStyle: "yellow", line1: "그 [많은 군대]는", line2: "{어디로} 갔을까" }, // 질문형
+      { bg: "ep/ep23-leuthen/ai/thumb_bg2.jpg", bgPos: "50% 65%", tag: "프리드리히의 덫", tagStyle: "cream", line1: "[두 배]의 적을", line2: "{언덕}으로 속였다" }, // 숫자 대비형
+    ],
+  }, // ALTS:ep23-leuthen n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)
