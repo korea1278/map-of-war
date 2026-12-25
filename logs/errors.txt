@@ -225,3 +225,7 @@
 2026-12-24 11:54:07 ep23-leuthen: 그림 tablecloth → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
 2026-12-24 11:55:27 ep23-leuthen: 그림 telescope → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
 2026-12-24 11:56:47 ep23-leuthen: 그림 thumb_bg → cloudflare 실패로 무료 pollinations 그림으로 대체 (확인 필요)
+2026-12-25 00:31:02 ep23-leuthen: 새 그림 57장 (cloudflare) · 약 3306뉴런 사용 (하루 무료 1만, 두 저장소 공용)
+2026-12-25 00:42:37 ep23-leuthen: 목소리↔대본 대조 — 빠짐·덧붙음 7곳 (logs/asr_check_ep23-leuthen.txt 확인)
+2026-12-25 00:43:00 ep23-leuthen: 러닝타임 18분 23초 — 목표 18분 3초와 10초 이상 차이 (대본 분량 조정 필요)
+2026-12-25 00:43:23 ep23-leuthen: 러닝타임 18분 23초 — 목표 18분 3초와 10초 이상 차이 (대본 분량 조정 필요)
