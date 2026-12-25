@@ -42,7 +42,14 @@ jobs:
 
       - name: 설치
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg > /dev/null
+          # 2026-12-25 EP23: 패키지 서버가 응답 없이 멈춰 16분 넘게 서 있던 일 → 제한 시간 + 3번까지 다시 시도
+          APT="-o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=2 -o DPkg::Lock::Timeout=60"
+          ok=0
+          for i in 1 2 3; do
+            if sudo timeout -k 10 240 apt-get $APT update -qq && sudo timeout -k 10 300 apt-get $APT install -y -qq fonts-noto-cjk ffmpeg > /dev/null; then ok=1; break; fi
+            echo "패키지 설치 $i번째 실패 — 다시 시도"; sudo dpkg --configure -a || true; sleep 10
+          done
+          [ "$ok" = 1 ] || { echo "패키지 설치 실패"; exit 1; }
           pip install -q requests numpy pillow
           pip install -q kiwipiepy || echo "kiwipiepy 설치 실패 — 자막은 예전 규칙으로 끊음"   # 2026-11-24 한국어 자막 줄바꿈
           npm ci
