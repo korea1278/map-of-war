@@ -1895,9 +1895,9 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     ],
   }, // ALTS:ep23-leuthen n=3
   "ep24-trenton": {
-    bg: "ep/ep24-trenton/ai/thumb_bg.jpg",
-    bgPos: "50% 70%",
-    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)",
+    bg: "ep/ep24-trenton/ai/thumb_leutze.jpg",
+    bgPos: "50% 50%",
+    bgFilter: "saturate(1.35) contrast(1.08) brightness(1.18)",
     tv: true,
     tag: "트렌턴 | 1776.12",
     tagStyle: "red",
