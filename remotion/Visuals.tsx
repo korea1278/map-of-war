@@ -66,7 +66,7 @@ const AiV: React.FC = () => {
   const v = useScene().visual;
   return (
     <AbsoluteFill>
-      <PhotoOrSlate src={v.src} kb={v.kb} bw={false} pos="50% 22%" depth={v.depth} />
+      <PhotoOrSlate src={v.src} kb={v.kb} bw={false} pos={v.pos || "50% 22%"} depth={v.depth} />
       {(v.bubbles || []).map((b: any, i: number) => (
         <Bubble key={i} {...b} />
       ))}
