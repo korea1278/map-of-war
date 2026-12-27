@@ -1,0 +1,279 @@
+{
+ "title": "트렌턴",
+ "subtitle": "",
+ "lang": "ko",
+ "sub_max": 18,
+ "sub_ideal": 14,
+ "voice": "0mlAtfsvMzFpppUuNWkV",
+ "tts_model": "eleven_v3",
+ "tempo": 1.0,
+ "max_pause": 0.65,
+ "look": "archive",
+ "sub_style": "dark",
+ "map_tone": "day",
+ "card_max": 0.25,
+ "tts_mode": "act",
+ "style": 2,
+ "sfx_policy": "doc",
+ "bgm_rel_db": -24,
+ "sync_limit": 0.5,
+ "target_sec": 40,
+ "midrolls": [],
+ "land": {
+  "home": [
+   "840",
+   "124",
+   "484"
+  ],
+  "foreign": []
+ },
+ "places": {},
+ "views": {
+  "coast": {
+   "center": [
+    -74.5,
+    40.5
+   ],
+   "span": 14
+  },
+  "jersey": {
+   "center": [
+    -74.7,
+    40.4
+   ],
+   "span": 3
+  },
+  "mid": {
+   "center": [
+    -74.8,
+    40.22
+   ],
+   "span": 0.75
+  },
+  "town": {
+   "center": [
+    -74.762,
+    40.22
+   ],
+   "span": 0.075
+  },
+  "ferry": {
+   "center": [
+    -74.87,
+    40.297
+   ],
+   "span": 0.09
+  }
+ },
+ "music": [
+  {
+   "id": "drone",
+   "from": "s001",
+   "to": "s015",
+   "volume": 0.1
+  }
+ ],
+ "ai_images": {},
+ "scenes": [
+  {
+   "id": "s001",
+   "act": 1,
+   "lines": [
+    "지도를 확인합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "coast",
+    "to": "coast",
+    "items": [],
+    "tilt": 0
+   }
+  },
+  {
+   "id": "s002",
+   "act": 1,
+   "lines": [
+    "지도를 확인합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "jersey",
+    "to": "jersey",
+    "items": [],
+    "tilt": 0
+   }
+  },
+  {
+   "id": "s003",
+   "act": 1,
+   "lines": [
+    "지도를 확인합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "mid",
+    "to": "mid",
+    "items": [],
+    "tilt": 0
+   }
+  },
+  {
+   "id": "s004",
+   "act": 1,
+   "lines": [
+    "지도를 확인합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "town",
+    "to": "town",
+    "items": [],
+    "tilt": 0
+   }
+  },
+  {
+   "id": "s005",
+   "act": 1,
+   "lines": [
+    "지도를 확인합니다."
+   ],
+   "visual": {
+    "type": "map",
+    "from": "ferry",
+    "to": "ferry",
+    "items": [],
+    "tilt": 0
+   }
+  },
+  {
+   "id": "s006",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s006-photo"
+   },
+   "label": "leutze"
+  },
+  {
+   "id": "s007",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s007-photo"
+   },
+   "label": "trumbull"
+  },
+  {
+   "id": "s008",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s008-photo"
+   },
+   "label": "mcb"
+  },
+  {
+   "id": "s009",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s009-photo"
+   },
+   "label": "sully"
+  },
+  {
+   "id": "s010",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s010-photo"
+   },
+   "label": "gw"
+  },
+  {
+   "id": "s011",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s011-photo"
+   },
+   "label": "paine"
+  },
+  {
+   "id": "s012",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s012-photo"
+   },
+   "label": "knox"
+  },
+  {
+   "id": "s013",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s013-photo"
+   },
+   "label": "corn"
+  },
+  {
+   "id": "s014",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s014-photo"
+   },
+   "label": "mercer"
+  },
+  {
+   "id": "s015",
+   "act": 1,
+   "lines": [
+    "사진을 확인합니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s015-photo"
+   },
+   "label": "plan"
+  }
+ ]
+}
