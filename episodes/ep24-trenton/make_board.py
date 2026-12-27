@@ -376,7 +376,7 @@ next_act()
 MID.append(nid())
 A(1, "trenton_eve", "크리스마스 저녁의 트렌턴", "작은 강변 마을", vis=NI, chapter={"num": "제4막", "title": "읽지 않은 쪽지"}, pauseBefore=0.5, date="1776. 12. 25", clock="저녁", sfx=SW(0))
 A(3, "rall_portrait", "요한 랄 대령", "헤센군 지휘관", src=[8, 13])
-JERSEY(2, [LOCK("fortw", 0.1), red_a([[-73.86, 41.02], [-73.90, 40.93], [-73.935, 40.86]], 0.2, 1.2), badge([-74.42, 40.90], "뉴욕에서 이긴 랄의 연대", HE_C, on="용감하기로는", dy=0)], date="1776. 11", clock="", src=[8, 9])
+JERSEY(2, [LOCK("fortw", 0.1), red_a([[-73.86, 41.02], [-73.90, 40.93], [-73.935, 40.86]], 0.2, 1.2), badge([-74.42, 40.72], "뉴욕에서 이긴 랄의 연대", HE_C, on="용감하기로는", dy=0)], date="1776. 11", clock="", src=[8, 9])
 A(3, "rall_window", "총검으로 상대해 주겠다", "진지를 쌓자는 말에", date="1776. 12", clock="", src=[4, 8])
 A(2, "drunk_myth", "술에 취한 헤센군?", "널리 퍼진 이야기", vis=NI, src=[10, 11])
 sc(2, punch("사실이 아닙니다", "취해 있었다는 증거는 없다", "red"), src=[1, 10, 11])
@@ -592,6 +592,11 @@ AI = {
     "thumb_bg2": "Epic historical illustration, year 1776, bright winter daylight, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 shot. Scene: a tall general in a bright blue coat with yellow lapels, a flowing red lined cloak and a black three-cornered hat standing on a snowy river bank in the lower center, a wide bright blue river full of white ice blocks and boats behind him. Clean image, no writing.",
     "thumb_bg3": "Epic historical illustration, year 1776, bright warm light, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 shot. Scene: a surprised officer in a bright blue coat with red lapels and gold trim standing in a snowy village street in the lower center holding a small folded paper note, behind him a crowd of soldiers in blue coats charging through the snow. Clean image, no writing.",
 }
+
+# 얼굴이 위쪽에 있는 그림은 위를 살려 자른다 (미리보기에서 머리 잘림 확인)
+for _s in S:
+    if _s["visual"].get("img") in ("gw_doubt", "gw_angry", "one_step", "contract_table", "rall_portrait", "note_found", "gw_turns", "gw_speech", "no_paper", "rall_relief", "charge_cannon", "many_step", "drummer", "letter_candle"):
+        _s["visual"].setdefault("pos", "50% 0%")
 
 used = {s["visual"]["img"] for s in S if s["visual"]["type"] == "ai"}
 assert not used - set(AI), used - set(AI)
