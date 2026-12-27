@@ -1905,9 +1905,9 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     line2: "{얼음 강}을 건넜다",
     why: { q: "곧 사라질 군대가 왜 얼음 강을 건넜나?", e: "의문 · 절박함" },
     alts: [
-      { bg: "ep/ep24-trenton/ai/thumb_bg3.jpg", bgPos: "50% 60%", tag: "크리스마스 밤의 경고", tagStyle: "black", line1: "주머니 속 쪽지를", line2: "읽지 않았다", box2: true }, // 단정 반전형
-      { bg: "ep/ep24-trenton/ai/thumb_bg2.jpg", bgPos: "50% 60%", tag: "워싱턴의 도박", tagStyle: "yellow", line1: "왜 [최악의 밤]에", line2: "{강을} 건넜을까" }, // 질문형
-      { bg: "ep/ep24-trenton/photos/s141_photo_0.jpg", bgPos: "50% 60%", bgFilter: "saturate(1.25) contrast(1.05) brightness(1.08)", tag: "트렌턴 전투", tagStyle: "cream", line1: "단 [45분] 만에", line2: "{900명}이 붙잡혔다" }, // 숫자 대비형
+      { bg: "ep/ep24-trenton/ai/thumb_note.jpg", bgPos: "50% 0%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.3)", tag: "크리스마스 밤의 경고", tagStyle: "black", line1: "주머니 속 쪽지를", line2: "읽지 않았다", box2: true }, // 단정 반전형
+      { bg: "ep/ep24-trenton/ai/thumb_general.jpg", bgPos: "50% 0%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.3)", tag: "워싱턴의 도박", tagStyle: "yellow", line1: "왜 [최악의 밤]에", line2: "{강을} 건넜을까" }, // 질문형
+      { bg: "ep/ep24-trenton/photos/s141_photo_0.jpg", bgPos: "50% 15%", bgFilter: "saturate(1.35) contrast(1.02) brightness(1.2)", tag: "트렌턴 전투", tagStyle: "cream", line1: "단 [45분] 만에", line2: "{900명}이 붙잡혔다" }, // 숫자 대비형
     ],
   }, // ALTS:ep24-trenton n=3
 };
