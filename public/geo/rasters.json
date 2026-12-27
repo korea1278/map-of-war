@@ -1168,5 +1168,55 @@
   "south": 51.01375465718819,
   "w": 1792,
   "h": 1280
+ },
+ {
+  "name": "useast_sea",
+  "file": "geo/useast_sea.webp",
+  "west": -81.5625,
+  "east": -67.5,
+  "north": 45.08903556483102,
+  "south": 34.307143856288036,
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "name": "jersey_sea",
+  "file": "geo/jersey_sea.webp",
+  "west": -76.640625,
+  "east": -73.125,
+  "north": 41.50857729743934,
+  "south": 39.36827914916013,
+  "w": 1280,
+  "h": 1024
+ },
+ {
+  "name": "delaware_mid",
+  "file": "geo/delaware_mid.webp",
+  "west": -75.234375,
+  "east": -74.35546875,
+  "north": 40.4469470596005,
+  "south": 39.909736234537185,
+  "w": 1280,
+  "h": 1024
+ },
+ {
+  "name": "trenton_zoom",
+  "file": "geo/trenton_zoom.webp",
+  "west": -74.81689453125,
+  "east": -74.70703125,
+  "north": 40.26276066437182,
+  "south": 40.17887331434695,
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "name": "mckonkey_zoom",
+  "file": "geo/mckonkey_zoom.webp",
+  "west": -74.9267578125,
+  "east": -74.81689453125,
+  "north": 40.329795743702064,
+  "south": 40.26276066437182,
+  "w": 1280,
+  "h": 1024
  }
 ]
