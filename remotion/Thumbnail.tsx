@@ -1894,6 +1894,22 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
       { bg: "ep/ep23-leuthen/ai/thumb_bg2_left.jpg", bgPos: "50% 50%", align: "right", tag: "프리드리히의 덫", tagStyle: "cream", line1: "[두 배]의 적을", line2: "{언덕}으로 속였다" }, // 숫자 대비형
     ],
   }, // ALTS:ep23-leuthen n=3
+  "ep24-trenton": {
+    bg: "ep/ep24-trenton/ai/thumb_bg.jpg",
+    bgPos: "50% 70%",
+    bgFilter: "saturate(1.12) contrast(1.06) brightness(1.06)",
+    tv: true,
+    tag: "트렌턴 | 1776.12",
+    tagStyle: "red",
+    line1: "[엿새 뒤] 사라질 군대",
+    line2: "{얼음 강}을 건넜다",
+    why: { q: "곧 사라질 군대가 왜 얼음 강을 건넜나?", e: "의문 · 절박함" },
+    alts: [
+      { bg: "ep/ep24-trenton/ai/thumb_bg3.jpg", bgPos: "50% 60%", tag: "크리스마스 밤의 경고", tagStyle: "black", line1: "주머니 속 쪽지를", line2: "읽지 않았다", box2: true }, // 단정 반전형
+      { bg: "ep/ep24-trenton/ai/thumb_bg2.jpg", bgPos: "50% 60%", tag: "워싱턴의 도박", tagStyle: "yellow", line1: "왜 [최악의 밤]에", line2: "{강을} 건넜을까" }, // 질문형
+      { bg: "ep/ep24-trenton/photos/s141_photo_0.jpg", bgPos: "50% 60%", bgFilter: "saturate(1.25) contrast(1.05) brightness(1.08)", tag: "트렌턴 전투", tagStyle: "cream", line1: "단 [45분] 만에", line2: "{900명}이 붙잡혔다" }, // 숫자 대비형
+    ],
+  }, // ALTS:ep24-trenton n=3
 };
 
 const V2_EN_FONT = "'Montserrat', 'Anton', sans-serif"; // 영문판 글꼴 (참고용)

@@ -235,3 +235,4 @@
 2026-12-25 00:59:01 ep23-leuthen: 러닝타임 18분 23초 — 목표 18분 3초와 10초 이상 차이 (대본 분량 조정 필요)
 2026-12-25 01:15:33 ep23-leuthen: 러닝타임 18분 23초 — 목표 18분 3초와 10초 이상 차이 (대본 분량 조정 필요)
 2026-12-25 01:16:06 ep23-leuthen: 러닝타임 18분 23초 — 목표 18분 3초와 10초 이상 차이 (대본 분량 조정 필요)
+2026-12-27 21:33:21 file File:Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg: HTTPSConnectionPool(host='commons.wikimedia.org', port=443): Max retries exceeded with url: /w/api.php?action=query&format=json&titles=File%3AWashington+Crossing+the+Delaware+by+Emanuel+Leutze%2C+MMA-NYC%2C+1851.jpg&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata%7Cmime&iiurlwidth=1920 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))
