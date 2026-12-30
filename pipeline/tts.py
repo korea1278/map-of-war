@@ -53,7 +53,24 @@ def cut_mp3(src, dst, a, b):
     subprocess.run(cmd + ["-c:a", "libmp3lame", "-b:a", "192k", str(dst)], check=True)
 
 
-def gen_act(n, text, group, order, acts, voice, model, settings, s, key, mp3_p, ddir):
+def cut_short(chars, st, en):
+    """v3가 막 중간에서 녹음을 끊어 보냈는지 검사 (2026-12-30 EP25 3막: 1,267자 중 뒤 180여 자가 모두 같은 시각).
+    끊겼으면 '온전히 녹음된 마지막 문장'의 끝 글자 번호를, 정상이면 None을 돌려준다."""
+    if not st:
+        return None
+    last = max(st)
+    k = len(st)
+    while k > 0 and st[k - 1] >= last - 0.02:
+        k -= 1
+    if sum(1 for c in chars[k:] if c.strip()) < 8:
+        return None
+    for i in range(k - 4, 0, -1):
+        if chars[i] in ".?!" and en[i] < last - 0.3:
+            return i
+    return -1
+
+
+def gen_act(n, text, group, order, acts, voice, model, settings, s, key, mp3_p, ddir, have=None):
     """막 하나 생성. v3는 앞뒤 문맥(previous_text) 이어 붙이기를 받지 않고 한 요청 5,000자 한도라 나눠 부른 뒤 이어 붙인다.
     v3가 실패하면(권한·한도 등) multilingual_v2로 자동 대체하고 logs/errors.txt에 남긴다."""
     import subprocess
@@ -77,7 +94,10 @@ def gen_act(n, text, group, order, acts, voice, model, settings, s, key, mp3_p, 
 
     def run(mdl, sett):
         chars, st, en, mp3s, off = [], [], [], [], 0.0
-        for k, part in enumerate(parts):
+        todo, k, fixes = list(parts), -1, 0
+        while todo:
+            part = todo.pop(0)
+            k += 1
             body = {"text": part, "model_id": mdl, "voice_settings": sett}
             if not mdl.startswith("eleven_v3") and len(parts) == 1:
                 i = order.index(n)
@@ -86,10 +106,33 @@ def gen_act(n, text, group, order, acts, voice, model, settings, s, key, mp3_p, 
                 if i + 1 < len(order):
                     body["next_text"] = " ".join(scene_tts_text(x) for x in acts[order[i + 1]])[:1000]
             print(f"TTS act{n}{f'-{k + 1}' if len(parts) > 1 else ''}: {len(group)}장면 · {len(part)}자 · {mdl}")
-            data = retry(call(body), label=f"tts act{n}")
             pm = ddir / f"act{n}_part{k}.mp3"
-            pm.write_bytes(base64.b64decode(data["audio_base64"]))
-            al = data.get("alignment") or data.get("normalized_alignment")
+            if k == 0 and have:  # 이미 받아 둔 끊긴 녹음에서 온전한 앞부분은 그대로 쓴다 (크레딧 절약)
+                pm.write_bytes(mp3_p.read_bytes())
+                al = {"characters": have["chars"], "character_start_times_seconds": have["starts"], "character_end_times_seconds": have["ends"]}
+            else:
+                data = retry(call(body), label=f"tts act{n}")
+                pm.write_bytes(base64.b64decode(data["audio_base64"]))
+                al = data.get("alignment") or data.get("normalized_alignment")
+            if mdl.startswith("eleven_v3"):
+                q = cut_short(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"])
+                if q is not None:
+                    fixes += 1
+                    if q < 0 or fixes > 4:
+                        raise RuntimeError("녹음이 문장 중간에서 끊김 (이어 붙이기 실패)")
+                    cs, ss, es = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+                    nx = q + 1
+                    while nx < len(cs) and not cs[nx].strip():
+                        nx += 1
+                    end = min((es[q] + ss[nx]) / 2, es[q] + 0.3)
+                    whole = pm.with_name(pm.stem + "_raw.mp3")
+                    pm.replace(whole)
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(whole), "-t", f"{end:.3f}", "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", str(pm)], check=True)
+                    whole.unlink()
+                    rest = "".join(cs[nx:])
+                    print(f"  ⚠ act{n}: 녹음이 중간에서 끊김 → {end:.1f}초까지 쓰고 나머지 {len(rest)}자를 이어서 녹음")
+                    todo.insert(0, rest)
+                    al = {"characters": cs[:q + 1], "character_start_times_seconds": ss[:q + 1], "character_end_times_seconds": es[:q + 1]}
             if k > 0:  # 나눈 조각 사이 띄어쓰기 한 칸
                 chars.append(" "); st.append(off); en.append(off)
             chars += al["characters"]
@@ -138,8 +181,10 @@ def main_acts(ep, board, key, voice, model, settings, s, adir):
         sig = hashlib.sha1(json.dumps([text, voice, model, settings, "act"], ensure_ascii=False).encode()).hexdigest()[:12]
         mp3_p, meta_p = ddir / f"act{n}.mp3", ddir / f"act{n}.json"
         meta = read_json(meta_p, {})
-        if not (meta.get("sig") == sig and mp3_p.exists()):
-            meta = gen_act(n, text, group, order, acts, voice, model, settings, s, key, mp3_p, ddir)
+        cached = meta.get("sig") == sig and mp3_p.exists()
+        broken = cached and str(meta.get("model", "")).startswith("eleven_v3") and cut_short(meta["chars"], meta["starts"], meta["ends"]) is not None
+        if not cached or broken:
+            meta = gen_act(n, text, group, order, acts, voice, model, settings, s, key, mp3_p, ddir, have=meta if broken else None)
             meta["sig"] = sig
             write_json(meta_p, meta)
         chars, st, en = meta["chars"], meta["starts"], meta["ends"]

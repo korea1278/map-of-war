@@ -1911,8 +1911,8 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     ],
   }, // ALTS:ep24-trenton n=3
   "ep25-austerlitz": {
-    bg: "ep/ep25-austerlitz/ai/thumb_bg.jpg",
-    bgPos: "50% 60%",
+    bg: "ep/ep25-austerlitz/ai/thumb_sky.jpg",
+    bgPos: "50% 100%",
     bgFilter: "saturate(1.2) contrast(1.05) brightness(1.1)",
     tv: true,
     tag: "나폴레옹 | 1805.12",
@@ -1921,7 +1921,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     line2: "왜 {버렸을까}",
     why: { q: "황제는 왜 가장 중요한 언덕을 버렸나?", e: "의문" },
     alts: [
-      { bg: "ep/ep25-austerlitz/photos/s141_photo_0.jpg", bgPos: "60% 40%", bgFilter: "saturate(1.3) contrast(1.05) brightness(1.35)", tag: "겁먹은 척한 황제", tagStyle: "black", line1: "언덕을 내주고", line2: "전쟁을 이겼다", box2: true }, // 단정 반전형
+      { bg: "ep/ep25-austerlitz/photos/s163_photo_0.jpg", bgPos: "50% 62%", bgFilter: "saturate(1.3) contrast(1.05) brightness(1.55)", tag: "겁먹은 척한 황제", tagStyle: "black", line1: "언덕을 내주고", line2: "전쟁을 이겼다", box2: true }, // 단정 반전형
       { bg: "ep/ep25-austerlitz/ai/thumb_bg2.jpg", bgPos: "50% 70%", bgFilter: "saturate(1.2) contrast(1.05) brightness(1.1)", tag: "안개 속의 덫", tagStyle: "cream", line1: "[15분]만 더 기다려라", line2: "{1만 6천 명}이 숨었다" }, // 숫자 대비형
       { bg: "ep/ep25-austerlitz/ai/thumb_bg3.jpg", bgPos: "50% 70%", bgFilter: "saturate(1.2) contrast(1.05) brightness(1.1)", tag: "얼음 호수의 전설", tagStyle: "yellow", line1: "[2만 명]이 빠졌다?", line2: "{물을 빼} 보니" }, // 미스터리형
     ],
