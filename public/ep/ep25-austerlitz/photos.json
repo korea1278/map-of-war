@@ -1,6 +1,6 @@
 {
- "s001-photo#0": {
-  "file": "photos/s001_photo_0.jpg",
+ "s010-photo#0": {
+  "file": "photos/s010_photo_0.jpg",
   "title": "File:François Pascal Simon Gérard - La bataille d'Austerlitz. 2 decembre 1805.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -10,85 +10,8 @@
   "pin": "File:François Pascal Simon Gérard - La bataille d'Austerlitz. 2 decembre 1805.jpg",
   "cands": []
  },
- "s002-photo#0": {
-  "file": "photos/s002_photo_0.jpg",
-  "title": "File:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
-  "w": 1920,
-  "h": 952,
-  "pin": "File:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
-  "cands": []
- },
- "s003-photo#0": {
-  "file": "photos/s003_photo_0.jpg",
-  "title": "File:Bacler d’Albe, Eve of the Battle of Austerlitz.jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Bacler_d%E2%80%99Albe,_Eve_of_the_Battle_of_Austerlitz.jpg",
-  "w": 1920,
-  "h": 1572,
-  "pin": "File:Bacler d’Albe, Eve of the Battle of Austerlitz.jpg",
-  "cands": []
- },
- "s004-photo#0": {
-  "file": "photos/s004_photo_0.jpg",
-  "title": "File:Austerlitz-lejeune.jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Austerlitz-lejeune.jpg",
-  "w": 1920,
-  "h": 1556,
-  "pin": "File:Austerlitz-lejeune.jpg",
-  "cands": []
- },
- "s005-photo#0": {
-  "file": "photos/s005_photo_0.jpg",
-  "title": "File:Willewalde - Czar's Guard capture 4th line regiment's standard at Austerlitz.jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Willewalde_-_Czar%27s_Guard_capture_4th_line_regiment%27s_standard_at_Austerlitz.jpg",
-  "w": 1914,
-  "h": 1400,
-  "pin": "File:Willewalde - Czar's Guard capture 4th line regiment's standard at Austerlitz.jpg",
-  "cands": []
- },
- "s006-photo#0": {
-  "file": "photos/s006_photo_0.jpg",
-  "title": "File:Gros - Entrevue - 1812.jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Gros_-_Entrevue_-_1812.jpg",
-  "w": 1920,
-  "h": 1379,
-  "pin": "File:Gros - Entrevue - 1812.jpg",
-  "cands": []
- },
- "s007-photo#0": {
-  "file": "photos/s007_photo_0.jpg",
-  "title": "File:Portrait of Mikhail Kutuzov.jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mikhail_Kutuzov.jpg",
-  "w": 1058,
-  "h": 1212,
-  "pin": "File:Portrait of Mikhail Kutuzov.jpg",
-  "cands": []
- },
- "s008-photo#0": {
-  "file": "photos/s008_photo_0.jpg",
-  "title": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
-  "credit": "출처: Wikimedia Commons",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:George_Dawe_(manner_of)_-_Portrait_of_Tsar_Alexander_I_of_Russia.jpg",
-  "w": 1920,
-  "h": 2305,
-  "pin": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
-  "cands": []
- },
- "s009-photo#0": {
-  "file": "photos/s009_photo_0.jpg",
+ "s016-photo#0": {
+  "file": "photos/s016_photo_0.jpg",
   "title": "File:Napoleon I of France by Andrea Appiani.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -98,8 +21,8 @@
   "pin": "File:Napoleon I of France by Andrea Appiani.jpg",
   "cands": []
  },
- "s010-photo#0": {
-  "file": "photos/s010_photo_0.jpg",
+ "s019-photo#0": {
+  "file": "photos/s019_photo_0.jpg",
   "title": "File:Carle Vernet - Equestrian Portrait of Emperor Napoleon I - WGA24722.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -109,8 +32,30 @@
   "pin": "File:Carle Vernet - Equestrian Portrait of Emperor Napoleon I - WGA24722.jpg",
   "cands": []
  },
- "s011-photo#0": {
-  "file": "photos/s011_photo_0.jpg",
+ "s025-photo#0": {
+  "file": "photos/s025_photo_0.jpg",
+  "title": "File:Portrait of Mikhail Kutuzov.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mikhail_Kutuzov.jpg",
+  "w": 1058,
+  "h": 1212,
+  "pin": "File:Portrait of Mikhail Kutuzov.jpg",
+  "cands": []
+ },
+ "s035-photo#0": {
+  "file": "photos/s035_photo_0.jpg",
+  "title": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Dawe_(manner_of)_-_Portrait_of_Tsar_Alexander_I_of_Russia.jpg",
+  "w": 1920,
+  "h": 2305,
+  "pin": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+  "cands": []
+ },
+ "s037-photo#0": {
+  "file": "photos/s037_photo_0.jpg",
   "title": "File:Joseph Kreutzinger - Emperor Francis I of Austria, pair.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -120,8 +65,41 @@
   "pin": "File:Joseph Kreutzinger - Emperor Francis I of Austria, pair.jpg",
   "cands": []
  },
- "s012-photo#0": {
-  "file": "photos/s012_photo_0.jpg",
+ "s072-photo#0": {
+  "file": "photos/s072_photo_0.jpg",
+  "title": "File:Portrait of Mikhail Kutuzov.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mikhail_Kutuzov.jpg",
+  "w": 1058,
+  "h": 1212,
+  "pin": "File:Portrait of Mikhail Kutuzov.jpg",
+  "cands": []
+ },
+ "s073-photo#0": {
+  "file": "photos/s073_photo_0.jpg",
+  "title": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Dawe_(manner_of)_-_Portrait_of_Tsar_Alexander_I_of_Russia.jpg",
+  "w": 1920,
+  "h": 2305,
+  "pin": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+  "cands": []
+ },
+ "s083-photo#0": {
+  "file": "photos/s083_photo_0.jpg",
+  "title": "File:Bacler d’Albe, Eve of the Battle of Austerlitz.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Bacler_d%E2%80%99Albe,_Eve_of_the_Battle_of_Austerlitz.jpg",
+  "w": 1920,
+  "h": 1572,
+  "pin": "File:Bacler d’Albe, Eve of the Battle of Austerlitz.jpg",
+  "cands": []
+ },
+ "s084-photo#0": {
+  "file": "photos/s084_photo_0.jpg",
   "title": "File:Jacques-Louis David, The Coronation of Napoleon.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -131,19 +109,63 @@
   "pin": "File:Jacques-Louis David, The Coronation of Napoleon.jpg",
   "cands": []
  },
- "s013-photo#0": {
-  "file": "photos/s013_photo_0.jpg",
-  "title": "File:Mohyla miru 1.jpg",
+ "s088-photo#0": {
+  "file": "photos/s088_photo_0.jpg",
+  "title": "File:Carle Vernet - Equestrian Portrait of Emperor Napoleon I - WGA24722.jpg",
   "credit": "출처: Wikimedia Commons",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Mohyla_miru_1.jpg",
-  "w": 1920,
-  "h": 1283,
-  "pin": "File:Mohyla miru 1.jpg",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Carle_Vernet_-_Equestrian_Portrait_of_Emperor_Napoleon_I_-_WGA24722.jpg",
+  "w": 800,
+  "h": 926,
+  "pin": "File:Carle Vernet - Equestrian Portrait of Emperor Napoleon I - WGA24722.jpg",
   "cands": []
  },
- "s014-photo#0": {
-  "file": "photos/s014_photo_0.jpg",
+ "s110-photo#0": {
+  "file": "photos/s110_photo_0.jpg",
+  "title": "File:Portrait of Mikhail Kutuzov.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mikhail_Kutuzov.jpg",
+  "w": 1058,
+  "h": 1212,
+  "pin": "File:Portrait of Mikhail Kutuzov.jpg",
+  "cands": []
+ },
+ "s113-photo#0": {
+  "file": "photos/s113_photo_0.jpg",
+  "title": "File:Napoleon I of France by Andrea Appiani.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Napoleon_I_of_France_by_Andrea_Appiani.jpg",
+  "w": 1785,
+  "h": 2400,
+  "pin": "File:Napoleon I of France by Andrea Appiani.jpg",
+  "cands": []
+ },
+ "s139-photo#0": {
+  "file": "photos/s139_photo_0.jpg",
+  "title": "File:Willewalde - Czar's Guard capture 4th line regiment's standard at Austerlitz.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Willewalde_-_Czar%27s_Guard_capture_4th_line_regiment%27s_standard_at_Austerlitz.jpg",
+  "w": 1914,
+  "h": 1400,
+  "pin": "File:Willewalde - Czar's Guard capture 4th line regiment's standard at Austerlitz.jpg",
+  "cands": []
+ },
+ "s141-photo#0": {
+  "file": "photos/s141_photo_0.jpg",
+  "title": "File:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
+  "w": 1920,
+  "h": 952,
+  "pin": "File:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
+  "cands": []
+ },
+ "s142-photo#0": {
+  "file": "photos/s142_photo_0.jpg",
   "title": "File:1805 Napoleon at Austerlitz.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -153,8 +175,8 @@
   "pin": "File:1805 Napoleon at Austerlitz.jpg",
   "cands": []
  },
- "s015-photo#0": {
-  "file": "photos/s015_photo_0.jpg",
+ "s143-photo#0": {
+  "file": "photos/s143_photo_0.jpg",
   "title": "File:Myrbach-Charge of the Mamluks.jpg",
   "credit": "출처: Wikimedia Commons",
   "license": "Public domain",
@@ -162,6 +184,83 @@
   "w": 1026,
   "h": 634,
   "pin": "File:Myrbach-Charge of the Mamluks.jpg",
+  "cands": []
+ },
+ "s161-photo#0": {
+  "file": "photos/s161_photo_0.jpg",
+  "title": "File:François Pascal Simon Gérard - La bataille d'Austerlitz. 2 decembre 1805.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Pascal_Simon_G%C3%A9rard_-_La_bataille_d%27Austerlitz._2_decembre_1805.jpg",
+  "w": 1920,
+  "h": 858,
+  "pin": "File:François Pascal Simon Gérard - La bataille d'Austerlitz. 2 decembre 1805.jpg",
+  "cands": []
+ },
+ "s163-photo#0": {
+  "file": "photos/s163_photo_0.jpg",
+  "title": "File:Austerlitz-lejeune.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Austerlitz-lejeune.jpg",
+  "w": 1920,
+  "h": 1556,
+  "pin": "File:Austerlitz-lejeune.jpg",
+  "cands": []
+ },
+ "s165-photo#0": {
+  "file": "photos/s165_photo_0.jpg",
+  "title": "File:Gros - Entrevue - 1812.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gros_-_Entrevue_-_1812.jpg",
+  "w": 1920,
+  "h": 1379,
+  "pin": "File:Gros - Entrevue - 1812.jpg",
+  "cands": []
+ },
+ "s172-photo#0": {
+  "file": "photos/s172_photo_0.jpg",
+  "title": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Dawe_(manner_of)_-_Portrait_of_Tsar_Alexander_I_of_Russia.jpg",
+  "w": 1920,
+  "h": 2305,
+  "pin": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+  "cands": []
+ },
+ "s177-photo#0": {
+  "file": "photos/s177_photo_0.jpg",
+  "title": "File:Portrait of Mikhail Kutuzov.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mikhail_Kutuzov.jpg",
+  "w": 1058,
+  "h": 1212,
+  "pin": "File:Portrait of Mikhail Kutuzov.jpg",
+  "cands": []
+ },
+ "s185-photo#0": {
+  "file": "photos/s185_photo_0.jpg",
+  "title": "File:Mohyla miru 1.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohyla_miru_1.jpg",
+  "w": 1920,
+  "h": 1283,
+  "pin": "File:Mohyla miru 1.jpg",
+  "cands": []
+ },
+ "s188-photo#0": {
+  "file": "photos/s188_photo_0.jpg",
+  "title": "File:Austerlitz-lejeune.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Austerlitz-lejeune.jpg",
+  "w": 1920,
+  "h": 1556,
+  "pin": "File:Austerlitz-lejeune.jpg",
   "cands": []
  }
 }
