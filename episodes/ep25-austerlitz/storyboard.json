@@ -1,0 +1,245 @@
+{
+ "title": "점검",
+ "subtitle": "",
+ "lang": "ko",
+ "sub_max": 18,
+ "sub_ideal": 14,
+ "voice": "0mlAtfsvMzFpppUuNWkV",
+ "tts_model": "eleven_v3",
+ "tempo": 1.0,
+ "max_pause": 0.65,
+ "look": "archive",
+ "sub_style": "dark",
+ "map_tone": "day",
+ "card_max": 0.25,
+ "tts_mode": "act",
+ "style": 2,
+ "sfx_policy": "doc",
+ "bgm_rel_db": -24,
+ "sync_limit": 0.5,
+ "target_sec": 1179,
+ "midrolls": [],
+ "land": {
+  "home": [
+   "203",
+   "040"
+  ],
+  "foreign": []
+ },
+ "places": {},
+ "views": {
+  "f": {
+   "center": [
+    16.78,
+    49.13
+   ],
+   "span": 0.4
+  }
+ },
+ "music": [
+  {
+   "id": "drone",
+   "from": "s001",
+   "to": "s015",
+   "volume": 0.2
+  }
+ ],
+ "ai_images": {},
+ "scenes": [
+  {
+   "id": "s001",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s001-photo"
+   },
+   "label": "아우스터리츠 전투 · 프랑수아 제라르 · 1810년"
+  },
+  {
+   "id": "s002",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s002-photo"
+   },
+   "label": "아우스터리츠 전투 · 프랑수아 제라르 · 1810년"
+  },
+  {
+   "id": "s003",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s003-photo"
+   },
+   "label": "전투 전날 밤 · 바클레 달브 · 1808년 무렵"
+  },
+  {
+   "id": "s004",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s004-photo"
+   },
+   "label": "전투 전날의 야영지 · 루이 프랑수아 르죈 · 1808년"
+  },
+  {
+   "id": "s005",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s005-photo"
+   },
+   "label": "독수리 깃발을 빼앗는 러시아 근위 기병 · 빌레발데 · 1884년"
+  },
+  {
+   "id": "s006",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s006-photo"
+   },
+   "label": "나폴레옹과 프란츠의 만남 · 앙투안 장 그로 · 1812년"
+  },
+  {
+   "id": "s007",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s007-photo"
+   },
+   "label": "미하일 쿠투조프 초상 · 19세기"
+  },
+  {
+   "id": "s008",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s008-photo"
+   },
+   "label": "러시아 황제 알렉산드르 1세 · 조지 도 화풍 · 19세기"
+  },
+  {
+   "id": "s009",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s009-photo"
+   },
+   "label": "나폴레옹 · 안드레아 아피아니 · 1805년"
+  },
+  {
+   "id": "s010",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s010-photo"
+   },
+   "label": "말을 탄 나폴레옹 · 카를 베르네"
+  },
+  {
+   "id": "s011",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s011-photo"
+   },
+   "label": "오스트리아 황제 프란츠 · 요제프 크로이칭거"
+  },
+  {
+   "id": "s012",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s012-photo"
+   },
+   "label": "나폴레옹의 대관식 · 자크 루이 다비드 · 1805~1807년"
+  },
+  {
+   "id": "s013",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s013-photo"
+   },
+   "label": "평화의 무덤 기념탑 · 체코 프라체"
+  },
+  {
+   "id": "s014",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s014-photo"
+   },
+   "label": "아우스터리츠의 기병 · 에르네스트 메소니에 원화"
+  },
+  {
+   "id": "s015",
+   "act": 1,
+   "lines": [
+    "무료 점검용 장면입니다."
+   ],
+   "visual": {
+    "type": "photo",
+    "kb": "in",
+    "q": "s015-photo"
+   },
+   "label": "근위 맘루크 기병의 돌격 · 펠리시앙 미르바흐"
+  }
+ ]
+}
