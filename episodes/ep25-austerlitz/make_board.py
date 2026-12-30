@@ -570,8 +570,10 @@ AI = {
 
 # 얼굴이 위쪽에 있는 그림은 위를 살려 자른다 (미리보기에서 머리 잘림 확인)
 for _s in S:
-    if _s["visual"].get("img") in ("nap_watch", "nap_nervous", "nap_smile", "kutuzov_sleep", "nap_walk", "torch_one", "nap_night_map", "kutuzov_stand", "tsar_ride", "officer_look", "wounded_general", "tsar_young", "envoy_arrive", "council_map", "nap_ride", "confused_soldiers", "veteran_home", "allied_staff", "fleeing_salute", "empty_moscow"):
+    if _s["visual"].get("img") in ("nap_watch", "nap_nervous", "nap_smile", "kutuzov_sleep", "nap_walk", "torch_one", "nap_night_map", "kutuzov_stand", "tsar_ride", "wounded_general", "tsar_young", "envoy_arrive", "council_map", "nap_ride", "confused_soldiers", "veteran_home", "allied_staff", "fleeing_salute", "empty_moscow"):
         _s["visual"].setdefault("pos", "50% 0%")
+    if _s["visual"].get("img") in ("hill_up", "fallen_road", "officer_look"):  # 인물이 아래쪽에 있는 그림
+        _s["visual"]["pos"] = "50% 100%"
 
 used = {s["visual"]["img"] for s in S if s["visual"]["type"] == "ai"}
 assert not used - set(AI), used - set(AI)
