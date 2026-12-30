@@ -262,5 +262,49 @@
   "h": 1556,
   "pin": "File:Austerlitz-lejeune.jpg",
   "cands": []
+ },
+ "s021-photo#0": {
+  "file": "photos/s021_photo_0.jpg",
+  "title": "File:Charles Thévenin - Reddition de la ville d'Ulm (2).jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Th%C3%A9venin_-_Reddition_de_la_ville_d%27Ulm_(2).jpg",
+  "w": 1843,
+  "h": 1212,
+  "pin": "File:Charles Thévenin - Reddition de la ville d'Ulm (2).jpg",
+  "cands": []
+ },
+ "s049-photo#0": {
+  "file": "photos/s049_photo_0.jpg",
+  "title": "File:Jean-de-Dieu Soult - Wächter.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean-de-Dieu_Soult_-_W%C3%A4chter.jpg",
+  "w": 736,
+  "h": 949,
+  "pin": "File:Jean-de-Dieu Soult - Wächter.jpg",
+  "cands": []
+ },
+ "s062-photo#0": {
+  "file": "photos/s062_photo_0.jpg",
+  "title": "File:Louis nicolas davout.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_nicolas_davout.jpg",
+  "w": 1275,
+  "h": 1971,
+  "pin": "File:Louis nicolas davout.jpg",
+  "cands": []
+ },
+ "s180-photo#0": {
+  "file": "photos/s180_photo_0.jpg",
+  "title": "File:Napoleons retreat from Moscow by Adolph Northen.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Napoleons_retreat_from_Moscow_by_Adolph_Northen.jpg",
+  "w": 1000,
+  "h": 762,
+  "pin": "File:Napoleons retreat from Moscow by Adolph Northen.jpg",
+  "cands": []
  }
 }
