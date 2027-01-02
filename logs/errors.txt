@@ -258,3 +258,5 @@
 2027-01-02 00:25:10 download: 429 Client Error: Too Many Requests for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/General_Carl_Schurz.png/330px-General_Carl_Schurz.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 2027-01-02 01:05:49 ep26-chancellorsville: 새 그림 55장 (cloudflare) · 약 3190뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2027-01-02 01:26:56 ep26-chancellorsville: 목소리↔대본 대조 — 빠짐·덧붙음 3곳 (logs/asr_check_ep26-chancellorsville.txt 확인)
+2027-01-02 01:37:21 ep26-chancellorsville: 새 그림 18장 (cloudflare) · 약 1044뉴런 사용 (하루 무료 1만, 두 저장소 공용)
+2027-01-02 01:43:24 ep26-chancellorsville: 목소리↔대본 대조 — 빠짐·덧붙음 3곳 (logs/asr_check_ep26-chancellorsville.txt 확인)
