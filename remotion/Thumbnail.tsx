@@ -1927,7 +1927,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     ],
   }, // ALTS:ep25-austerlitz n=3
   "ep26-chancellorsville": {
-    bg: "ep/ep26-chancellorsville/ai/thumb_bg.jpg",
+    bg: "ep/ep26-chancellorsville/ai/thumb_deer.jpg",
     bgPos: "50% 100%",
     bgFilter: "saturate(1.15) contrast(1.05) brightness(1.08)",
     tv: true,
@@ -1937,9 +1937,9 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     line2: "{숲을} 뛰쳐나왔다",
     why: { q: "사슴은 무엇을 피해 숲에서 뛰쳐나왔나?", e: "의문 · 소름" },
     alts: [
-      { bg: "ep/ep26-chancellorsville/ai/thumb_bg2.jpg", bgPos: "50% 100%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.08)", tag: "리 장군의 도박", tagStyle: "black", line1: "두 배의 적 앞에서", line2: "군대를 쪼갰다", box2: true }, // 단정 반전형
+      { bg: "ep/ep26-chancellorsville/ai/thumb_lee.jpg", bgPos: "50% 100%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.08)", tag: "리 장군의 도박", tagStyle: "black", line1: "두 배의 적 앞에서", line2: "군대를 쪼갰다", box2: true }, // 단정 반전형
       { bg: "ep/ep26-chancellorsville/ai/thumb_bg3.jpg", bgPos: "50% 100%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.08)", tag: "챈슬러즈빌 전투", tagStyle: "cream", line1: "[13만] 대군은 왜", line2: "{6만}에게 졌을까" }, // 숫자 대비형
-      { bg: "ep/ep26-chancellorsville/ai/thumb_bg2.jpg", bgPos: "50% 100%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.08)", tag: "이긴 날 밤의 비극", tagStyle: "yellow", line1: "이긴 [장군]을 쏜 것은", line2: "{아군}이었다" }, // 인물 감정형
+      { bg: "ep/ep26-chancellorsville/ai/thumb_jackson.jpg", bgPos: "50% 100%", bgFilter: "saturate(1.15) contrast(1.05) brightness(1.08)", tag: "이긴 날 밤의 비극", tagStyle: "yellow", line1: "이긴 [장군]을 쏜 것은", line2: "{아군}이었다" }, // 인물 감정형
     ],
   }, // ALTS:ep26-chancellorsville n=3
 };
