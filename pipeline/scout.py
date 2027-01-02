@@ -33,15 +33,20 @@ def run(ep=None):
         queries = json.loads((ROOT / "episodes" / ep / "scout_queries.json").read_text(encoding="utf-8"))
     seen, cat = set(), []
     for q in queries:
-        try:
-            r = s.get(API, params={
-                "action": "query", "format": "json", "generator": "search",
-                "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 14,
-                "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 320,
-            }, timeout=60)
-            pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-        except Exception as e:
-            print("!", q, e)
+        pages = None
+        for k in range(4):  # 2027-01-02 EP26: 위키미디어 요청 제한(429)으로 검색어 절반이 비어 나옴 → 쉬었다가 다시
+            try:
+                r = s.get(API, params={
+                    "action": "query", "format": "json", "generator": "search",
+                    "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 14,
+                    "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 320,
+                }, timeout=60)
+                pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+                break
+            except Exception as e:
+                print("!", q, e)
+                time.sleep(20 * (k + 1))
+        if pages is None:
             continue
         for p in pages:
             t = p["title"]
@@ -56,7 +61,7 @@ def run(ep=None):
             cat.append({"id": len(cat), "q": q, "title": t, "thumb": ii.get("thumburl"), "w": ii["width"], "h": ii["height"],
                         "license": meta.get("LicenseShortName", {}).get("value", ""), "credit": credit_ko(meta),
                         "desc": desc[:200]})
-        time.sleep(0.3)
+        time.sleep(1.5)
     out = ROOT / "previews" / (f"scout_{ep}" if ep else "scout")
     out.mkdir(parents=True, exist_ok=True)
     write_json(out / "catalog.json", cat)
