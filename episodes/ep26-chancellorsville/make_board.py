@@ -374,7 +374,7 @@ A(1, "lee_silent", "여러분이라면?", "리의 선택", vis=NI)
 sc(2, punch("좋소. 그렇게 하시오", "리의 대답"), src=[5, 13])
 FRONT(2, [LOCK("frb", 0, "1만 명"), *LEEL(0), bd([-77.6000, 38.2800], "1만 4천 명", CS_C), red_a(RT, on="나눈", w=1.2), bd([-77.6900, 38.2640], "3만 명", CS_C, on="나눈")], src=[1])
 FIELD(1, [*UN(0), *LEEL(0), blue_a([[-77.6230, 38.3150], [-77.6150, 38.3080], [-77.6060, 38.2990]], on="밀고", w=1.6), blue_a([[-77.6450, 38.3030], [-77.6350, 38.2960], [-77.6250, 38.2860]], on="밀고", w=1.6)], tone="night", src=[1])
-A(3, "sword_fall", "쓰러진 칼", "부관 롱의 회상", vis=NI, src=[5])
+A(3, "sword_fall", "쓰러진 칼", "부관 롱의 회상", vis={"tone": "night", "pos": "50% 100%"}, src=[5])
 sc(2, black("칼은 왜 쓰러졌을까", "그 답은 다음 날 밤에"))
 next_act()
 
@@ -445,7 +445,7 @@ PHO(1, "howard", "경고를 무시한 사령부", "사령부였는데", pos="50%
 WEST(1, [ATK(0, run=170)], counters=[cnt(2500, "명", "제11군단의 손실 (가까이)", on="이천오백", fmt="comma")], src=[3])
 A(1, "hooker_porch", "저녁 바람을 쐬는 사령관", "챈슬러 하우스", clock="저녁 6시 무렵", src=[9])
 FIELD(1, [*UN2(0), LOCK("chan", 0, "후커"), ATK(0, run=70), bd([-77.6800, 38.3050], "소리를 삼킨 숲", "#2f6b40", on="삼켜서")])
-A(2, "spyglass", "저기 그들이 옵니다", "전해지는 이야기")
+A(2, "rout", "저기 그들이 옵니다", "전해지는 이야기")
 MIDV(3, [LOCK("chan", 0, "후커"), red_a([[-77.6760, 38.3130], [-77.6680, 38.3115], [-77.6590, 38.3100]], 0, 1.5), blue_a([[-77.6360, 38.3110], [-77.6430, 38.3105], [-77.6510, 38.3100]], on="막아라", w=1.6)], src=[3])
 MIDV(1, [LOCK("chan", 0), PHX([[-77.6500, 38.3120], [-77.6495, 38.3040]], US_C, 1, (4, 4, 4), "대포", 0, px=7), red_a([[-77.6760, 38.3130], [-77.6680, 38.3115], [-77.6590, 38.3100]], 0, 1.5)], counters=[cnt(37, "문", "언덕에 늘어선 북군 대포", on="서른일곱")], src=[3])
 FIELD(3, [*UN2(0), JACKN(0), bd([-77.6900, 38.3270], "뒤섞인 남군", CS_C, on="뒤섞여")], tone="night", clock="저녁 7시 넘어", src=[1, 3])
@@ -472,7 +472,7 @@ A(1, "volley", "두 번째 일제 사격", "숲길", vis=NI, src=[1, 9])
 PHO(2, "wound", "쓰러진 잭슨", "세 발을", pos="50% 45%", my=0.12, src=[9])
 A(2, "litter", "들것에 실린 장군", "포탄이 떨어지는 길", vis=NI, src=[9])
 A(1, "hospital_tent", "새벽의 야전 병원", "와일더니스 주막 근처", vis=NI, date="1863. 5. 3", clock="새벽", src=[5])
-A(1, "sword_fall", "쓰러졌던 칼", "하룻밤 전의 징조", vis=NI, src=[5])
+A(1, "sword_fall", "쓰러졌던 칼", "하룻밤 전의 징조", vis={"tone": "night", "pos": "50% 100%"}, src=[5])
 PHO(2, "lee", "나는 오른팔을 잃었다", "오른팔을", src=[15])
 FIELD(2, [JACKN(0), *UN2(0), *LEEL(0), bd([-77.6920, 38.3270], "지휘관을 잃은 3만 명", CS_C, on="뒤이어")], tone="night", src=[1, 9])
 PHO(1, "stuart", "기병대장이 떠맡은 보병", "기병대장", src=[9])
@@ -576,7 +576,6 @@ AI = {
     "rally_line": ERA + "a firm line of " + UNI + " kneeling and standing with muskets behind a low earth bank beside a small wooden church, white smoke, evening" + END,
     "german_soldiers": ERA + "group portrait of serious bearded immigrant " + UNI + " standing together in a camp, tired dignified faces, soft light" + END,
     "hooker_porch": ERA + HOO + " sitting relaxed in a chair on the wide porch of a large red brick house with white columns, two young officers beside him, calm evening light" + END,
-    "spyglass": ERA + "a bearded Union officer in a dark navy blue frock coat holding a long brass telescope to one eye with both hands, standing on a dirt road between green trees, golden evening light, side view" + END,
     "moon_ride": ERA + "night, full moon above a dark forest, seen from behind, five Confederate officers in long grey coats and soft slouch hats riding horses slowly along a pale narrow dirt road between tall trees" + END,
     "axes": ERA + "night, Union soldiers in dark blue swinging axes and piling logs into a low wall in a dark forest, lantern light" + END,
     "tense_line": ERA + "night, a line of nervous " + CON + " kneeling in dark underbrush aiming into the darkness, moonlight on their faces" + END,

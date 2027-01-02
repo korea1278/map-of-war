@@ -248,7 +248,6 @@
   "rally_line": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, a firm line of Union infantry soldiers in dark navy blue wool coats, light blue trousers and dark blue forage caps kneeling and standing with muskets behind a low earth bank beside a small wooden church, white smoke, evening, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
   "german_soldiers": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, group portrait of serious bearded immigrant Union infantry soldiers in dark navy blue wool coats, light blue trousers and dark blue forage caps standing together in a camp, tired dignified faces, soft light, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
   "hooker_porch": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, a tall handsome clean shaven forty-eight year old Union general with wavy light hair, in a dark navy blue double breasted frock coat with gold buttons sitting relaxed in a chair on the wide porch of a large red brick house with white columns, two young officers beside him, calm evening light, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
-  "spyglass": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, a bearded Union officer in a dark navy blue frock coat holding a long brass telescope to one eye with both hands, standing on a dirt road between green trees, golden evening light, side view, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
   "moon_ride": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, night, full moon above a dark forest, seen from behind, five Confederate officers in long grey coats and soft slouch hats riding horses slowly along a pale narrow dirt road between tall trees, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
   "axes": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, night, Union soldiers in dark blue swinging axes and piling logs into a low wall in a dark forest, lantern light, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
   "tense_line": "Cinematic photorealistic historical reenactment, year 1863, American Civil War, Virginia, natural film color, 35mm documentary still, night, a line of nervous Confederate infantry soldiers in worn grey and butternut brown jackets and wide brimmed slouch hats, carrying long rifled muskets kneeling in dark underbrush aiming into the darkness, moonlight on their faces, authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols.",
@@ -8676,7 +8675,7 @@
      "sub": "부관 롱의 회상"
     },
     "tone": "night",
-    "pos": "50% 12%"
+    "pos": "50% 100%"
    },
    "label": "재연 일러스트",
    "src": [
@@ -17335,7 +17334,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "spyglass",
+    "img": "rout",
     "kb": "in",
     "lower": {
      "title": "저기 그들이 옵니다",
@@ -19795,7 +19794,7 @@
      "sub": "하룻밤 전의 징조"
     },
     "tone": "night",
-    "pos": "50% 12%"
+    "pos": "50% 100%"
    },
    "label": "재연 일러스트",
    "src": [
