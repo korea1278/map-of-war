@@ -305,7 +305,7 @@ A(1, "dismiss", "겁먹은 소리 아닌가", "경고를 들은 사령부", src=
 sc(2, cmp("북군", "13만 명", "기습을 보낸 남군", "6만 명", "blue", "red"), src=[2, 9])
 FIELD(1, [*UN(0), *LEEL(0), red_a(RT, on="쪼갰습니다", w=1.0), bd([-77.6900, 38.2790], "또 나눈 군대", CS_C, on="쪼갰습니다")], src=[1, 2])
 sc(2, black("누가 봐도 미친 짓이었다?", "그 미친 짓이 통했다"), hook={"neg": {"text": "미친 짓", "on": "미친 짓이었을까요", "xOn": "아니"}})
-A(2, "night_shot", "쏜 것은 적이 아니었다", "기습 네 시간 뒤", vis=NI, src=[5, 9])
+A(2, "night_shot", "쏜 것은 적이 아니었다", "기습 4시간 뒤", vis=NI, src=[5, 9])
 FIELD(1, [*UN(0), *LEEL(0), red_a(RT, 0, 1.0)], hook={"question": {"text": QUESTION, "at": 0.02}})
 sc(1, {"type": "titlecard", "title": "숲에서 사슴이 뛰쳐나왔다", "sub": "챈슬러즈빌 전투 · 1863년", "at": 0, "q": pin("kurz")}, flash=True)
 next_act()
@@ -313,15 +313,15 @@ next_act()
 # ===== 제2막 · 완벽한 계획 =====
 A(3, "hooker_boast", "내 계획은 완벽하다", "북군 사령관의 큰소리", chapter={"num": "제2막", "title": "완벽한 계획"}, date="1863. 4월", clock="", sfx=SW(0), src=[2, 9])
 PHO(2, "hooker", "싸움꾼 조", "싸움꾼", src=[2])
-A(2, "union_host", "십삼만 대군", "북군 포토맥군", vis={"counters": [cnt(130000, "명", "후커가 이끈 병력 (약)", on="십삼만", fmt="comma")]}, src=[2, 9])
+A(2, "union_host", "13만 대군", "북군 포토맥군", vis={"counters": [cnt(130000, "명", "후커가 이끈 병력 (약)", on="십삼만", fmt="comma")]}, src=[2, 9])
 VIRG(1, [LOCK("frb", 0, "남군 6만 명"), bd([-77.35, 38.88], "북군 13만 명", US_C)], src=[2])
 sc(2, cmp("북군 대포", "약 400문", "남군 대포", "약 220문", "blue", "red"), src=[2])
 US(2, [dict(zone([[-80.2, 38.4], [-79.2, 39.1], [-77.6, 39.0], [-77.2, 38.4], [-76.4, 37.8], [-76.1, 36.9], [-76.1, 36.3], [-80.2, 36.3]], None, 0, "남과", CS_C), op=0.4), LOCK("dc", on="남과", text="북부 수도 워싱턴"), LOCK("rich", on="북으로", text="남부 수도 리치먼드")], date="1863. 봄", src=[14])
 A(1, "enslaved", "노예로 살아야 했던 사람들", "남부의 목화밭", src=[14])
-PHO(1, "lincoln", "노예 해방 선언", "노예", date="1863. 1. 1", src=[14])
+PHO(1, "lincoln", "노예 해방 선언", "노예", pos="50% 40%", date="1863. 1. 1", src=[14])
 VIRG(2, [LOCK("dc", 0), LOCK("rich", 0), blue_a([[-77.05, 38.80], [-77.25, 38.55], [-77.42, 38.35]], on="바로", w=1.2), clash("frb", on="졌거든요", size=1.2)], date="1862", src=[14])
 PHO(2, "fredburg", "프레더릭스버그의 돌격", "프레더릭스버그", pos="50% 45%", my=0.12, date="1862. 12. 13", src=[14])
-PHO(1, "hooker2", "새 사령관", "새로", date="1863. 1월", src=[2])
+PHO(1, "hooker2", "새 사령관", "새로", pos="50% 48%", date="1863. 1월", src=[2])
 FRONT(3, [LOCK("frb", 0), PHX([[-77.4760, 38.3170], [-77.4700, 38.2830]], CS_C, -1, (5, 6, 5), None, 0, px=7), bd([-77.5150, 38.2780], "언덕 위의 남군", CS_C, on="언덕에"), blue_a([[-77.4250, 38.3100], [-77.4420, 38.3060], [-77.4570, 38.3020]], on="정면으로", w=1.2)], date="1863. 4월", src=[11])
 AREA(1, [LOCK("frb", 0), bd([-77.5600, 38.2750], "앞에 4만 명", US_C, on="사만"), blue_a([[-77.50, 38.42], [-77.66, 38.50], [-77.78, 38.47], [-77.77, 38.39], [-77.70, 38.335], [-77.645, 38.315]], on="칠만여", w=1.3), bd([-77.6200, 38.4450], "7만여 명", US_C, on="칠만여")], src=[11])
 sc(1, punch("앞문을 두드리고 뒷문으로", "후커의 작전"))
@@ -358,7 +358,7 @@ A(1, "crackers", "과자 상자를 의자 삼아", "숲속의 마지막 회의",
 PHO(1, "lee", "로버트 리", "리였습니다", src=[1])
 PHO(2, "jackson", "돌벽 잭슨", "돌벽이라고", src=[14])
 PHO(2, "elder", "돌벽처럼 서 있던 장군", "돌벽처럼", pos="50% 8%", src=[14])
-PHO(2, "lastmeet", "어떻게 하면 닿을 수 있겠소?", "닿을", pos="50% 30%", my=0.12, src=[5])
+PHO(2, "lastmeet", "어떻게 하면 닿을 수 있겠소?", "닿을", pos="50% 12%", my=0.75, src=[5])
 FIELD(1, [*UN(0), *LEEL(0), bd([-77.6450, 38.2930], "통나무 벽과 대포", US_C, on="통나무")], tone="night", src=[1])
 PHO(1, "stuart", "기병대장 스튜어트", "스튜어트가", clock="자정 무렵", src=[1])
 FIELD(2, [*UN(0), ring([-77.7030, 38.3225], 0.9, None, "#ffd400", on="서쪽"), bd([-77.7020, 38.3120], "텅 빈 끝", "#111", on="텅 비어")], tone="night", src=[1])
@@ -386,10 +386,10 @@ FIELD(2, [*UN(0), *LEEL(0), red_a(RT[:5], 0, 1.3)], counters=[cnt(10, "km", "행
 FIELD(2, [*UN(0), red_a(RT[:4], 0, 1.3), LOCK("hazel", on="들켰습니다")], clock="아침 8시 무렵", src=[9])
 FURN(1, [LOCK("hazel", 0, "북군 정찰병"), red_a(RT[:4], 0, 1.3), ring([-77.6480, 38.2830], 0.5, None, "#ffd400", on="빈터에서")], src=[1, 9])
 FURN(1, [LOCK("furn", 0), blue_a([[-77.6440, 38.2970], [-77.6455, 38.2920], [-77.6475, 38.2860]], on="대포가", w=1.0), red_a(RT[:4], 0, 1.3)], sfx=FAR(0.1), src=[1, 9])
-PHO(1, "hooker2", "정확한 판단", "정확한", src=[1])
+PHO(1, "hooker2", "정확한 판단", "정확한", pos="50% 48%", src=[1])
 FIELD(1, [*UN(0), red_a(RT, on="돌아가고", w=1.1)], src=[1, 6])
 WEST(1, [XI(0), blue_a([[-77.6560, 38.3130], [-77.6680, 38.3150], [-77.6780, 38.3170]], on="경고를", w=0.9), bd([-77.6900, 38.3100], "경고 1", "#b8860b", on="경고를")], clock="아침 9시 반", src=[6])
-PHO(1, "howard", "오른팔을 잃은 하워드", "오른팔을", src=[6])
+PHO(1, "howard", "오른팔을 잃은 하워드", "오른팔을", pos="50% 33%", src=[6])
 sc(2, doc("하워드의 답장", ["서쪽의 공격을 막을", "조치를 하고 있습니다"], "오전 10시 50분", "하워드가 후커에게 보낸 통신의 요지"), src=[6])
 WEST(2, [XI(0), PHX([[-77.7070, 38.3255], [-77.7065, 38.3225]], US_C, 1, (2, 2), "서쪽을", 0, px=7), bd([-77.7080, 38.3310], "서쪽을 보는 연대 2개", US_C, on="연대"), bd([-77.6880, 38.3120], "모두 남쪽을 본다", US_C)], src=[1])
 sc(1, black("첫 번째 경고", "그냥 흘러갔다"))
@@ -410,9 +410,9 @@ WEST(2, [XI(0), red_a([[-77.7120, 38.3000], [-77.7030, 38.3080], [-77.6930, 38.3
 FIELD(2, [XI(0), red_a(RT[:8], 0, 1.0), red_a(RT[7:], on="삼 킬로미터쯤을", w=1.6)], src=[5])
 A(1, "picket_listen", "숲에서 들려오는 소리", "북군의 앞줄 병사들", src=[6])
 WEST(1, [XI(0), blue_a([[-77.7060, 38.3245], [-77.6950, 38.3225], [-77.6820, 38.3185]], on="쪽지를", w=0.9), bd([-77.6900, 38.3100], "경고 3", "#b8860b", on="쪽지를")], clock="오후 2시 45분", src=[6])
-sc(3, doc("라이스 소령의 쪽지", ["적의 큰 부대가", "제 앞에 모이고 있습니다", "제발 막을 준비를 해 주십시오"], "오후 2시 45분", "북군 라이스 소령이 여단장에게 보낸 쪽지의 요지"), src=[6])
+sc(3, doc("라이스 소령의 쪽지", ["적의 큰 부대가", "제 앞에 모이고 있습니다", "제발 막을 준비를 해 주십시오"], "오후 2시 45분", "북군 소령이 여단장에게"), src=[6])
 WEST(1, [XI(0), blue_a([[-77.7040, 38.3245], [-77.6900, 38.3215], [-77.6740, 38.3180]], on="직접", w=1.2), bd([-77.6660, 38.3120], "하워드의 본부", US_C)], src=[6])
-PHO(2, "howard", "그럴 군대는 없다", "없다", src=[6])
+PHO(2, "howard", "그럴 군대는 없다", "없다", pos="50% 33%", src=[6])
 A(2, "colonel_report", "세 번이나 찾아간 연대장", "사단 본부", src=[6])
 A(4, "devens_dismiss", "그건 내가 안다", "사단장 데번스", src=[6])
 WEST(1, [XI(0), bd([-77.6900, 38.3100], "경고 4 · 5", "#b8860b", on="네 번째")], src=[6])
@@ -441,7 +441,7 @@ sc(2, black("싸우지도 않고 도망쳤다?", "사실과 다르다"), src=[6]
 WEST(2, [LOCK("church", on="교회"), PHX([[-77.6790, 38.3250], [-77.6775, 38.3110]], US_C, 1, (3, 3, 3), None, 0, px=7), red_a([[-77.7060, 38.3225], [-77.6960, 38.3205], [-77.6840, 38.3185]], 0, 1.7)], counters=[cnt(20, "분", "교회 옆에서 버틴 시간", on="이십")], src=[3, 9])
 A(1, "rally_line", "다시 세운 줄", "북군의 저항", src=[6])
 A(3, "german_soldiers", "겁쟁이라고 불린 병사들", "북군 제11군단", src=[4, 6, 9])
-PHO(1, "howard", "경고를 무시한 사령부", "사령부였는데", src=[6])
+PHO(1, "howard", "경고를 무시한 사령부", "사령부였는데", pos="50% 33%", src=[6])
 WEST(1, [ATK(0, run=170)], counters=[cnt(2500, "명", "제11군단의 손실 (가까이)", on="이천오백", fmt="comma")], src=[3])
 A(1, "hooker_porch", "저녁 바람을 쐬는 사령관", "챈슬러 하우스", clock="저녁 6시 무렵", src=[9])
 FIELD(1, [*UN2(0), LOCK("chan", 0, "후커"), ATK(0, run=70), bd([-77.6800, 38.3050], "소리를 삼킨 숲", "#2f6b40", on="삼켜서")])
@@ -449,7 +449,7 @@ A(2, "spyglass", "저기 그들이 옵니다", "전해지는 이야기")
 MIDV(3, [LOCK("chan", 0, "후커"), red_a([[-77.6760, 38.3130], [-77.6680, 38.3115], [-77.6590, 38.3100]], 0, 1.5), blue_a([[-77.6360, 38.3110], [-77.6430, 38.3105], [-77.6510, 38.3100]], on="막아라", w=1.6)], src=[3])
 MIDV(1, [LOCK("chan", 0), PHX([[-77.6500, 38.3120], [-77.6495, 38.3040]], US_C, 1, (4, 4, 4), "대포", 0, px=7), red_a([[-77.6760, 38.3130], [-77.6680, 38.3115], [-77.6590, 38.3100]], 0, 1.5)], counters=[cnt(37, "문", "언덕에 늘어선 북군 대포", on="서른일곱")], src=[3])
 FIELD(3, [*UN2(0), JACKN(0), bd([-77.6900, 38.3270], "뒤섞인 남군", CS_C, on="뒤섞여")], tone="night", clock="저녁 7시 넘어", src=[1, 3])
-FIELD(2, [*UN2(0), *LEEL(0), red_a([[-77.7120, 38.3225], [-77.6950, 38.3190], [-77.6740, 38.3140]], 0, 2.0), JACKN(0)], counters=[cnt(3, "km", "두 시간 만에 빼앗은 땅 (이상)", on="삼 킬로미터가")], tone="night", src=[12])
+FIELD(2, [*UN2(0), *LEEL(0), red_a([[-77.7120, 38.3225], [-77.6950, 38.3190], [-77.6740, 38.3140]], 0, 2.0), JACKN(0)], counters=[cnt(3, "km", "2시간 만에 빼앗은 땅 (이상)", on="삼 킬로미터가")], tone="night", src=[12])
 PHO(2, "jackson", "오늘 밤 끝내야 한다", "오늘", src=[1, 5])
 FRONT(1, [*UN2(0), JACKN(0), red_a([[-77.6660, 38.3230], [-77.6400, 38.3420], [-77.6000, 38.3520]], on="끊으면", w=1.5), bd([-77.5750, 38.3600], "북군이 돌아갈 나루", US_C, on="돌아가는")], tone="night", src=[1, 5])
 A(2, "moon_ride", "달빛 아래의 정찰", "잭슨과 참모들", vis=NI, clock="밤 9시 무렵", src=[5, 9])
@@ -487,13 +487,13 @@ MIDV(1, [mark([-77.6440, 38.2965], CS_C, text=None), bd([-77.6440, 38.2925], "�
 next_act()
 
 # ===== 제7막 · 이긴 자가 잃은 것 =====
-PHO(1, "hooker2", "명령을 내린 사람", "후커였습니다", chapter={"num": "제7막", "title": "이긴 자가 잃은 것"}, pauseBefore=0.5, date="1863. 5. 3", clock="새벽", sfx=SW(0), src=[2, 7])
+PHO(1, "hooker2", "명령을 내린 사람", "후커였습니다", pos="50% 48%", chapter={"num": "제7막", "title": "이긴 자가 잃은 것"}, pauseBefore=0.5, date="1863. 5. 3", clock="새벽", sfx=SW(0), src=[2, 7])
 MIDV(2, [LOCK("hazel", 0), *LEEL(0), JACKN(0), bd([-77.6440, 38.2880], "두 번째 양보", US_C, on="두 번째로")], src=[2, 7])
 A(2, "guns_hill", "언덕에 올라온 대포", "헤이즐 그로브의 남군 포병", vis={"counters": [cnt(30, "문", "언덕에 올린 남군 대포 (약)", on="서른")]}, src=[2, 7])
 MIDV(1, [LOCK("chan", 0), mark([-77.6440, 38.2965], CS_C, text=None), bd([-77.6440, 38.2925], "헤이즐 그로브", "#7a4d17"), red_a([[-77.6670, 38.3140], [-77.6580, 38.3120], [-77.6470, 38.3105]], on="처참한", w=1.8), red_a([[-77.6440, 38.2990], [-77.6420, 38.3030], [-77.6380, 38.3075]], on="처참한", w=1.6), red_a([[-77.6140, 38.3000], [-77.6220, 38.3040], [-77.6300, 38.3080]], on="처참한", w=1.4)], clock="아침 6시 반", sfx=FAR(0.2), src=[7])
 A(2, "forest_fire", "불타는 숲", "5월 3일 아침", src=[7])
 MIDV(1, [LOCK("chan", 0)], counters=[cnt(20000, "명", "하루 동안 양쪽의 손실 (이상)", on="이만", fmt="comma")], src=[2])
-A(1, "hooker_porch", "기둥에 기대선 후커", "챈슬러 하우스", clock="아침 9시 15분", src=[2])
+A(1, "hooker_porch", "집 앞에 나온 후커", "챈슬러 하우스", clock="아침 9시 15분", src=[2])
 A(3, "pillar_hit", "쪼개진 기둥", "정신을 잃은 사령관", src=[2, 7])
 A(2, "lee_arrives", "불타는 집 앞의 리", "챈슬러즈빌", clock="오전 10시 무렵", src=[2, 7])
 MIDV(2, [LOCK("chan", 0), red_a([[-77.6650, 38.3140], [-77.6520, 38.3115], [-77.6380, 38.3102]], 0, 1.7), red_a([[-77.6150, 38.2960], [-77.6230, 38.3020], [-77.6320, 38.3085]], 0, 1.7)], src=[7])
@@ -504,7 +504,7 @@ FRONT(2, [LOCK("salem", on="세일럼"), clash([-77.5250, 38.2900], on="가로�
 PHO(2, "camp", "싸워 보지 못한 4만 명", "사만", pos="50% 50%", my=0.12, src=[8])
 A(2, "council_night", "한밤의 회의", "북군 사령부", vis=NI, date="1863. 5. 4", clock="자정 무렵", src=[2])
 FRONT(1, [LOCK("chan", 0), blue_a([[-77.6200, 38.3260], [-77.6000, 38.3430], [-77.5780, 38.3600]], on="건넜습니다", w=1.9)], date="1863. 5. 6", clock="새벽", src=[2, 5])
-PHO(2, "lincoln", "나라가 뭐라고 하겠는가", "나라가", date="1863. 5. 6", clock="", src=[2, 12])
+PHO(2, "lincoln", "나라가 뭐라고 하겠는가", "나라가", pos="50% 40%", date="1863. 5. 6", clock="", src=[2, 12])
 FIELD(2, [*UN(0), *LEEL(0), red_a(RT, 0, 1.0)], hook={"question": {"text": QUESTION, "at": 1}}, date="1863. 5. 2")
 FRONT(2, [LOCK("frb", 0, "북군 4만"), LOCK("chan", 0, "북군 7만"), blue_a([[-77.4600, 38.2960], [-77.4900, 38.2950], [-77.5250, 38.2930]], on="눌리는", w=1.6), blue_a([[-77.6250, 38.3080], [-77.5950, 38.3030], [-77.5620, 38.2960]], on="눌리는", w=1.6), bd([-77.5430, 38.2720], "첫째 · 가만히 있으면 진다", CS_C, on="첫째는")], src=[11])
 FIELD(2, [*UN(0), *LEEL(0), bd([-77.6330, 38.2800], "둘째 · 숫자를 가린 숲", "#2f6b40", on="둘째는")], src=[1, 2])
@@ -512,7 +512,7 @@ PHO(3, "lee", "셋째 · 사람을 읽었다", "읽었던", src=[9])
 sc(2, black("먼저 덤비지 않는다", "그 믿음 하나에 건 군대"))
 WEST(2, [XI(0), ATK(0), bd([-77.6880, 38.3110], "경고 6번", "#b8860b", on="여섯")], src=[6])
 sc(1, punch("정보가 아니라 귀가 부족했다"))
-A(1, "after_field", "이긴 쪽은 행복했을까", "전투가 끝난 들판")
+A(1, "after_field", "이긴 쪽은 행복했을까", "전투가 끝난 들판", date="1863. 5월")
 sc(2, cmp("북군의 손실", "1만 7천 명 · 13%", "남군의 손실", "1만 3천 명 · 22%", "blue", "red"), src=[8])
 VIRG(1, [LOCK("dc", 0), LOCK("rich", 0), blue_a([[-77.0, 39.15], [-77.05, 38.95], [-77.2, 38.65]], on="다시", w=1.6)], src=[8])
 PHO(1, "jackson", "채울 수 없는 한 사람", "채울", src=[8])
@@ -540,60 +540,60 @@ JAC = "a lean thirty-nine year old Confederate general with a full dark brown be
 HOW = "a thirty-two year old bearded Union general whose empty right coat sleeve is pinned up, in a dark navy blue frock coat with gold buttons"
 END = ", authentic American Civil War clothing and equipment, calm restrained scene, clean simple background, clean image without any writing or symbols."
 AI = {
-    "deer_run": ERA + "a herd of six startled white-tailed deer leaping out of a dense green forest straight into a military camp at golden evening light, surprised soldiers in dark navy blue coats beside small cooking fires and white tents" + END,
-    "rabbits": ERA + "close low view of wild rabbits and a red fox running fast out of dense forest undergrowth across grass toward the camera, evening light" + END,
+    "deer_run": ERA + "a wild white-tailed deer with antlers galloping at full speed on the ground straight toward the camera across a grassy forest clearing, more deer running on the ground behind it, white canvas tents and a small cooking fire at the side, two startled adult soldiers in dark navy blue coats stepping back, golden evening light, motion blur, realistic wildlife photography" + END,
+    "rabbits": ERA + "ground level wildlife photograph, three brown wild rabbits running fast through grass out of a dark forest edge toward the camera, a red fox running behind them, golden evening light, animals only" + END,
     "laugh": ERA + "a group of young " + UNI + " sitting around a cooking fire with tin cups and iron pots, laughing and pointing to the side, evening light" + END,
     "burst_out": ERA + "a long dense line of " + CON + " charging out of a dark green forest toward the camera, mouths open shouting, evening light" + END,
-    "dismiss": ERA + "two confident Union officers in dark navy blue frock coats sitting at a small table in front of a white tent, smiling dismissively and waving away a worried young soldier" + END,
+    "dismiss": ERA + "two smiling bearded adult Union generals in dark navy blue frock coats with brass buttons sitting at a field table in front of a white canvas tent, bareheaded, one waves his hand dismissively, a tired adult Union soldier in a dark blue sack coat stands before them seen from behind, daylight" + END,
     "night_shot": ERA + "night, moonlit narrow forest road, silhouettes of several officers on horses facing a line of bright orange musket flashes among dark trees, white smoke" + END,
-    "hooker_boast": ERA + HOO + " standing confidently in front of a large white tent with hands on his belt, several officers listening, bright spring day" + END,
+    "hooker_boast": ERA + "medium shot with space above his head, a tall clean shaven forty-eight year old Union general with wavy light hair in a dark navy blue double breasted frock coat with brass buttons, smiling confidently with his arms crossed, rows of plain white canvas tents and green hills behind him, bright spring day" + END,
     "union_host": ERA + "wide aerial view of an enormous army camp with thousands of white tents in neat rows on green hills and long columns of soldiers in dark blue, bright spring day" + END,
     "enslaved": ERA + "respectful documentary view from behind of African American men and women in worn simple work clothes walking home across a wide cotton field at dusk, quiet and dignified" + END,
     "thicket": ERA + "a lone Union soldier in a dark blue coat and forage cap pushing through an extremely dense wall of thorny brambles and thin young trees, barely able to see ahead, dim green light" + END,
     "stumps": ERA + "a strange dense young forest of thin trees and brambles growing among many old cut tree stumps, a ruined old stone iron furnace, gloomy light, no people" + END,
     "lee_stand": ERA + LEE + " standing on a hill beside a light grey horse, calmly looking into the distance, morning mist, river valley below" + END,
     "generals_shock": ERA + "three Union generals in dark navy blue frock coats on horses in an open green field, staring at a messenger in disbelief, one throwing up his hands" + END,
-    "crackers": ERA + "night, forest clearing with a small campfire, " + LEE + " and " + JAC + " sitting on small wooden boxes facing each other in quiet talk, warm firelight" + END,
+    "crackers": ERA + "night, forest clearing with a small campfire, two bearded Confederate generals in grey uniforms with brass buttons sitting on low wooden crates and leaning toward each other in quiet talk, the older one has white hair and a white beard and is bareheaded, the younger one has a dark brown beard and is bareheaded, warm firelight on their faces" + END,
     "map_dawn": ERA + "before dawn, " + LEE + " and " + JAC + " leaning over a blank map on a wooden box beside a dying campfire in the forest, blue light, lantern" + END,
     "lee_silent": ERA + "night, close portrait of " + LEE + " looking down in silent thought, warm campfire light on his face, dark forest behind" + END,
-    "sword_fall": ERA + "night, a cavalry sword in its steel scabbard falling sideways from the trunk of a pine tree onto dry leaves, small campfire glow, two sleeping officers wrapped in blankets behind" + END,
-    "jackson_march": ERA + JAC + " riding a small brown horse at the head of a column of soldiers in grey on a narrow forest track, early morning sunlight through trees" + END,
+    "sword_fall": ERA + "night, close view of a cavalry sword in its dark scabbard lying flat on dry brown leaves at the foot of a large pine tree, warm glow of a small campfire behind, quiet forest, empty of people" + END,
+    "jackson_march": ERA + "a lean Confederate general with a full dark brown beard in a grey double breasted frock coat and a soft grey forage cap riding a small brown horse, followed by a column of Confederate soldiers in grey jackets and soft brown slouch hats on a narrow forest track, early morning sunlight through trees" + END,
     "four_abreast": ERA + "a very long column of " + CON + " marching four abreast along a narrow dirt track through dense green forest, seen from slightly above, dust" + END,
     "retreat_belief": ERA + "two Union officers in dark navy blue frock coats on a hilltop pointing at a distant column of soldiers walking away into a green forest, satisfied smiles" + END,
     "taunt": ERA + "close view of a bearded Confederate prisoner in a worn brown jacket and slouch hat grinning over his shoulder at a guard in a dark blue coat" + END,
     "resting_union": ERA + "seen from a hilltop through leaves, " + UNI + " resting in a wide clearing, playing cards and writing letters beside stacked muskets and white tents, sunny afternoon" + END,
     "jackson_watch": ERA + "close portrait of " + JAC + " on horseback behind green leaves, staring intently into the distance, lips slightly parted, afternoon light" + END,
-    "picket_listen": ERA + "two nervous young Union soldiers in dark blue coats and forage caps crouching behind a fallen log at the edge of a dense dark forest, listening, holding muskets" + END,
+    "picket_listen": ERA + "two bearded adult Union soldiers in dark navy blue sack coats and soft dark blue forage caps kneeling behind a fallen log at the edge of a dense dark forest, listening nervously, holding long muskets" + END,
     "colonel_report": ERA + "an anxious Union colonel in a dark blue frock coat explaining urgently and pointing toward the forest, in front of a small wooden farmhouse, afternoon" + END,
     "devens_dismiss": ERA + "a stern clean shaven middle aged Union general with a mustache sitting on a farmhouse porch chair, shaking his head and raising one palm to refuse, a worried officer standing before him" + END,
     "forest_line": ERA + "a silent long line of " + CON + " standing shoulder to shoulder among dense green trees, waiting, low golden sunlight between trunks" + END,
     "pocket_watch": ERA + JAC + " on a small brown horse in the forest looking down at an open gold pocket watch in his hand, another mounted officer in grey beside him, golden evening light" + END,
-    "bugle": ERA + "a young Confederate bugler in a grey jacket blowing a brass bugle in a dense green forest, golden evening light, soldiers behind him" + END,
-    "laugh_stop": ERA + "close view of young Union soldiers in dark blue coats beside a cooking fire suddenly frozen with fear, staring toward the forest, a tin cup falling" + END,
-    "grey_wall": ERA + "view over the shoulders of surprised Union soldiers in dark blue toward a forest edge where a massive wall of soldiers in grey and brown is emerging, smoke, evening" + END,
+    "bugle": ERA + "close side view of an adult bearded Confederate soldier in a grey wool jacket and a soft grey forage cap blowing a brass bugle among dense green trees, golden evening light" + END,
+    "laugh_stop": ERA + "close view of four bearded adult Union soldiers in dark navy blue sack coats beside a cooking fire, suddenly silent with fear, all staring wide eyed toward the forest, evening light" + END,
+    "grey_wall": ERA + "a massive dense line of hundreds of Confederate soldiers in light grey and butternut brown jackets and soft slouch hats bursting out of a green forest edge into a clearing, rifles in hand, white smoke, low golden evening sun, wide shot" + END,
     "rout": ERA + "a chaotic crowd of Union soldiers in dark blue running along a dirt road together with horses, covered wagons and brown cattle, dust and smoke, evening light" + END,
-    "howard_flag": ERA + HOW + " on a horse in the middle of a dirt road, a plain blue cloth banner tucked under his right arm stump, shouting to stop running soldiers, smoke" + END,
+    "howard_flag": ERA + "wide shot seen from behind, a lone Union general in a dark navy blue frock coat on a brown horse standing in the middle of a dirt road, facing a huge crowd of fleeing soldiers in dark blue who run toward him through smoke and dust, golden evening light" + END,
     "rally_line": ERA + "a firm line of " + UNI + " kneeling and standing with muskets behind a low earth bank beside a small wooden church, white smoke, evening" + END,
     "german_soldiers": ERA + "group portrait of serious bearded immigrant " + UNI + " standing together in a camp, tired dignified faces, soft light" + END,
     "hooker_porch": ERA + HOO + " sitting relaxed in a chair on the wide porch of a large red brick house with white columns, two young officers beside him, calm evening light" + END,
-    "spyglass": ERA + "a Union officer in a dark blue coat standing in a dirt road before a brick house looking through a brass spyglass with a shocked face, evening light" + END,
-    "moon_ride": ERA + "night, full moon, " + JAC + " with a few mounted officers riding slowly along a pale narrow road through a dark forest" + END,
+    "spyglass": ERA + "a bearded Union officer in a dark navy blue frock coat holding a long brass telescope to one eye with both hands, standing on a dirt road between green trees, golden evening light, side view" + END,
+    "moon_ride": ERA + "night, full moon above a dark forest, seen from behind, five Confederate officers in long grey coats and soft slouch hats riding horses slowly along a pale narrow dirt road between tall trees" + END,
     "axes": ERA + "night, Union soldiers in dark blue swinging axes and piling logs into a low wall in a dark forest, lantern light" + END,
     "tense_line": ERA + "night, a line of nervous " + CON + " kneeling in dark underbrush aiming into the darkness, moonlight on their faces" + END,
     "volley": ERA + "night, a long row of bright orange musket flashes and white smoke in a dark forest, seen from the side, silhouettes of kneeling soldiers" + END,
-    "brother_shout": ERA + "night, a young Confederate officer in grey running toward the camera on a forest road with both arms raised, shouting, smoke and moonlight" + END,
+    "brother_shout": ERA + "night, a bearded young Confederate cavalry officer in a grey frock coat with two rows of brass buttons and a soft wide brimmed felt hat, standing on a moonlit forest road with one arm raised high, shouting, musket smoke behind him" + END,
     "litter": ERA + "night, four soldiers in grey carrying a covered stretcher on their shoulders along a dark forest road, seen from behind, distant flashes of light" + END,
-    "hospital_tent": ERA + "a large white canvas hospital tent glowing from lantern light inside, in a dark forest clearing before dawn, a doctor standing at the entrance with bowed head" + END,
+    "hospital_tent": ERA + "a large white canvas tent glowing from warm lantern light inside, seen from outside in a dark forest clearing before dawn, a wooden covered wagon beside it, quiet, empty of people" + END,
     "hill_empty": ERA + "dawn, a column of Union soldiers in dark blue and horse drawn cannons walking down from a broad open grassy hilltop surrounded by forest, mist" + END,
     "guns_hill": ERA + "a long row of bronze cannons with large wooden wheels on an open grassy hilltop, Confederate gunners in grey working, white smoke, morning sun" + END,
-    "forest_fire": ERA + "a dense forest of thin trees with low flames in the dry undergrowth and thick smoke, orange light, no people" + END,
-    "pillar_hit": ERA + "a white wooden porch column of a red brick house splitting apart with flying splinters and dust, a general in dark navy blue falling backward, no blood" + END,
+    "forest_fire": ERA + "ground level view of dry leaves and brambles burning with low orange flames in a dense forest of thin trees, thick drifting smoke, a lost dark blue forage cap lying on the ground, empty of people" + END,
+    "pillar_hit": ERA + "a tall white wooden porch column of a red brick mansion broken in the middle and leaning over, splintered white wood pieces and a cloud of dust on the porch floor, morning light, empty of people" + END,
     "lee_arrives": ERA + LEE + " riding a light grey horse through smoke in front of a burning large brick house, cheering soldiers in grey raising their hats" + END,
     "council_night": ERA + "night, inside a large tent, five Union generals in dark navy blue frock coats around a table with one lantern and a blank map, arguing, tense faces" + END,
     "after_field": ERA + "a quiet smoky forest clearing after a battle at sunset, broken trees, an abandoned cannon wheel and a lost forage cap on the grass, no people" + END,
     "field_now": "Cinematic photo, a quiet green forest of thin trees in Virginia with an old bronze cannon on wooden wheels in a grassy clearing, soft morning light, no people, clean image without any writing or symbols.",
     # 썸네일 배경: 밝고 선명 · 무슨 장면인지 한눈에 · 후보 3장
-    "thumb_bg": "Epic historical illustration, year 1863, American Civil War, bright clear daylight, blue sky with white clouds at the top, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a herd of big brown deer leaping toward the camera in the lower center of the picture out of a bright green forest, a huge line of soldiers in grey running out of the forest behind them. Clean image, no writing.",
+    "thumb_bg": "Epic historical illustration, year 1863, American Civil War, bright clear daylight, blue sky with white clouds at the top, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: realistic wildlife photography style, one big brown stag with large antlers galloping on the ground straight toward the camera in the lower center, four more deer running on the grass beside it, behind them a huge line of soldiers in light grey jackets and brown slouch hats running out of a bright green forest edge. Clean image, no writing.",
     "thumb_bg2": "Epic historical illustration, year 1863, American Civil War, bright clear daylight, blue sky with white clouds at the top, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: a dignified general with a grey beard in a grey coat and grey hat on a white horse in the lower center, two long columns of soldiers in grey marching away from him to the left and to the right through green fields. Clean image, no writing.",
     "thumb_bg3": "Epic historical illustration, year 1863, American Civil War, bright clear daylight, blue sky with white clouds at the top, vivid saturated natural colors, crisp sharp detail, high contrast, cinematic 16:9 wide shot. Scene: seen from above, a huge army of soldiers in dark blue with white tents in a green clearing in the lower half, a wall of soldiers in grey charging out of the forest on the left side. Clean image, no writing.",
 }
